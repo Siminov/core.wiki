@@ -7,6 +7,12 @@
 > - [Get Involved] (https://github.com/Siminov/andiorm/wiki/Preface)
 > - [Getting Started Guide] (https://github.com/Siminov/andiorm/wiki/Preface)
 
-## 1. Obtaining Siminov
+## 1. Project Setup
 
-- [Release Bundle Downloads] - (https://github.com/Siminov/andiorm/wiki/Release-Bundle-Downloads)
+### 1.1 Obtaining Siminov ORM
+
+- [Release Bundle Downloads] (https://github.com/Siminov/andiorm/wiki/Release-Bundle-Downloads)
+
+### 1.2 Setting Up Application
+
+- [Using Siminov ORM Build] ()
