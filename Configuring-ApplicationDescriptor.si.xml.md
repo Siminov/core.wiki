@@ -86,4 +86,4 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 - _**descriptor**_: Description of application. It is optional field. 
 
-- _**descriptor**_: Version of application. It is mandatory field. Default is 0.0.
+- _**version**_: Version of application. It is mandatory field. Default is 0.0.
