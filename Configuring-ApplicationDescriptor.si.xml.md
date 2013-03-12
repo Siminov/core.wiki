@@ -72,3 +72,18 @@ Application Descriptor is the one who connects application to Siminov Framework.
 ```
 
 
+## Application Descriptor Elements
+
+###### 1. General Properties About Application
+
+- _**name**_*: Name of application. It is mandatory field. If any resources is created by Siminov Framework then it will be under this folder name.
+
+***
+
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/andi/master/SIMINOV-ORM/doclet.assets/documentation-resources/siminov_template_application_data_folder_structure_for_application_name.png?login=pranavchauhan01&token=2bc6542d329d4e964f485c8dc37d207e "Application Data Folder Based On Name Defined")
+
+***
+
+- _**descriptor**_: Description of application. It is optional field. 
+
+- _**descriptor**_: Version of application. It is mandatory field. Default is 0.0.
