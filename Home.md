@@ -15,4 +15,12 @@
 
 ### 1.2 Setting Up Application
 
-- [Using Siminov ORM Build] ()
+- [Using Siminov ORM Build] (https://github.com/Siminov/andiorm/wiki/Using-Siminov-ORM-Build)
+
+## Building Application
+
+- [Configuring ApplicationDescriptor.si.xml]
+- [Configuring DatabaseDescriptor.si.xml]
+- [Configuring LibraryDescriptor.si.xml]
+- [Configuring DatabaseMappingDescriptor.si.xml]
+
