@@ -19,7 +19,8 @@
 
 ## Building Application
 
-- [Configuring ApplicationDescriptor.si.xml] (https://github.com/Siminov/andiorm/wiki/Configuring-ApplicationDescriptor.si.xml)
-- [Configuring DatabaseDescriptor.si.xml] (https://github.com/Siminov/andiorm/wiki/Configuring-DatabaseDescriptor.si.xml)
-- [Configuring LibraryDescriptor.si.xml]
-- [Configuring DatabaseMappingDescriptor.si.xml]
+- [Configuring Application Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Application-Descriptor)
+- [Configuring DatabaseDescriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Descriptor)
+- [Configuring Library Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Library-Descriptor)
+- [Configuring Database Mapping Descriptor]
+
