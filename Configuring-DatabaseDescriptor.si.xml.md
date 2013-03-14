@@ -1,0 +1,1 @@
+Database Descriptor is the one who defines the schema of database.
