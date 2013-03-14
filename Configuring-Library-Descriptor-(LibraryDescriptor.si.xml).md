@@ -1,0 +1,1 @@
+Library Descriptor is the one who denes the properties of library.
