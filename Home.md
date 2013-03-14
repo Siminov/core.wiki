@@ -23,4 +23,4 @@
 - [Configuring DatabaseDescriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Descriptor)
 - [Configuring Library Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Library-Descriptor)
 - [Configuring Database Mapping Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Mapping-Descriptor)
-- [Configuring Database Mapping Descriptor - (Using Annotation)] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Mapping-Descriptor---(Using-Annotation)
+- [Configuring Database Mapping Descriptor - (Using Annotation)] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Mapping-Descriptor---(Using-Annotation))
