@@ -88,10 +88,33 @@ Database Descriptor is the one who defines the schema of database.
 - _**database_implementer**_: Full name of a class which provides implementation for IDatabase interfaces. It is optional field. Default siminov framework handles this.
 
 - _**password**_: Used for security purpose. It is optional field.
-
-> Note
-> Siminov does not provide any security for database. If you want your database data needs to encrypted,
+> <b>Note</b>
+> <p>Siminov does not provide any security for database. If you want your database data needs to encrypted,
 then you can include SQLCipher implementation provided by siminov framework in your application. For more detail see SQLCipher Encryption section of this developer guide.
 
 - _**external_storage**_: It specifies whether database resources needs to be saved on external storage or not (SDCard). It is optional field. Default is false.
 
+
+###### 2. Paths Of Database Mapping Descriptor Needed Under This Database Descriptor.
+
+> <b>Note</b>
+> - Provide full database mapping descriptor file path if you have used XML format to define ORM.
+> - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
+
+
+###### 3. Paths Of Library Descriptor Needed Under This Database Descriptor.
+
+> <b>Note</b>
+> - Provide full package name under which LibraryDescriptor.si.xml file is placed.
+> - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
+
+
+###### 3. Important points about DatabaseDescriptor.si.xml
+
+> <b>Note</b>
+> - You can specify any name for DatabaseDescriptor.si.xml file.
+> - If any database folder is created, it will be on the name of database defined in DatabaseDescriptor.si.xml file.
+
+## Example: Siminov Template Application - DatabaseDescriptor.si.xml
+
+![Siminov Template Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_application_database_descriptor_path_example.png "Siminov Template Application - DatabaseDescriptor.si.xml")
