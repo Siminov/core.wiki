@@ -80,10 +80,40 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/andi/master/SIMINOV-ORM/doclet.assets/documentation-resources/siminov_template_application_data_folder_structure_for_application_name.png?login=pranavchauhan01&token=2bc6542d329d4e964f485c8dc37d207e "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
 - _**descriptor**_: Description of application. It is optional field. 
 
 - _**version**_: Version of application. It is mandatory field. Default is 0.0.
+
+###### 2. Siminov ORM Performance Properties
+
+- _**load_initially**_: TRUE/FALSE: ORM(Object Relational Mapping) to be done at start of application or at the time when its needed. It is optional field. By default its false, means mapping is done when its required.
+
+> Note:
+> - If load initially is false then application will start quickly.
+
+###### 3. Paths Of Database Descriptor's Used In Application
+- Path of all database descriptor's used in application.
+- Every database descriptor will have its own database object.
+
+###### 4. Event Handlers Implemented By Application
+
+- Siminov Framework provides two type of event handlers
+<p> <b>- ISiminovEvents:</b>
+It contains events associated with life cycle of Siminov Framework. such as <b>siminovInitialized</b>, <b>firstTimeSiminovInitialized</b>, <b>siminovStopped</b>.
+<p> <b>- IDatabaseEvents:</b>
+It contains events associated with database operations. such as <b>databaseCreated</b>, <b>databaseDropped</b>, <b>tableCreated</b>, <b>tableDropped</b>, <b>indexCreated</b>, <b>indexDropped</b>.
+
+- Application can implement these event handlers based on there requirement.
+
+> Note
+> - Application descriptor le name should always be same as ApplicationDescriptor.si.xml only.
+> - It should always be in root folder of application assests.
+
+
+## Example: Siminov Template Application
+
+![Siminov Template Application] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_application_template_application_descriptor_path_example.png "Siminov Template Application")
