@@ -44,7 +44,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 ```xml
 
-		<!-- Example: ApplicationDescriptor.si.xml Of Siminov ORM Tempalte -->
+		<!-- Example: ApplicationDescriptor.si.xml Of Siminov ORM Template -->
 
 <siminov>
 
