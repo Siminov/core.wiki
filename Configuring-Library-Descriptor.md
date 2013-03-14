@@ -23,3 +23,47 @@ Library Descriptor is the one who defines the properties of library.
 </library>
 
 ```
+
+
+```xml
+		<!-- Example: ApplicationDescriptor.si.xml Of Siminov ORM Template -->
+
+<library>
+
+	<property name="name">SIMINOV LIBRARY TEMPLATE</property>
+	<property name="description">Siminov Library Template</property>
+
+	<!-- Database Mappings -->
+	<database-mappings>
+		<database-mapping path="Credential.si.xml" />
+	</database-mappings>
+	 
+</library>
+
+```
+
+
+## Library Descriptor Elements
+
+###### 1. General Properties About Library
+
+- _**name**_*: Name of library. It is mandatory field.
+
+- _**descriptor**_: Description of library. It is optional field.
+
+###### 2. Database Mapping Paths Needed Under This Database Descriptor.
+
+> <b>Note</b>
+> - Provide full database mapping descriptor file path if you have used xml format to define ORM.
+> - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
+
+###### 2. Important Points About Library Descriptor
+> <b>Note</b>
+> - Library descriptor file name should be same as LibraryDescriptor.si.xml.
+> - It should always be in root package specified in DatabaseDescriptor.si.xml file.
+
+## Example: Siminov Template Application - Library Descriptor
+
+![Siminov Template Application] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_library_template_path_example.png "Siminov Template Application")
+
+
