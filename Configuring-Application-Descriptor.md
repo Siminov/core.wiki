@@ -43,7 +43,6 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 
 ```xml
-
 		<!-- Example: ApplicationDescriptor.si.xml Of Siminov ORM Template -->
 
 <siminov>
@@ -92,7 +91,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 - _**load_initially**_: TRUE/FALSE: ORM(Object Relational Mapping) to be done at start of application or at the time when its needed. It is optional field. By default its false, means mapping is done when its required.
 
-> Note:
+> <b>Note</b>
 > - If load initially is false then application will start quickly.
 
 ###### 3. Paths Of Database Descriptor's Used In Application
@@ -109,11 +108,12 @@ It contains events associated with database operations. such as <b>databaseCreat
 
 - Application can implement these event handlers based on there requirement.
 
-> Note
+> <b>Note</b>
 > - Application descriptor le name should always be same as ApplicationDescriptor.si.xml only.
 > - It should always be in root folder of application assests.
 
 
-## Example: Siminov Template Application
+## Example: Siminov Template Application - Application Descriptor
 
 ![Siminov Template Application] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_application_template_application_descriptor_path_example.png "Siminov Template Application")
+
