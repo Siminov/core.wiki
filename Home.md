@@ -41,4 +41,55 @@
 - [IDatabase Events] (https://github.com/Siminov/andiorm/wiki/IDatabase-Event)
 
 
-## 4. Database API's
+## 5. Database API's
+
+### 5.2 Database Types
+- [Java - SQLite] ()
+
+### 5.3 Basic Database APS's
+- [Create Database] ()
+- [Drop Database] ()
+- [Create Table] ()
+- [Drop Table] ()
+- [Create Index] ()
+- [Drop Index] ()
+- [Fetch] ()
+- [Save] ()
+- [Update] ()
+- [Save Or Update] ()
+- [Delete] ()
+
+### 5.4 Database Utils API's
+- Get Database Descriptor
+- Get Database Mapping Descriptor
+- Get Table Name
+- Get Column Names
+- Get Column Values
+- Get Column Types
+- Get Primary Keys
+- Get Mandatory Fields
+- Get Unique Fields
+- Get Foreign Keys
+
+### Database Aggregation API's
+- Count
+- Average
+- Sum
+- Total
+- Minimum
+- Maximum
+- Group Concat
+
+### Database Transaction API's
+- Begin Transaction
+- Commit Transaction
+- End Transaction
+
+### Handling Database Relationship's
+- One to One
+- One to Many
+- Many to One
+- Many to Many
+
+### 
+
