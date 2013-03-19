@@ -60,36 +60,36 @@
 - [Delete] ()
 
 ### 5.4 Database Utils API's
-- Get Database Descriptor
-- Get Database Mapping Descriptor
-- Get Table Name
-- Get Column Names
-- Get Column Values
-- Get Column Types
-- Get Primary Keys
-- Get Mandatory Fields
-- Get Unique Fields
-- Get Foreign Keys
+- [Get Database Descriptor] ()
+- [Get Database Mapping Descriptor] ()
+- [Get Table Name] ()
+- [Get Column Names] ()
+- [Get Column Values] ()
+- [Get Column Types] ()
+- [Get Primary Keys] ()
+- [Get Mandatory Fields] ()
+- [Get Unique Fields] ()
+- [Get Foreign Keys] ()
 
 ### Database Aggregation API's
-- Count
-- Average
-- Sum
-- Total
-- Minimum
-- Maximum
-- Group Concat
+- [Count] ()
+- [Average] ()
+- [Sum] ()
+- [Total] ()
+- [Minimum] ()
+- [Maximum] ()
+- [Group Concat] ()
 
 ### Database Transaction API's
-- Begin Transaction
-- Commit Transaction
-- End Transaction
+- [Begin Transaction] ()
+- [Commit Transaction] ()
+- [End Transaction] ()
 
 ### Handling Database Relationship's
-- One to One
-- One to Many
-- Many to One
-- Many to Many
+- [One to One] ()
+- [One to Many] ()
+- [Many to One] ()
+- [Many to Many] ()
 
-### 
+
 
