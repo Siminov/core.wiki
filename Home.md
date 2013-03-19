@@ -27,6 +27,5 @@
 
 ## 3. Siminov Initialization
 
-- [Initializing] ()
+- [Initializing] (https://github.com/Siminov/andiorm/wiki/Initializing-Siminov)
 - [Lazy Initialization VS Initial Initialization] ()
-
