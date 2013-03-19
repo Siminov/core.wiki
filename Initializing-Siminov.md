@@ -26,7 +26,7 @@ public class ApplicationSiminov extends Application {
 
 - - _**Initializing Siminov By Extending Activity Class**_
 
-`
+```
 public class HomeActivity extends Activity {
 	
 	public void onCreate(Bundle savedInstanceState) {
@@ -37,7 +37,7 @@ public class HomeActivity extends Activity {
 		siminov.orm.Siminov.initialize(getApplicationContext());
 	}
 }
-`
+```
 
 > <b>Note</b>
 > - If you are initializing siminov from activity sub class then you should pass application context not the activity context. See above example.
