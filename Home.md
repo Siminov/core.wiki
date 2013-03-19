@@ -17,7 +17,7 @@
 
 - [Using Siminov ORM Build] (https://github.com/Siminov/andiorm/wiki/Using-Siminov-ORM-Build)
 
-## Building Application
+## 2. Building Application
 
 - [Configuring Application Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Application-Descriptor)
 - [Configuring DatabaseDescriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Descriptor)
