@@ -25,7 +25,12 @@
 - [Configuring Database Mapping Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Mapping-Descriptor)
 - [Configuring Database Mapping Descriptor - (Using Annotation)] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Mapping-Descriptor----Using-Annotation)
 
-## 3. Siminov Initialization
+## 3. Start With Siminov
 
+### 3.1 Initializing Siminov
 - [Initializing] (https://github.com/Siminov/andiorm/wiki/Initializing-Siminov)
-- [Lazy Initialization VS Initial Initialization] ()
+- [Lazy Initialization VS Initial Initialization] (https://github.com/Siminov/andiorm/wiki/Lazy-Initialization-VS-Initial-Initialization)
+
+### 3.2 [Handling Multiple Schema's] ()
+
+
