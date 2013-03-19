@@ -1,4 +1,4 @@
-<b>ISiminov</b> provides framework based event handling which automatically gets triggered based on particular action. Application have to provide implementation for <i>ISiminov</i> event notifier and register them with siminov.
+<b>ISiminov</b> is a event handler which automatically gets triggered based on particular action. Application have to provide implementation for <i>ISiminov</i> event notifier and register them with siminov.
 
 ```
 public interface ISiminovEvents {
