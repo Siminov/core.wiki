@@ -24,3 +24,9 @@
 - [Configuring Library Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Library-Descriptor)
 - [Configuring Database Mapping Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Mapping-Descriptor)
 - [Configuring Database Mapping Descriptor - (Using Annotation)] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Mapping-Descriptor----Using-Annotation)
+
+## 3. Siminov Initialization
+
+- [Initializing] ()
+- [Lazy Initialization VS Initial Initialization] ()
+
