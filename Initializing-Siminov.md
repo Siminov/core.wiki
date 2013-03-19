@@ -19,7 +19,6 @@ public class ApplicationSiminov extends Application {
 	}
 }
 ```
-
 > <b>Note</b>
 > - Android provides support in every application to create an application wide class. The base class for this is the <i>android.app.Application<i/> class.
 
@@ -38,7 +37,6 @@ public class HomeActivity extends Activity {
 	}
 }
 ```
-
 > <b>Note</b>
 > - If you are initializing siminov from activity sub class then you should pass application context not the activity context. See above example.
 
