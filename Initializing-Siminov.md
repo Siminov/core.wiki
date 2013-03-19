@@ -5,8 +5,7 @@ There are two ways to initialize siminov.
 
 - - _**Initializing Siminov By Extending Application Class**_
 
-`
-public class ApplicationSiminov extends Application {
+`public class ApplicationSiminov extends Application {
 
 	public void onCreate() { 
 		super.onCreate();
