@@ -42,8 +42,9 @@ public class HomeActivity extends Activity {
 > <b>Note</b>
 > - If you are initializing siminov from activity sub class then you should pass application context not the activity context. See above example.
 
-###### 3. Important points about Initializing Siminov
+- - _**Important points about Initializing Siminov**_
 
 > <b>Note</b>
 > - Application should call <i>siminov.orm.Siminov</i> initialize only once in the life time of application.
 > - Once siminov initialize it can not be re initialized.
+
