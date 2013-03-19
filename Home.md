@@ -32,7 +32,6 @@
 - [Lazy Initialization VS Initial Initialization] (https://github.com/Siminov/andiorm/wiki/Lazy-Initialization-VS-Initial-Initialization)
 
 ### 3.2 Handling Database
-- [Handling Multiple Schema's] ()
-
+- [Handling Multiple Schema's] (https://github.com/Siminov/andiorm/wiki/Handling-Multiple-Schema's)
 
 
