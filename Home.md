@@ -37,6 +37,5 @@
 
 ## 4. Event Notifiers
 
-- [ISiminov Events] ()
-- [IDatabase Events] ()
-
+- [ISiminov Events] (https://github.com/Siminov/andiorm/wiki/ISiminov-Event)
+- [IDatabase Events] (https://github.com/Siminov/andiorm/wiki/IDatabase-Event)
