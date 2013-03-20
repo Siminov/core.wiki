@@ -11,9 +11,9 @@ One-To-One relationship is in which each row in one database table is linked to 
 
 		<relationships>
 			
-			<one-to-many refer="name-of-variable" refer_to="full-class-path-of-refer-variable" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+			<one-to-one refer="name-of-variable" refer_to="full-class-path-of-refer-variable" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
 				<property name="load">true/false</property>
-			</one-to-many>		
+			</one-to-one>		
 		    		
 		</relationships>		
 
