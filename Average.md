@@ -2,7 +2,7 @@
 	public final int avg(final String columnName) throws DatabaseException;
 ```
 
-<b>Example</b>: Calculate Average Based On Column Name Of Liquor Table.
+## Example: Calculate Average Based On Column Name Of Liquor Table.
 
 ```java
 	int average = 0;
