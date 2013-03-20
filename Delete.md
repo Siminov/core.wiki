@@ -52,6 +52,6 @@ Database class provides following API's to delete tuples from table.
 ```
 
 > <b>Note</b>
-> - Passing null or empty string as where clause will delete all tuples present in that particular table.
+> - Passing null or empty string as where clause will delete all tuples present in the table.
 
  
