@@ -2,7 +2,7 @@
 	public final void save() throws DatabaseException;
 ```
 
-<b>Example</b>: Saving Liquor Object.
+## Example: Saving Liquor Object.
 
 ```java
 	Liquor beer = new Liquor();
