@@ -2,6 +2,9 @@
 	public final void saveOrUpdate() throws DatabaseException;
 ```
 
+> <b>Note</b>
+> - If tuple is not present in table then it will insert it into table else it will update the tuple.
+
 ## Example: Save Or Update Liquor Object
 
 ```java
