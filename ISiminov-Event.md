@@ -1,6 +1,6 @@
 <b>ISiminov</b> is a event handler which automatically gets triggered when action happen in framework. Application have to provide implementation for <i>ISiminov</i> event notifier and register them with siminov.
 
-```
+```java
 public interface ISiminovEvents {
 
 	public void firstTimeSiminovInitialized();
@@ -17,7 +17,7 @@ It is triggered when siminov is initialized for first time. In this you can per
 - Example: Preparing initial data for application, which is required by application in its life
 time, Since it is to be done only once, therefore we will use <i>firstTimeSiminovInitialized</i> API.
 
-```
+```java
 public void firstTimeSiminovInitialized() {
 	new DatabaseUtils().prepareData();
 }
