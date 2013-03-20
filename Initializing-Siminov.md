@@ -5,7 +5,7 @@ There are two ways to initialize siminov.
 
 ## _**Initializing Siminov By Extending Application Class**_
 
-```
+```java
 public class ApplicationSiminov extends Application {
 
 	public void onCreate() { 
@@ -26,7 +26,7 @@ public class ApplicationSiminov extends Application {
 
 ## _**Initializing Siminov By Extending Activity Class**_
 
-```
+```java
 public class HomeActivity extends Activity {
 	
 	public void onCreate(Bundle savedInstanceState) {
