@@ -1,6 +1,7 @@
 Database class provides following API's to get count.
 
 - 1.
+
 ```java
 	public final int count() throws DatabaseException;
 ```
@@ -18,6 +19,7 @@ Database class provides following API's to get count.
 ```
 
 - 2.
+
 ```java
 	public final int count(final String whereClause) throws DatabaseException;
 ```
