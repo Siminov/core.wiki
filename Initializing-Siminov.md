@@ -59,7 +59,7 @@ Siminov provides <b>Initialization Layer</b> which handles the creation of datab
 #### 2. Initialize Resources Layer
 Any resource created by siminov framework is places in resource layer of siminov. You can use API's provided by Resources class to get required object.
 
-```
+```java
 public final class Resources {
 
 	public static Resources getInstance();
