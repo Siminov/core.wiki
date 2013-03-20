@@ -44,10 +44,10 @@
 ## 5. Database API's
 
 ### 5.2 Database Types
-- [Java - SQLite] ()
+- [Java - SQLite] (https://github.com/Siminov/andiorm/wiki/Java-to-SQLite-(Data-Types))
 
 ### 5.3 Basic Database APS's
-- [Create Database] ()
+- [Create Database] (https://github.com/Siminov/andiorm/wiki/Create-Database)
 - [Drop Database] ()
 - [Create Table] ()
 - [Drop Table] ()
