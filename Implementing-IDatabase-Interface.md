@@ -116,3 +116,51 @@ A pre-compiled statement that can be reused. The statement cannot return multipl
 		// Log It.
 	}
 ```
+
+## 5. Execute Fetch Query - executeFetchQuery(Query)
+
+Query the given table, returning a Cursor over the result set.
+
+<b>Example</b>
+
+```java
+	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	IDatabase database = null;
+		
+	try {
+		database = Database.createDatabase(databaseDescriptor);
+	} catch(DatabaseException databaseException) {
+		//Log It.
+	}
+
+	try {
+		database.executeFetchQuery(Query);
+	} catch(DatabaseException databaseException) {
+		// Log It.
+	}
+
+```
+
+## 6. Execute Method - executeMethod(Method Name, Parameters)
+Executes the method on database object.
+
+<b>Example</b>
+
+```java
+	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	IDatabase database = null;
+		
+	try {
+		database = Database.createDatabase(databaseDescriptor);
+	} catch(DatabaseException databaseException) {
+		//Log It.
+	}
+
+
+	try {
+		database.executeMethod(Method Name, Parameters);
+	} catch(DatabaseException databaseException) {
+		// Log It.
+	}
+```
+
