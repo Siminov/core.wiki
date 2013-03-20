@@ -1,6 +1,6 @@
 <b>IDatabase</b> is a event handler which automatically gets triggered when action happen with database. Application have to provide implementation for <i>IDatabase</i> event notifier and register them with siminov.
 
-```
+```java
 public interface IDatabase {
 
 	public void openOrCreate(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
