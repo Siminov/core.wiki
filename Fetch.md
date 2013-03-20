@@ -1,6 +1,6 @@
 Database class provides following API's to fetch data.
 
-## 1.
+## 1. Fetch all tuples from table
 
 ```java
 	public final Object[] fetch() throws DatabaseException;
@@ -17,7 +17,7 @@ Database class provides following API's to fetch data.
 	}
 ```
 
-## 2. 
+## 2. Fetch all tuples from table, but specific column names 
 
 ```java
 	public final Object[] fetch(final Iterator<String> columnNames) throws DatabaseException;
@@ -36,7 +36,7 @@ Database class provides following API's to fetch data.
 	}
 ```
 
-## 3.
+## 3. Fetch tuples based on where clause
 
 ```java
 	public final Object[] fetch(final String whereClause) throws DatabaseException;
@@ -55,7 +55,7 @@ Database class provides following API's to fetch data.
 	}
 ```
 
-## 4.
+## 4. Fetch tuples based on where clause, but only specified column names
 
 ```java
 	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames) throws DatabaseException;
@@ -75,7 +75,7 @@ Database class provides following API's to fetch data.
 	}
 ```
 
-## 5.
+## 5. Fetch tuples based on where clause, column names, and group them
 
 ```java
 	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames, final Iterator<String> groupBy) throws DatabaseException;
@@ -96,7 +96,7 @@ Database class provides following API's to fetch data.
 	}
 ```
 
-## 6.
+## 6. Fetch tuples based on where clause, column names, and group them based on having clause
 
 ```java
 	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames, final Iterator<String> groupBy, final String having) throws DatabaseException;
@@ -118,7 +118,7 @@ Database class provides following API's to fetch data.
 	}
 ```
 
-## 7.
+## 7. Fetch tuples based on where clause, column names, group by, having, and arrange them based on order
 
 ```java
 	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames, final Iterator<String> groupBy, final String having, final Iterator<String> orderBy) throws DatabaseException;
@@ -141,7 +141,7 @@ Database class provides following API's to fetch data.
 	}
 ```
 
-## 8.
+## 8. Fetch tuples based on where clause, column names, group by, having, order by, and set limit
 
 ```java
 	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames, final Iterator<String> groupBy, final String having, final Iterator<String> orderBy, final String limit) throws DatabaseException;
@@ -165,7 +165,7 @@ Database class provides following API's to fetch data.
 	}
 ```
 
-## 9.
+## 9. Fetch tuples based on manually providing query
 
 ```java
 	public final Object[] fetchManual(final String query) throws DatabaseException;
