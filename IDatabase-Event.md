@@ -36,3 +36,7 @@ It is triggered when a index is created on table. This API provides DatabaseMapp
 
 ###### 6. Index Dropped - indexDropped(DatabaseDescriptor, DatabaseMappingDescriptor, Index)
 It is triggered when a index is dropped from table. This API provides Database descriptor object, Database mapping descriptor object and Index object which defines table and index for which index is dropped.
+
+## Example: Siminov Template Application - IDatabase Event Handler
+
+![Example: Siminov Template Application - IDatabase Event Handler] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/isiminov_application_template_example.png "Example: Siminov Template Application - IDatabase Event Handler")
