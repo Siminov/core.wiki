@@ -2,7 +2,7 @@ Siminov handles all creation and initialization of database, it also provides AP
 
 - _**API**_
 
-```
+```java
 	public class Database {
 		public static IDatabase createDatabase(DatabaseDesriptor) throws DatabaseException;
 	}
@@ -11,22 +11,21 @@ Siminov handles all creation and initialization of database, it also provides AP
 
 - _**Example**_: Manually Creating Database.
 
-```
-		DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(name-of-database);
+```java
+	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(name-of-database);
 		
-		IDatabase database = null;
-		try {
-			database = Database.createDatabase(databaseDescriptor);
-		} catch(DatabaseException databaseException) {
-			//Log It.	
-		}
+	IDatabase database = null;
+	try {
+		database = Database.createDatabase(databaseDescriptor);
+	} catch(DatabaseException databaseException) {
+		//Log It.	
+	}
 
-
-		try {
-			database.openOrCreate(database_path + database_name);			
-		} catch {
-			//Log It.
-		}
+	try {
+		database.openOrCreate(database_path + database_name);			
+	} catch {
+		//Log It.
+	}
 ```
 
 > <b>Note</b>
