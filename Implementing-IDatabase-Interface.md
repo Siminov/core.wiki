@@ -21,4 +21,98 @@ public interface IDatabase {
 }
 ```
 
-## 1. Open Or Create - openOrCreate(Path):
+## 1. Open Or Create - openOrCreate(Path)
+Open/Create the database through Database Descriptor. By default add <b>CREATE_IF_NECESSARY</b> 
+flag so that if database does not exist it will create.
+
+<b>Example</b>
+
+```java
+	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	IDatabase database = null;
+		
+	try {
+		database = Database.createDatabase(databaseDescriptor);
+	} catch(DatabaseException databaseException) {
+		//Log It.
+	}
+
+
+	try {
+		database.openOrCreate(databasePath + databaseDescriptor.getDatabaseName());			
+	} catch(DatabaseException databaseException) {
+		// Log It.
+	}
+```
+
+## 2. Close - close()
+Close the existing opened database through Database Descriptor.
+
+<b>Example</b>: 
+
+```java
+	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	IDatabase database = null;
+		
+	try {
+		database = Database.createDatabase(databaseDescriptor);
+	} catch(DatabaseException databaseException) {
+		//Log It.
+	}
+
+
+	try {
+		database.close();
+	} catch(DatabaseException databaseException) {
+		// Log It.
+	}
+
+```
+
+## 3. Execute Query - executeQuery(Query)
+
+Execute a single SQL statement that is NOT a SELECT or any other SQL statement that returns data. It has no
+means to return any data (such as the number of affected rows). Instead, you're encouraged to use insert, update, delete, when possible.
+
+<b>Example</b>
+
+```java
+	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	IDatabase database = null;
+		
+	try {
+		database = Database.createDatabase(databaseDescriptor);
+	} catch(DatabaseException databaseException) {
+		//Log It.
+	}
+
+
+	try {
+		database.executeQuery(Query);
+	} catch(DatabaseException databaseException) {
+		// Log It.
+	}
+```
+
+## 4. Execute Bind Query - executeBindQuery(Query, Column Values)
+
+A pre-compiled statement that can be reused. The statement cannot return multiple rows, but 1x1 result sets are allowed.
+
+<b>Example</b>
+
+```java
+	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	IDatabase database = null;
+		
+	try {
+		database = Database.createDatabase(databaseDescriptor);
+	} catch(DatabaseException databaseException) {
+		//Log It.
+	}
+
+	try {
+		database.executeBindQuery(Query, Column Values);
+	} catch(DatabaseException databaseException) {
+		// Log It.
+	}
+```
