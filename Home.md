@@ -104,3 +104,11 @@
 ## 6. Database Encryption
 
 - [SQLCipher] (https://github.com/Siminov/andiorm/wiki/SQLCipher)
+
+## 7. Handling Libraries
+
+- [Setting Up A Library Project] ()
+
+- [Referencing A Library Project] ()
+
+- [Configure Application With Library] ()
