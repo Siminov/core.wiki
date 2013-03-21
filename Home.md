@@ -100,3 +100,7 @@
 
 ### 5.10 Implementing IDatabase Interface
 - [How To Implement] (https://github.com/Siminov/andiorm/wiki/Implementing-IDatabase-Interface)
+
+## 6. Database Encryption
+
+- [SQLCipher] ()
