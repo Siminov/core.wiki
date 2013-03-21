@@ -7,8 +7,4 @@
 - When the dialog closes, click <b>Apply</b> in the **Properties** window.
 - Click <b>OK</b> to close the <b>Properties</b> window.
 
-***
-
 ![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/referencing_a_library_project.png "")
-
-***
