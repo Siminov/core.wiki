@@ -1,0 +1,1 @@
+This is a general exception, which is thrown through basic Siminov API, if any exception occur while performing any tasks.
