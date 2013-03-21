@@ -107,8 +107,8 @@
 
 ## 7. Handling Libraries
 
-- [Setting Up A Library Project] ()
+- [Setting Up A Library Project] (https://github.com/Siminov/andiorm/wiki/Setting-Up-A-Library-Project)
 
-- [Referencing A Library Project] ()
+- [Referencing A Library Project] (https://github.com/Siminov/andiorm/wiki/Referencing-A-Library-Project)
 
-- [Configure Application With Library] ()
+- [Configure Application With Library] (https://github.com/Siminov/andiorm/wiki/Configure-Application-With-Library)
