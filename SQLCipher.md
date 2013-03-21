@@ -15,27 +15,27 @@ downloads/).
 - Configure SQLCipher in your application. Follow below steps:
     - (a). Copy <b>sqlcipher.jar</b>, <b>guava-r09.jar</b>, <b>commons-codec.jar</b> in your application libs folder.
 ***
-!(https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_1.png)
+![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_1.png)
 ***
 
     - (b). Copy dll file in your libs folder.
 ***
-!(https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_2.png)
+![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_2.png)
 ***
 
     - (c). Copy <b>icudt461.zip</b> in your application assets folder.
 ***
-!(https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_3.png)
+![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_3.png)
 ***
 
 - Download and copy <b>SQLCipherDatabaseImpl</b> class in one of your application's package.
 ***
-!(https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class.png)
+![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class.png)
 ***
 
 - Configure <b>SQLCipherDatabaseImpl</b> class in <b>DatabaseDescriptor.si.xml</b> file of your application.
 ***
-!(https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png)
+![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png)
 ***
 
 > <b>Note</b>
@@ -44,5 +44,5 @@ downloads/).
 ## Example: Siminov SQLCipher Template Application Structure
 
 ***
-!(https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup.png)
+![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup.png)
 ***
