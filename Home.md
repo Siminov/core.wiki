@@ -112,3 +112,18 @@
 - [Referencing A Library Project] (https://github.com/Siminov/andiorm/wiki/Referencing-A-Library-Project)
 
 - [Configure Application With Library] (https://github.com/Siminov/andiorm/wiki/Configure-Application-With-Library)
+
+## 8. Exceptions
+- [Siminov Exception] (https://github.com/Siminov/andiorm/wiki/Siminov-Exception)
+- [Deployment Exception] (https://github.com/Siminov/andiorm/wiki/Deployment-Exception)
+- [Database Exception] (https://github.com/Siminov/andiorm/wiki/Database-Exception)
+
+## 9. Siminov Architecture
+
+- [Deployment Layer] (https://github.com/Siminov/andiorm/wiki/Deployment-Layer)
+- [Resources Layer] (https://github.com/Siminov/andiorm/wiki/Resources-Layer)
+- [Database Layer] (https://github.com/Siminov/andiorm/wiki/Database-Layer)
+- [Model And Annotation Layer] (https://github.com/Siminov/andiorm/wiki/Model-and-Annotation-Layer)
+- [Parser Layer] (https://github.com/Siminov/andiorm/wiki/Parser-Layer)
+- [Utils Layer] (https://github.com/Siminov/andiorm/wiki/Utils-Layer)
+
