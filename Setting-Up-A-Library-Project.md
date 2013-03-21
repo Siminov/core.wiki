@@ -9,4 +9,4 @@ Siminov provides mechanism to configure ORM for your library projects.
 - Select the is Library check box and click <b>Apply</b>.
 - Click <b>OK</b> to close the properties window.
 
-![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/referencing_a_library_project.png "")
+![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/setting_up_a_library_project.png "")
