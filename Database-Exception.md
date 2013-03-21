@@ -4,15 +4,12 @@ This is general exception, which is thrown through Siminov database API's, if an
 public class DatabaseException extends RuntimeException {
 
 	public String getClassName() { }
-
 	public void setClassName(String className) { }
 
 	public String getMethodName() { }
-		
-	public void setMethodName(String methodName) { }
+        public void setMethodName(String methodName) { }
 
 	public String getMessage() { }
-
 	public void setMessage(String message) { }
  
 }
