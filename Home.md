@@ -75,7 +75,7 @@
 - [Count] (https://github.com/Siminov/andiorm/wiki/Count)
 - [Average] (https://github.com/Siminov/andiorm/wiki/Average)
 - [Sum] (https://github.com/Siminov/andiorm/wiki/Sum)
-- [Total] (tps://github.com/Siminov/andiorm/wiki/Total)
+- [Total] (https://github.com/Siminov/andiorm/wiki/Total)
 - [Minimum] (https://github.com/Siminov/andiorm/wiki/Minimum)
 - [Maximum] (https://github.com/Siminov/andiorm/wiki/Maximum)
 - [Group Concat] (https://github.com/Siminov/andiorm/wiki/Group-Concat)
