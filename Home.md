@@ -1,6 +1,6 @@
 # Siminov ORM (Object Relationship Mapping) - Android Wiki
 
-> Siminov ORM is an Object/Relational Mapping solution for Android environments. It maps data from an object model representation to a relational data model representation (and visa versa).
+> Siminov ORM is a open source Object/Relational Mapping solution for Android environments. It maps data from an object model representation to a relational data model representation (and visa versa).
 
 > Siminov ORM not only takes care of the mapping from Java classes to database tables (and from Java data types to SQL data types), but also provides data query and retrieval facilities.
 
@@ -124,4 +124,3 @@
 - [Model And Annotation Layer] (https://github.com/Siminov/andiorm/wiki/Model-and-Annotation-Layer)
 - [Parser Layer] (https://github.com/Siminov/andiorm/wiki/Parser-Layer)
 - [Utils Layer] (https://github.com/Siminov/andiorm/wiki/Utils-Layer)
-
