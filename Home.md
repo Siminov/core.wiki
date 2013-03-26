@@ -124,3 +124,6 @@
 - [Model And Annotation Layer] (https://github.com/Siminov/andiorm/wiki/Model-and-Annotation-Layer)
 - [Parser Layer] (https://github.com/Siminov/andiorm/wiki/Parser-Layer)
 - [Utils Layer] (https://github.com/Siminov/andiorm/wiki/Utils-Layer)
+
+
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/7a4fa4337bbaef7efea367892bcc7e12 "githalytics.com")](http://githalytics.com/Siminov/andiorm)
