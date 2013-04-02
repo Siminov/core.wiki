@@ -49,5 +49,5 @@ downloads/).
 ## Example: Siminov SQLCipher Template Application Structure
 
 ***
-![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup.png)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_setup.png?login=Siminov&token=64ad15640cafa3fe0de627a3427c3413)
 ***
