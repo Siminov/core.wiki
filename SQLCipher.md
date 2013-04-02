@@ -34,7 +34,7 @@ downloads/).
 - Download and copy <b>Siminov SQLCipher</b> jar in application libs folder.
 
 ***
-![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class.png)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_sqlcipher_template_application_add_siminov_sqlcipher_jar.png?login=Siminov&token=8c15b447073904b1faa46f4742b305f6)
 ***
 
 - To configure SQLCipher with Siminov add database type property as <b>sqlcipher</b> in <b>DatabaseDescriptor.si.xml</b>.
