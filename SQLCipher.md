@@ -31,16 +31,16 @@ downloads/).
 ![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_3.png)
 ***
 
-- Download and copy <b>SQLCipherDatabaseImpl</b> class in one of your application's package.
+- Download and copy <b>Siminov SQLCipher</b> jar in application libs folder.
 
 ***
 ![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class.png)
 ***
 
-- Configure <b>SQLCipherDatabaseImpl</b> class in <b>DatabaseDescriptor.si.xml</b> file of your application.
+- To configure SQLCipher with Siminov add database type property as <b>sqlcipher</b> in <b>DatabaseDescriptor.si.xml</b>.
 
 ***
-![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png?login=Siminov&token=90b0f25ec9f339de0beaa9ba10d9b3a4)
 ***
 
 > <b>Note</b>
