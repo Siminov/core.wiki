@@ -5,8 +5,8 @@ Database Descriptor is the one who defines the schema of database.
 
 <database-descriptor>
 
-    <!-- General Database Descriptor Properties -->    
-	    <!-- Mandatory Field -->
+        <!-- General Database Descriptor Properties -->    
+	        <!-- Mandatory Field -->
 	<property name="database_name">name_of_database_file</property>
 
 	        <!-- Optional Field (Default is sqlite)-->
