@@ -37,7 +37,7 @@ downloads/).
 ![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_sqlcipher_template_application_add_siminov_sqlcipher_jar.png?login=Siminov&token=8c15b447073904b1faa46f4742b305f6)
 ***
 
-- To configure SQLCipher with Siminov add database type property as <b>sqlcipher</b> in <b>DatabaseDescriptor.si.xml</b>.
+- To configure SQLCipher with Siminov add type property as <b>sqlcipher</b> in <b>DatabaseDescriptor.si.xml</b>.
 
 ***
 ![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png?login=Siminov&token=90b0f25ec9f339de0beaa9ba10d9b3a4)
