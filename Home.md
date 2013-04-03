@@ -98,8 +98,6 @@
 ### 5.9 Preparing Where Clause
 - [How To Use] (https://github.com/Siminov/andiorm/wiki/Preparing-Where-Clause)
 
-### 5.10 Implementing IDatabase Interface
-- [How To Implement] (https://github.com/Siminov/andiorm/wiki/Implementing-IDatabase-Interface)
 
 ## 6. Database Encryption
 
