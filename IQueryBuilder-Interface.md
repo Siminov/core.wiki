@@ -43,3 +43,53 @@ public interface IQueryBuilder {
 ```
 
 
+## 1. Generates Query To Create Table - formCreateTableQuery()
+Build query to create table.
+
+##2. Generates Query To Create Index - formCreateIndexQuery()
+Build query to create index on table.
+
+##3. Generates Query To Drop Table - formDropTableQuery()
+Build query to drop table from database.
+
+##4. Generates Query To Drop Index - formDropIndexQuery()
+Build query to drop index from table.
+
+##5. Generates Query To Fetch Tuples - formFetchQuery()
+Build query to fetch data from table.
+
+##6. Generates Query To Save Tuple - formSaveBindQuery()
+Build query to save data in table.
+
+##7. Generates Bind Query To Update Tuple - formUpdateBindQuery()
+Build query to update data in table.
+
+##8. Generates Query To Delete Tuples - formDeleteQuery()
+Build query to delete data from table.
+
+##9. Generates Query To Get Count Of Tuples - formCountQuery()
+Build query to get count of tuples.
+
+##10. Generates Query To Get Average Of Tuples - formAvgQuery()
+Build query to get average of tuples. 
+
+##11. Generates Query To Get Maximum Value Of Tuples - formMaxQuery()
+Build query to get maximum of tuples.
+
+##12. Generates Query To Get Minimum Value Of Tuples - formMinQuery()
+Build query to get minimum of tuples.
+
+##13. Generates Query To Get Group Concat Of Tuples - formGroupConcatQuery()
+Build query to get group concat of tuples.
+
+##14. Generates Query To Get Sum Of Tuples - formSumQuery()
+Build query to get sum of tuples.
+
+##15. Generates Query To Get Total Of Tuples - formTotalQuery()
+Build query to get total of tuples.
+
+##16. Generates Query To Create Trigger - formTriggers()
+Build query to generate trigger.
+
+##17. Generates Query To Create Foreign Keys - formForeignKeys()
+Build query to generate foreign keys of table.
