@@ -105,6 +105,12 @@
 
 - [SQLCipher] (https://github.com/Siminov/andiorm/wiki/SQLCipher)
 
+## 7. Database Layer
+
+- [IDatabase Interface] (https://github.com/Siminov/andiorm/wiki/IDatabase-Interface)
+- [IDataTypeHandler Interface] (https://github.com/Siminov/andiorm/wiki/IDataTypeHandler-Interface)
+- [IQueryBuilder Interface] (https://github.com/Siminov/andiorm/wiki/IQueryBuilder-Interface)
+
 ## 7. Handling Libraries
 
 - [Setting Up A Library Project] (https://github.com/Siminov/andiorm/wiki/Setting-Up-A-Library-Project)
