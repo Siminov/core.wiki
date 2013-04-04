@@ -21,13 +21,6 @@ Database Descriptor is the one who defines the schema of database.
 		<!-- Optional Field (Default is false) -->
 	<property name="external_storage">true/false</property>
 
-		
-	<!-- Attributes Are Used To Pass Additional Parameters To Database -->
-		<!-- Optional Field -->
-	<attributes>
-	    <attribute name="name_of_attribute">value_of_attribute</attribute>
-	</attributes>
-
 				
 	<!-- Database Mapping Descriptor Paths Needed Under This Database Descriptor -->	
 	        <!-- Optional Field -->
@@ -91,26 +84,21 @@ Database Descriptor is the one who defines the schema of database.
 
 - _**external_storage**_: It specifies whether database resources needs to be saved on external storage or not (SDCard). It is optional field. Default is false.
 
-###### 2. Attributes.
-> <b>Note</b>
-> - Attributes are used to pass additional parameters to database.
-> - It is stored as key value pair.
-
-###### 3. Paths Of Database Mapping Descriptor Needed Under This Database Descriptor.
+###### 2. Paths Of Database Mapping Descriptor Needed Under This Database Descriptor.
 
 > <b>Note</b>
 > - Provide full database mapping descriptor file path if you have used XML format to define ORM.
 > - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
 
 
-###### 4. Paths Of Library Descriptor Needed Under This Database Descriptor.
+###### 3. Paths Of Library Descriptor Needed Under This Database Descriptor.
 
 > <b>Note</b>
 > - Provide full package name under which LibraryDescriptor.si.xml file is placed.
 > - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
 
 
-###### 5. Important points about DatabaseDescriptor.si.xml
+###### 4. Important points about DatabaseDescriptor.si.xml
 
 > <b>Note</b>
 > - You can specify any name for DatabaseDescriptor.si.xml file.
