@@ -40,7 +40,7 @@ downloads/).
 -  To configure SQLCipher with Siminov add type property as <b>sqlcipher</b> and <b>password</b> attribute in <b>DatabaseDescriptor.si.xml</b>.
 
 ***
-![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png?login=Siminov&token=90b0f25ec9f339de0beaa9ba10d9b3a4)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_application_is_locking_enable_example.png?login=Siminov&token=7ce268af9195ed52a9d8449272f5a502)
 ***
 
 > <b>Note</b>
