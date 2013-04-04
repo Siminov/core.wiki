@@ -42,6 +42,13 @@ Library Descriptor is the one who defines the properties of library.
 
 ```
 
+> <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
+> - Get Properties - getProperties(): It will return all properties associated with Library Descriptor.
+> - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
+> - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
+> - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Library Descriptor properties.
+> - Remove Property - removeProperty(Name of Property): It will remove property from Library Descriptor properties based on name provided.
+
 
 ## Library Descriptor Elements
 
@@ -65,5 +72,4 @@ Library Descriptor is the one who defines the properties of library.
 ## Example: Siminov Template Application - Library Descriptor
 
 ![Siminov Template Application] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_library_template_path_example.png "Siminov Template Application")
-
 
