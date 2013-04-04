@@ -19,6 +19,7 @@
 
 ## 2. Building Application
 
+- [Siminov Descriptors] (https://github.com/Siminov/andiorm/wiki/Siminov-Descriptors)
 - [Configuring Application Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Application-Descriptor)
 - [Configuring DatabaseDescriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Database-Descriptor)
 - [Configuring Library Descriptor] (https://github.com/Siminov/andiorm/wiki/Configuring-Library-Descriptor)
