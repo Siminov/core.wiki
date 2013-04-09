@@ -54,7 +54,7 @@
 - [Drop Table] (https://github.com/Siminov/andiorm/wiki/Drop-Table)
 - [Create Index] (https://github.com/Siminov/andiorm/wiki/Create-Index)
 - [Drop Index] (https://github.com/Siminov/andiorm/wiki/Drop-Index)
-- [Fetch] (https://github.com/Siminov/andiorm/wiki/Fetch)
+- [Select] (https://github.com/Siminov/andiorm/wiki/Select)
 - [Save] (https://github.com/Siminov/andiorm/wiki/Save)
 - [Update] (https://github.com/Siminov/andiorm/wiki/Update)
 - [Save Or Update] (https://github.com/Siminov/andiorm/wiki/Save-Or-Update)
