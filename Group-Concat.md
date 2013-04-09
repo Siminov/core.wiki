@@ -153,6 +153,7 @@ public interface IGroupConcatClause {
 	public IGroupConcat in(String...values);
 
 }
+```
 
 ***
 ### Example: 
