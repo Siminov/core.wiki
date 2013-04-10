@@ -3,7 +3,7 @@ Database class provides following API's to fetch tuples from table.
 ## 1. Select API
 
 ```java
-	public IFetch select() throws DatabaseException;
+	public ISelect select() throws DatabaseException;
 ```
 
 - _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
