@@ -205,7 +205,7 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 ### Example: Select Liquor Where Type Equal To RUM.
 
 ```java
-        String query = "SELECT * FROM LIQUOR";
+       String query = "SELECT * FROM LIQUOR";
 	
 	Liquor[] liquors = null;
 	try {
