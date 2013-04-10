@@ -6,101 +6,101 @@ Database class provides following API's to fetch tuples from table.
 	public IFetch select() throws DatabaseException;
 ```
 
-- _**IFetch**_: Exposes API's to provide information based on which tuples will be fetched from table.
+- _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
 
 ```java
 
-public interface IFetch {
+public interface ISelect {
 
 	/**
 	 * Used to specify DISTINCT condition.
-	 * @return ICount Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch distinct();
+	public ISelect distinct();
 	
 	/**
 	 * Column name of which condition will be specified.
 	 * @param column Name of column.
-	 * @return IFetchClause Interface.
+	 * @return ISelectClause Interface.
 	 */
-	public IFetchClause where(String column);
+	public ISelectClause where(String column);
 	
 	/**
 	 * Used to provide manually created Where clause, instead of using API's.
 	 * @param whereClause Manually created where clause.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch whereClause(String whereClause);
+	public ISelect whereClause(String whereClause);
 	
 	/**
 	 * Used to specify AND condition between where clause.
 	 * @param column Name of column on which condition need to be specified.
-	 * @return IFetchClause Interface.
+	 * @return ISelectClause Interface.
 	 */
-	public IFetchClause and(String column);
+	public ISelectClause and(String column);
 	
 	/**
 	 * Used to specify OR condition between where clause.
 	 * @param column Name of column on which condition need to be specified.
-	 * @return IFetchClause Interface.
+	 * @return ISelectClause Interface.
 	 */
-	public IFetchClause or(String column);
+	public ISelectClause or(String column);
 	
 	/**
 	 * Used to specify ORDER BY keyword to sort the result-set.
 	 * @param columns Name of columns which need to be sorted.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch orderBy(String...columns);
+	public ISelect orderBy(String...columns);
 	
 	/**
 	 * Used to specify ORDER BY ASC keyword to sort the result-set in ascending order.
 	 * @param columns Name of columns which need to be sorted.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch ascendingOrderBy(String...columns);
+	public ISelect ascendingOrderBy(String...columns);
 	
 	/**
 	 * Used to specify ORDER BY DESC keyword to sort the result-set in descending order.
 	 * @param columns Name of columns which need to be sorted.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch descendingOrderBy(String...columns);
+	public ISelect descendingOrderBy(String...columns);
 
 	/**
 	 * Used to specify the range of data need to fetch from table.
 	 * @param limit LIMIT of data.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch limit(int limit);
+	public ISelect limit(int limit);
 	
 	/**
 	 * Used to specify GROUP BY statement in conjunction with the aggregate functions to group the result-set by one or more columns.
 	 * @param columns Name of columns.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch groupBy(String...columns);
+	public ISelect groupBy(String...columns);
 	
 	/**
 	 * Used to specify HAVING clause to SQL because the WHERE keyword could not be used with aggregate functions.
 	 * @param column Name of column on which condition need to be applied.
-	 * @return IFetchClause Interface.
+	 * @return ISelectClause Interface.
 	 */
-	public IFetchClause having(String column);
+	public ISelectClause having(String column);
 	
 	/**
 	 * Used to provide manually created Where clause, instead of using API's.
 	 * @param havingClause Where clause.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch havingClause(String havingClause);
+	public ISelect havingClause(String havingClause);
 	
 	/**
 	 * Used to provide name of columns only for which data will be fetched.
 	 * @param column Name of columns.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch columns(String...columns);
+	public ISelect columns(String...columns);
 	
 	/**
 	 * Used to get tuples, this method should be called in last to get tuples from table.
@@ -113,74 +113,74 @@ public interface IFetch {
 
 ```
 
-- _**IFetchClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+- _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
 
 ```java
-public interface IFetchClause {
+public interface ISelectClause {
 
 	/**
 	 * Used to specify EQUAL TO (=) condition.
 	 * @param value Value for which EQUAL TO (=) condition will be applied.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch equalTo(String value);
+	public ISelect equalTo(String value);
 
 	/**
 	 * Used to specify NOT EQUAL TO (!=) condition.
 	 * @param value Value for which NOT EQUAL TO (=) condition will be applied.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch notEqualTo(String value);
+	public ISelect notEqualTo(String value);
 	
 	/**
 	 * Used to specify GREATER THAN (>) condition.
 	 * @param value Value for while GREATER THAN (>) condition will be specified.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch greaterThan(String value);
+	public ISelect greaterThan(String value);
 	
 	/**
 	 * Used to specify GREATER THAN EQUAL (>=) condition.
 	 * @param value Value for which GREATER THAN EQUAL (>=) condition will be specified.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch greaterThanEqual(String value);
+	public ISelect greaterThanEqual(String value);
 	
 	/**
 	 * Used to specify LESS THAN (<) condition.
 	 * @param value Value for which LESS THAN (<) condition will be specified.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch lessThan(String value);
+	public ISelect lessThan(String value);
 	
 	/**
 	 * Used to specify LESS THAN EQUAL (<=) condition.
 	 * @param value Value for which LESS THAN EQUAL (<=) condition will be specified.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch lessThanEqual(String value);
+	public ISelect lessThanEqual(String value);
 	
 	/**
 	 * Used to specify BETWEEN condition.
 	 * @param start Start Range.
 	 * @param end End Range.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch between(String start, String end);
+	public ISelect between(String start, String end);
 	
 	/**
 	 * Used to specify LIKE condition.
 	 * @param like LIKE condition.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch like(String like);
+	public ISelect like(String like);
 	
 	/**
 	 * Used to specify IN condition.
 	 * @param values Values for IN condition.
-	 * @return IFetch Interface.
+	 * @return ISelect Interface.
 	 */
-	public IFetch in(String...values);
+	public ISelect in(String...values);
 	
 }
 
@@ -198,7 +198,7 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 ## 2. Select Manually API
 
 ```java
-	public IFetch select(String query) throws DatabaseException;
+	public ISelect select(String query) throws DatabaseException;
 ```
 
 
