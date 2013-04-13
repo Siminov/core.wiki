@@ -96,10 +96,6 @@
 ### 5.8 Making Transaction Thread Safe
 - [How It Works] (https://github.com/Siminov/andiorm/wiki/Making-Transaction-Thread-Safe)
 
-### 5.9 Preparing Where Clause
-- [How To Use] (https://github.com/Siminov/andiorm/wiki/Preparing-Where-Clause)
-
-
 ## 6. Database Encryption
 
 - [SQLCipher] (https://github.com/Siminov/andiorm/wiki/SQLCipher)
