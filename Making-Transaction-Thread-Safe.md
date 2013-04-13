@@ -10,6 +10,6 @@ Configuring transaction thread-safe in siminov. To enable/disable transaction t
 
 ***
 
-![Siminov Template Application - IS Locking Enable] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_application_is_locking_enable_example.png "Siminov Template Application - IS Locking Enable")
+![Siminov Template Application - IS Locking Enable] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_application_is_locking_enable_example.png "Siminov Template Application - IS Locking Enable")
 
 ***
