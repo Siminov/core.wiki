@@ -1,4 +1,4 @@
-- Download Siminov ORM jar from https://github.com/Siminov/andiorm/raw/master/build/siminov-orm.jar
+- Download Siminov ORM jar from http://siminov.github.io/andiorm/builds.html
 - Add Siminov ORM jar into your application libs folder.
 
 ***
