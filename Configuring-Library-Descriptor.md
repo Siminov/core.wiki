@@ -71,5 +71,4 @@ Library Descriptor is the one who defines the properties of library.
 
 ## Example: Siminov Template Application - Library Descriptor
 
-![Siminov Template Application] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_library_template_path_example.png "Siminov Template Application")
-
+![Siminov Template Application] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_library_template_path_example.png "Siminov Template Application")
