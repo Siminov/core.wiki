@@ -16,31 +16,31 @@ downloads/).
     - (a). Copy <b>sqlcipher.jar</b>, <b>guava-r09.jar</b>, <b>commons-codec.jar</b> in your application libs folder.
 
 ***
-![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_1.png)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_setup_1.png)
 ***
 
     - (b). Copy dll file in your libs folder.
 
 ***
-![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_2.png)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_setup_2.png)
 ***
 
     - (c). Copy <b>icudt461.zip</b> in your application assets folder.
 
 ***
-![] (https://raw.github.com/Siminov/andiormdocres/master/document-resources/siminov_template_sqlcipher_application_setup_3.png)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_setup_3.png)
 ***
 
 - Download and copy <b>Siminov SQLCipher</b> jar in application libs folder.
 
 ***
-![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_sqlcipher_template_application_add_siminov_sqlcipher_jar.png?login=Siminov&token=8c15b447073904b1faa46f4742b305f6)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_sqlcipher_template_application_add_siminov_sqlcipher_jar.png)
 ***
 
 -  To configure SQLCipher with Siminov add type property as <b>sqlcipher</b> and <b>password</b> attribute in <b>DatabaseDescriptor.si.xml</b>.
 
 ***
-![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png?login=Siminov&token=90b0f25ec9f339de0beaa9ba10d9b3a4)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png)
 ***
 
 > <b>Note</b>
@@ -49,5 +49,5 @@ downloads/).
 ## Example: Siminov SQLCipher Template Application Structure
 
 ***
-![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_setup.png?login=Siminov&token=64ad15640cafa3fe0de627a3427c3413)
+![] (https://raw.github.com/Siminov/andiorm/doc-resources/document-resources/siminov_template_sqlcipher_application_setup.png)
 ***
