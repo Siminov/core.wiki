@@ -18,4 +18,4 @@ It holds Model POJO classes and Annotation defination required for database map
 It contain parses which parses all descriptor defined by application.
 
 - _**Utils Layer**_ 
-It provides util classes which provides additional benites.
+It provides util classes which provides additional benefits.
