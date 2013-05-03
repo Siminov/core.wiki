@@ -1,57 +1,55 @@
 Database class provides following API's to delete tuples from table.
 
-- 1.
-
 ```java
-	public final void delete() throws DatabaseException { }
+	public IDelete void delete() throws DatabaseException { }
 ```
 
-<b>Example</b>: Delete All Tuples Of Liquor Table
-
-```java
-	Liquor beer = new Liquor();
-	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
-	beer.setDescription(applicationContext.getString(R.string.beer_description));
-	beer.setHistory(applicationContext.getString(R.string.beer_history));
-	beer.setLink(applicationContext.getString(R.string.beer_link));
-	beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
-  
-	try {
-		beer.delete();
-	} catch(DatabaseException de) {
-		//Log it.
-	}
-```
-
-- 2.
-
-```java
-	public final void delete(final String whereClause) throws DatabaseException { }
-```
-
-<b>Example</b>: 
+## IDelete
 
 ```java
 
-	String whereClause = Liquor.LIQUOR_TYPE + "='" + Liquor.LIQUOR_TYPE_BEER + "'";
-  
-	try {
-		new Liquor().delete(whereClause);
-	} catch(DatabaseException de) {
-		//Log it.
-	}
+public interface IDelete {
 
+	public IDeleteClause where(String column);
+	
+	public IDelete whereClause(String whereClause); 
 
-	OR
+	public IDeleteClause and(String column);
+	
+	public IDeleteClause or(String column);
 
-	try {
-		new Liquor().delete("");
-	} catch(DatabaseException de) {
-		//Log it.
-	}
+	public Object execute() throws DatabaseException;
+
+}
 ```
 
-> <b>Note</b>
-> - Passing null or empty string as where clause will delete all tuples present in the table.
+## IDeleteClause
 
- 
+```java
+
+public interface IDeleteClause {
+
+	public String INTERFACE_NAME = IDeleteClause.class.getName();
+
+	public IDelete equalTo(String value);
+
+	public IDelete notEqualTo(String value);
+	
+	public IDelete greaterThan(String value);
+	
+	public IDelete greaterThanEqual(String value);
+	
+	public IDelete lessThan(String value);
+	
+	public IDelete lessThanEqual(String value);
+	
+	public IDelete between(String start, String end);
+	
+	public IDelete like(String like);
+	
+	public IDelete in(String...values);
+
+}
+
+```
+
