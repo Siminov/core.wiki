@@ -4,7 +4,7 @@ Siminov Framework provides easy configuration property in ApplicationDescriptor
 
 ***
 
-![Siminov Template Application - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/android-orm/doc-resources/document-resources/siminov_application_template_application_descriptor_load_example.png "Siminov Template Application - ApplicationDescriptor.si.xml")
+![Siminov Template Application - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_application_template_application_descriptor_load_example.png "Siminov Template Application - ApplicationDescriptor.si.xml")
 
 ***
 
