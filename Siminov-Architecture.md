@@ -1,6 +1,6 @@
 Siminov Framework is divided into Six different layers
 
-![] (https://raw.github.com/Siminov/android-orm/doc-resources/document-resources/siminov_layers.png "")
+![] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_layers.png "")
 
 - _**Deployment Layer**_
 When application starts for first time it does not have its database's. Siminov provides deployment layer, it creates application database's by reading all descriptors from application assests and its libraries.
