@@ -85,7 +85,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-orm/doc-resources/document-resources/siminov_template_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -121,4 +121,4 @@ It contains events associated with database operations. such as <b>databaseCreat
 
 ## Example: Siminov Template Application - Application Descriptor
 
-![Siminov Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/document-resources/siminov_application_template_application_descriptor_path_example.png "Siminov Template Application")
+![Siminov Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_application_template_application_descriptor_path_example.png "Siminov Template Application")
