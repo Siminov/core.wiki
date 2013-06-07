@@ -39,4 +39,4 @@ It is triggered when siminov is shutdown.
 
 ## Example: Siminov Template Application - ISiminov Event Handler
 
-![Example: Siminov Template Application - ISiminov Event Handler] (https://raw.github.com/Siminov/android-orm/doc-resources/document-resources/isiminov_application_template_example.png "Example: Siminov Template Application - ISiminov Event Handler")
+![Example: Siminov Template Application - ISiminov Event Handler] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/isiminov_application_template_example.png "Example: Siminov Template Application - ISiminov Event Handler")
