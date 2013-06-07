@@ -7,4 +7,4 @@
 - When the dialog closes, click <b>Apply</b> in the **Properties** window.
 - Click <b>OK</b> to close the <b>Properties</b> window.
 
-![] (https://raw.github.com/Siminov/android-orm/doc-resources/document-resources/referencing_a_library_project.png "")
+![] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/referencing_a_library_project.png "")
