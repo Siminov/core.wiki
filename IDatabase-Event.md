@@ -39,4 +39,4 @@ It is triggered when a index is dropped from table. This API provides Database d
 
 ## Example: Siminov Template Application - IDatabase Event Handler
 
-![Example: Siminov Template Application - IDatabase Event Handler] (https://raw.github.com/Siminov/android-orm/doc-resources/document-resources/idatabase_application_template_example.png "Example: Siminov Template Application - IDatabase Event Handler")
+![Example: Siminov Template Application - IDatabase Event Handler] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/idatabase_application_template_example.png "Example: Siminov Template Application - IDatabase Event Handler")
