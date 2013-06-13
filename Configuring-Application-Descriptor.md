@@ -116,7 +116,7 @@ It contains events associated with database operations. such as <b>databaseCreat
 
 > <b>Note</b>
 > - Application descriptor le name should always be same as ApplicationDescriptor.si.xml only.
-> - It should always be in root folder of application assests.
+> - It should always be in root folder of application assets.
 
 
 ## Example: Siminov Template Application - Application Descriptor
