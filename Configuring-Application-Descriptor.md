@@ -34,7 +34,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 	<!-- Event Handlers Implemented By Application (zero-to-many) -->	
 		<!-- Optional Field's -->
 	<event-handlers>
-		<event-handler>full_class_path_of_event_handler_(ICoreHandler/IDatabaseHandler)</event-handler>
+		<event-handler>full_class_path_of_event_handler_(ISiminovHandler/IDatabaseHandler)</event-handler>
 	</event-handlers>
 
 </siminov>
