@@ -1,7 +1,7 @@
 Database class provides following API's to delete tuples from table.
 
 ```java
-	public IDelete void delete() throws DatabaseException { }
+	public IDelete delete() throws DatabaseException { }
 ```
 
 ## IDelete
