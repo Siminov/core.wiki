@@ -9,8 +9,8 @@ Siminov Framework provides easy configuration property in ApplicationDescriptor
 ***
 
 
-Basically to map entity and database table, siminov need DatabaseMappingDescriptor object which defines relation between entity and database table, this object is created by reading DatabaseMappingDescriptor.si.xml file defined by application.
+Basically to map entity and database table, Siminov need DatabaseMappingDescriptor object which defines relation between entity and database table, this object is created by reading DatabaseMappingDescriptor.si.xml file defined by application.
 
-- _**Lazy Initialization (load_initially = true)**_: If load initially is set to true then siminov will load all descriptors at time of siminov initialization and will create all its corresponding DatabaseMappingDescriptor objects, and place them in resources layer of siminov.
+- _**Lazy Initialization (load_initially = true)**_: If load initially is set to true then Siminov will load all descriptors at time of siminov initialization and will create all its corresponding DatabaseMappingDescriptor objects, and place them in resources layer of Siminov.
 
-- _**Lazy Initialization (load_initially = false)**_: If load initially is set to false then siminov will not load all descriptors at time of siminov initialization. It will load descriptor only when it is required by siminov.
+- _**Lazy Initialization (load_initially = false)**_: If load initially is set to false then Siminov will not load all descriptors at time of Siminov initialization. It will load descriptor only when it is required by Siminov.
