@@ -43,10 +43,10 @@
 
 ## 5. Database API's
 
-### 5.2 Database Types
+#### 5.1 Database Types
 - [Java - SQLite] (https://github.com/Siminov/android-orm/wiki/Java-to-SQLite-Data-Types)
 
-### 5.3 Basic Database APS's
+#### 5.2 Basic Database APS's
 - [Create Database] (https://github.com/Siminov/android-orm/wiki/Create-Database)
 - [Drop Database] (https://github.com/Siminov/android-orm/wiki/Drop-Database)
 - [Create Table] (https://github.com/Siminov/android-orm/wiki/Create-Table)
@@ -59,7 +59,7 @@
 - [Save Or Update] (https://github.com/Siminov/android-orm/wiki/Save-Or-Update)
 - [Delete] (https://github.com/Siminov/android-orm/wiki/Delete)
 
-### 5.4 Database Utils API's
+#### 5.3 Database Utils API's
 - [Get Database Descriptor] (https://github.com/Siminov/android-orm/wiki/Get-Database-Descriptor)
 - [Get Database Mapping Descriptor] (https://github.com/Siminov/android-orm/wiki/Get-Database-Mapping-Descriptor)
 - [Get Table Name] (https://github.com/Siminov/android-orm/wiki/Get-Table-Name)
@@ -71,7 +71,7 @@
 - [Get Unique Fields] (https://github.com/Siminov/android-orm/wiki/Get-Unique-Fields)
 - [Get Foreign Keys] (https://github.com/Siminov/android-orm/wiki/Get-Foreign-Keys)
 
-### 5.5 Database Aggregation API's
+#### 5.4 Database Aggregation API's
 - [Count] (https://github.com/Siminov/android-orm/wiki/Count)
 - [Average] (https://github.com/Siminov/android-orm/wiki/Average)
 - [Sum] (https://github.com/Siminov/android-orm/wiki/Sum)
@@ -80,19 +80,19 @@
 - [Maximum] (https://github.com/Siminov/android-orm/wiki/Maximum)
 - [Group Concat] (https://github.com/Siminov/android-orm/wiki/Group-Concat)
 
-### 5.6 Database Transaction API's
+#### 5.5 Database Transaction API's
 - [Begin Transaction] (https://github.com/Siminov/android-orm/wiki/Begin-Transaction)
 - [Commit Transaction] (https://github.com/Siminov/android-orm/wiki/Commit-Transaction)
 - [End Transaction] (https://github.com/Siminov/android-orm/wiki/End-Transaction)
 
-### 5.7 Handling Database Relationship's
+#### 5.6 Handling Database Relationship's
 - [One to One] (https://github.com/Siminov/android-orm/wiki/One-to-One)
 - [One to Many] (https://github.com/Siminov/android-orm/wiki/One-to-Many)
 - [Many to One] (https://github.com/Siminov/android-orm/wiki/Many-to-One)
 - [Many to Many] (https://github.com/Siminov/android-orm/wiki/Many-to-Many)
 
 
-### 5.8 Making Transaction Thread Safe
+#### 5.7 Making Transaction Thread Safe
 - [How It Works] (https://github.com/Siminov/android-orm/wiki/Making-Transaction-Thread-Safe)
 
 ## 6. Database Encryption
