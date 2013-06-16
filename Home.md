@@ -43,7 +43,7 @@
 
 ## 5. Database API's
 
-#### 5.1 Database Types
+#### 5.1 Data Types
 - [Java - SQLite] (https://github.com/Siminov/android-orm/wiki/Java-to-SQLite-Data-Types)
 
 #### 5.2 Basic Database APS's
