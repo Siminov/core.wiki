@@ -44,7 +44,7 @@ public class DatabaseMappingDescriptor {
 
 
 ```java
-                                            Example: Siminov Template Application
+                                            Example: Siminov Hybrid Template Application
 
 @Table(tableName=Liquor.TABLE_NAME)
 @Indexes({
