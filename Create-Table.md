@@ -10,27 +10,27 @@ There are three ways to create table in database.
 	<table table_name="LIQUOR" class_name="siminov.orm.template.model.Liquor">
 		
 		<column variable_name="liquorType" column_name="LIQUOR_TYPE">
-			<property name="type">TEXT</property>
+			<property name="type">java.lang.String</property>
 			<property name="primary_key">true</property>
 			<property name="not_null">true</property>
 			<property name="unique">true</property>
 		</column>		
 
 		<column variable_name="description" column_name="DESCRIPTION">
-			<property name="type">TEXT</property>
+			<property name="type">java.lang.String</property>
 		</column>
 
 		<column variable_name="history" column_name="HISTORY">
-			<property name="type">TEXT</property>
+			<property name="type">java.lang.String</property>
 		</column>
 
 		<column variable_name="link" column_name="LINK">
-			<property name="type">TEXT</property>
+			<property name="type">java.lang.String</property>
 			<property name="default">www.wikipedia.org</property>
 		</column>
 
 		<column variable_name="alcholContent" column_name="ALCHOL_CONTENT">
-			<property name="type">TEXT</property>
+			<property name="type">java.lang.String</property>
 		</column>
 
 		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
@@ -309,5 +309,4 @@ try {
 		//Log It.
 	}
 ```
-
 
