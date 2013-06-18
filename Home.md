@@ -126,4 +126,4 @@
 - [Utils Layer] (https://github.com/Siminov/android-orm/wiki/Utils-Layer)
 
 
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/7a4fa4337bbaef7efea367892bcc7e12 "githalytics.com")](http://githalytics.com/Siminov/android-orm)
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/3601cb9bfc8cadf6cc5899fb89bd8649 "githalytics.com")](http://githalytics.com/Siminov/android-orm)
