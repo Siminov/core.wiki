@@ -12,6 +12,9 @@ Database Descriptor is the one who defines the schema of database.
 	        <!-- Optional Field (Default is sqlite)-->
 	<property name="type">type_of_database</property>
 
+	        <!-- Mandatory Field -->
+	<property name="version">database_version</property>
+
 		<!-- Optional Field -->
 	<property name="description">database_description</property>
 
@@ -82,6 +85,8 @@ Database Descriptor is the one who defines the schema of database.
 ***
 
 - _**type**_: It defines the type of database. It is optional field. Default is sqlite.
+
+- _**version**_*: Version of database. It is mandatory field. This field is used for database upgradation.
 
 - _**descriptor**_: Description of database. It is optional field.
 
