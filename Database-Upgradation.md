@@ -37,3 +37,7 @@ Siminov provides easy way to upgrade application database. It only support addin
 
 </database-descriptor>
 ```
+
+
+> <b>Note</b>
+> - Database Version should not contain decimal value.
