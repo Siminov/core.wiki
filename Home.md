@@ -95,9 +95,9 @@
 #### 5.7 Making Transaction Thread Safe
 - [How It Works] (https://github.com/Siminov/android-orm/wiki/Making-Transaction-Thread-Safe)
 
-## 6. Database Upgradation
+## 6. Database Upgrade
 
-- [Siminov Database Version Handling] (https://github.com/Siminov/android-orm/wiki/Database-Upgradation)
+- [Siminov Database Version Handling] (https://github.com/Siminov/android-orm/wiki/Database-Upgrade)
 
 ## 6. Database Encryption
 
