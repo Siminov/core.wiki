@@ -5,9 +5,9 @@
 ## Example: Get Database Mapping Descriptor Object Related To Liquor Table.
 
 ```java
-	DatabaseMapping databaseMapping = null;
+	DatabaseMappingDescriptor databaseMappingDescriptor = null;
 	try {
-		databaseMapping = new Liquor().getDatabaseMapping();
+		databaseMappingDescriptor = new Liquor().getDatabaseMappingDescriptor();
 	} catch(DatabaseException de) {
 		//Log it.
 	}
