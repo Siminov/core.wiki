@@ -296,128 +296,297 @@ public class ApplicationDescriptor implements IDescriptor {
 ## 2. siminov.orm.model.DatabaseDescriptor
 
 ```java
+
 /**
- Exposes methods to GET and SET Database Descriptor information as per define in DatabaseDescriptor.si.xml file by application.
+ * Exposes methods to GET and SET Database Descriptor information as per define in DatabaseDescriptor.si.xml file by application.
+	<p>
+		<pre>
+		
+Example:
+	{@code
+	
+	<database-descriptor>
+	
+	    <!-- General Database Descriptor Properties -->
+	    
+		    <!-- Mandatory Field -->
+		<property name="database_name">name_of_database_file</property>
+	
+			<!-- Optional Field (Default is sqlite)-->
+		<property name="type">type_of_database</property>
+	
+			<!-- Mandatory Field -->
+		<property name="version">database_version</property>
+				
+			<!-- Optional Field -->
+		<property name="description">database_description</property>
+	
+			<!-- Optional Field (Default is false) -->
+		<property name="transaction_safe">true/false</property>
+		
+			<!-- Optional Field (Default is false) -->
+		<property name="external_storage">true/false</property>
+			
+	
+	
+		<!-- Database Mapping Descriptor Paths Needed Under This Database Descriptor -->
+		
+			<!-- Optional Field -->
+		<database-mapping-descriptors>
+			<database-mapping-descriptor>full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
+		</database-mapping-descriptors>
+		
+	</database-descriptor>
+
+	}
+	
+		</pre>
+	</p>
 */
-public final class DatabaseDescriptor {
+public class DatabaseDescriptor implements IDescriptor {
+	
 	/**
-	 Get database descriptor name as defined in DatabaseDescriptor.si.xml file.
-	*/
+	 * Get database descriptor name as defined in DatabaseDescriptor.si.xml file.
+	 * @return Database Descriptor Name.
+	 */
 	public String getDatabaseName();
+	
+	
+	/**
+	 * Set database descriptor name as per defined in DatabaseDescriptor.si.xml file.
+	 * @param databaseName Database Descriptor Name.
+	 */
+	public void setDatabaseName(final String databaseName);
+	
+	
+	/**
+	 * Get type of database
+	 * @return Type of database
+	 */
+	public String getType();
+	
+	
+	/**
+	 * Set type of database
+	 * @param type Type of database
+	 */
+	public void setType(String type);
+	
 
 	/**
-	 Get description as per defined in DatabaseDescriptor.si.xml file.
-	*/
+	 * Get version of database 
+	 * @return Version of database
+	 */
+	public double getVersion();
+	
+	
+	/**
+	 * Set Version of Application as per defined in ApplicationDescriptor.si.xml file.
+	 * @param version Version of application.
+	 */
+	public void setVersion(final long version);
+	
+	
+	/**
+	 * Get description as per defined in DatabaseDescriptor.si.xml file.
+	 * @return Description defined in DatabaseDescriptor.si.xml file.
+	 */
 	public String getDescription();
-
+	
+	
 	/**
-	 Get database implementer class name as per defined in DatabaseDescriptor.si.xml file.
-	*/
-	public String getDatabaseImplementer();
-
+	 * Set description as per defined in DatabaseDescritor.xml file.
+	 * @param description Description defined in DatabaseDescriptor.si.xml file.
+	 */
+	public void setDescription(final String description);
+	
+	
 	/**
-	 Get password.
-	*/
-	public String getPassword();
-
-	/**
-	 Check weather database implementer class defined in DatabaseDescritor.si.xml file or not.
-	*/
-	public boolean isDatabaseImplementer();
-
-	/**
-	 Check weather database needs to be stored on SDCard or not.
-	*/
+	 * Check whether database needs to be stored on SDCard or not.
+	 * @return TRUE: If external_storage defined as true in DatabaseDescriptor.si.xml file, FALSE: If external_storage defined as false in DatabaseDescritor.xml file.
+	 */
 	public boolean isExternalStorageEnable();
+	
+	
+	/**
+	 * Set the external storage value as per defined in DatabaseDescriptor.si.xml file.
+	 * @param isExternalStorageEnable (true/false) External Storage Enable Or Not.
+	 */
+	public void setExternalStorageEnable(final boolean isExternalStorageEnable);
+	
+	
+	/**
+	 * Check whether database transactions to make multi-threading safe or not.
+	 * @return TRUE: If locking is required as per defined in DatabaseDescriptor.si.xml file, FALSE: If locking is not required as per defined in DatabaseDescriptor.si.xml file.
+	 */
+	public boolean isTransactionSafe();
+	
+	
+	/**
+	 * Set database locking as per defined in DatabaseDescriptor.si.xml file.
+	 * @param transactionSafe (true/false) database locking as per defined in DatabaseDescriptor.si.xml file.
+	 */
+	public void setTransactionSafe(final boolean transactionSafe);
+	
+	
+	/**
+	 * Get all Properties defined in descriptor.
+	 * @return All Property Values.
+	 */
+	public Iterator<String> getProperties();
+	
+	
+	/**
+	 * Get Property based on name provided.
+	 * @param name Name of Property.
+	 * @return Property value.
+	 */
+	public String getProperty(String name);
+	
 
 	/**
-	 Check weather database transactions to make multi-threading safe or not.
-	*/
-	public boolean isLockingRequired();
+	 * Check whether Property exist or not.
+	 * @param name Name of Property.
+	 * @return true/false, TRUE if property exist, FALSE if property does not exist.
+	 */
+	public boolean containProperty(String name);
+	
+	
+	/**
+	 * Add Property in property pool.
+	 * @param name Name of Property.
+	 * @param value value of Property.
+	 */
+	public void addProperty(String name, String value);
+	
+	
+	/**
+	 * Remove Property from property pool.
+	 * @param name Name of Property.
+	 */
+	public void removeProperty(String name);
+	
+	
+	/**
+	 * Check whether database mapping object exists or not, based on table name.
+	 * @param tableName Name of table.
+	 * @return TRUE: If database mapping exists, FALSE: If database mapping does not exists.
+	 */
+	public boolean containsDatabaseMappingDescriptorBasedOnTableName(final String tableName);
+	
+	
+	/**
+	 * Check whether database mapping object exists or not, based on POJO class name.
+	 * @param className POJO class name.
+	 * @return TRUE: If database mapping exists, FALSE: If database mapping does not exists.
+	 */
+	public boolean containsDatabaseMappingDescriptorBasedOnClassName(final String className);
+	
+	
+	/**
+	 * Get all database mapping paths as per defined in DatabaseDescriptor.si.xml file.
+	 * @return Iterator which contain all database mapping paths.
+	 */
+	public Iterator<String> getDatabaseMappingDescriptorPaths();
+	
 
 	/**
-	 Check weather database mapping object exists or not, based on table name.
-	*/
-	public boolean containsDatabaseMappingBasedOnTableName(final String tableName);
-
-
-
-
-
-	/**
-	 Check weather database mapping object exists or not, based on POJO class name.
-	*/
-	public boolean containsDatabaseMappingBasedOnClassName(final String className);
-
-	/**
-	 Get all database mapping paths as per defined in DatabaseDescriptor.si.xml file.
-	*/
-	public Iterator<String> getDatabaseMappingPaths();
-
-	/**
-	 Get all database mapping objects contained.
-	*/
-	public Iterator<DatabaseMappingDescriptor> getDatabaseMappings();
-
-	/**
-	 Get database mapping object based on table name.
-	*/
-	public DatabaseMappingDescriptor getDatabseMappingBasedOnTableName(final String tableName);
+	 * Add database mapping path as per defined in DatabaseDescriptor.si.xml file.
+	 	<p>
+	 		<pre>
+	 		
+EXAMPLE:
+	{@code
+	<database-descriptor>
+		<database-mappings>
+			<database-mapping path="Liquor-Mappings/Liquor.xml" />
+			<database-mapping path="Liquor-Mappings/LiquorBrand.xml" />
+		</database-mappings>
+	</database-descriptor>
+	}
+	
+		</pre>
+	</p>
+	 
+	 * @param databaseMappingDescriptorPath Database Mapping Path.
+	 */
+	public void addDatabaseMappingDescriptorPath(final String databaseMappingDescriptorPath);
+	
 
 	/**
-	 Get database mapping object based on POJO class name.
-	*/
-	public DatabaseMappingDescriptor getDatabseMappingBasedOnClassName(final String className);
+	 * Get all database mapping objects contained.
+	 * @return All database mapping objects.
+	 */
+	public Iterator<DatabaseMappingDescriptor> getDatabaseMappingDescriptors();
+	
 
 	/**
-	 Get database mapping object based on path.
-	*/
-	public DatabaseMappingDescriptor getDatabseMappingBasedOnPath(final String databaseMappingPath);
+	 * Get database mapping object based on table name.
+	 * @param tableName Name of table.
+	 * @return DatabaseMapping object based on table name.
+	 */
+	public DatabaseMappingDescriptor getDatabseMappingDescriptorBasedOnTableName(final String tableName);
+	
 
 	/**
-	 Get all database mapping objects in sorted order. The order will be as per defined in DatabaseDescriptor.si.xml file.
-	*/
-	public Iterator<DatabaseMappingDescriptor> orderedDatabaseMappings();
+	 * Get database mapping object based on POJO class name.
+	 * @param className POJO class name.
+	 * @return Database Mapping object.
+	 */
+	public DatabaseMappingDescriptor getDatabseMappingDescriptorBasedOnClassName(final String className);
+	
+	
+	/**
+	 * Get database mapping object based on path.
+	 * @param databaseMappingDescriptorPath Database Mapping path as per defined in Database Descriptor.xml file.
+	 * @return Database Mapping object.
+	 */
+	public DatabaseMappingDescriptor getDatabseMappingDescriptorBasedOnPath(final String databaseMappingDescriptorPath);
+	
+	
+	/**
+	 * Add database mapping object in respect to database mapping path.
+	 * @param databaseMappingDescriptorPath Database Mapping Path.
+	 * @param databaseMappingDescriptor Database Mapping object.
+	 */
+	public void addDatabaseMappingDescriptor(final String databaseMappingDescriptorPath, final DatabaseMappingDescriptor databaseMappingDescriptor);
+	
 
 	/**
-	 Check weather library exists or not based on library name provided.
-	*/
-	public boolean containsLibraryBasedOnName(final String libraryName);
-
+	 * Remove database mapping object based on database mapping path.
+	 * @param databaseMappingDescriptorPath Database Mapping Path.
+	 */
+	public void removeDatabaseMappingDescriptorBasedOnPath(final String databaseMappingDescriptorPath);
+	
+	
 	/**
-	 Check weather library exists or not based on library path provided.
-	*/
-	public boolean containsLibraryBasedOnPath(final String libraryPath);
-
-
-
+	 * Remove database mapping object based on POJO class name.
+	 * @param className POJO class name.
+	 */
+	public void removeDatabaseMappingDescriptorBasedOnClassName(final String className);
+	
+	
 	/**
-	 Get all library paths as per defined in DatabaseDescriptor.si.xml file.
-	*/
-	public Iterator<String> getLibraryPaths();
-
+	 * Remove database mapping object based on table name.
+	 * @param tableName Name of table.
+	 */
+	public void removeDatabaseMappingDescriptorBasedOnTableName(final String tableName);
+	
+	
 	/**
-	 Get all library descriptor paths contained.
-	*/
-	public Iterator<LibraryDescriptor> getLibraryDescriptors();
-
+	 * Remove database mapping object based on database mapping object.
+	 * @param databaseMappingDescriptor Database Mapping object which needs to be removed.
+	 */
+	public void removeDatabaseMappingDescriptor(final DatabaseMappingDescriptor databaseMappingDescriptor);
+	
+	
 	/**
-	 Get all library descriptor objects in sorted order as per defined in DatabaseDescriptor.si.xml file.
-	*/
-	public Iterator<LibraryDescriptor> orderedLibraryDescriptors();
-
-	/**
-	 Get library descriptor object based on library descriptor path.
-	*/
-	public LibraryDescriptor getLibraryDescriptorBasedOnPath(final String libraryPath);
-
-	/**
-	 Check weather library is needed by Database Descriptor or not.
-	*/
-	public boolean isLibrariesNeeded();
-
+	 * Get all database mapping objects in sorted order. The order will be as per defined in DatabaseDescriptor.si.xml file.
+	 * @return Iterator which contains all database mapping objects.
+	 */
+	public Iterator<DatabaseMappingDescriptor> orderedDatabaseMappingDescriptors();
+	
 }
-
 ```
 
 ## 3. siminov.orm.model.LibraryDescriptor
