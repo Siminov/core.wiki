@@ -3,268 +3,953 @@ This layer basically deals with database operations.
 ## 1. siminov.orm.database.Database
 
 ```java
+
 /**
- Exposes methods to deal with database. 
- It has methods to create, delete, and perform other common database management tasks.
+ * Exposes methods to interact with database. 
+ * It has methods to create, delete, and perform other common database management tasks.
  */
-public abstract class Database implements Constants {
-
+public class Database implements IDatabase {
+	
+	
+	/**
+	 * It drop's the whole database based on database name.
+	  	<p>
+			<pre> Drop the Liquor table.
+	
+	{@code
+	
+		DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();
+		
+		try {
+			Database.dropDatabase(databaseDescriptor.getDatabaseName());
+		} catch(DatabaseException databaseException) {
+			//Log It.
+		}
+	
+	}
+			</pre>
+		</p>
+	 * @param databaseName Database-mapping object which defines the structure of table.
+	 * @throws DatabaseException If not able to drop database.
+	 */
+	public static void dropDatabase(String databaseName) throws DatabaseException;
+	
+	
+	
 	/**
 	   Is used to create a new table in an database.
-	*/
-	public static final void createTables(final Iterator<DatabaseMapping> databaseMappings) throws DatabaseException;
+	  	<p>
+	  	Using SIMINOV there are three ways to create table in database.
+	   	
+	   	<pre> 
+	  		<ul>
+	  			<li> Describing table structure in form of DATABASE-MAPPING-DESCRIPTOR XML file. And creation of table will be handled by SIMINOV.
+	  				<p>
+SIMINOV will parse each DATABASE-MAPPING-DESCRIPTOR XML defined by developer and create table's in database.
+	  				
+Example:
+	{@code
 
+		<database-mapping-descriptor>
+		
+			<entity table_name="LIQUOR" class_name="siminov.orm.template.model.Liquor">
+				
+				<attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
+					<property name="type">java.lang.String</property>
+					<property name="primary_key">true</property>
+					<property name="not_null">true</property>
+					<property name="unique">true</property>
+				</attribute>		
+		
+				<attribute variable_name="description" column_name="DESCRIPTION">
+					<property name="type">java.lang.String</property>
+				</attribute>
+		
+				<attribute variable_name="history" column_name="HISTORY">
+					<property name="type">java.lang.String</property>
+				</attribute>
+		
+				<attribute variable_name="link" column_name="LINK">
+					<property name="type">java.lang.String</property>
+					<property name="default">www.wikipedia.org</property>
+				</attribute>
+		
+				<attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
+					<property name="type">java.lang.String</property>
+				</attribute>
+		
+				<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+					<attribute>HISTORY</attribute>
+				</index>
+		
+				<relationships>
+		
+				    <one-to-many refer="liquorBrands" refer_to="siminov.orm.template.model.LiquorBrand" on_update="cascade" on_delete="cascade">
+						<property name="load">true</property>
+					</one-to-many>		
+				    
+				</relationships>
+													
+			</entity>
+		
+		</database-mapping-descriptor>		
+	}
+					</p>
+	  			</li>
+	  		</ul> 
+	  	</pre>
+	  </p>
+	  
+	 * @throws DatabaseException If not able to create table in SQLite.
+	 */
+	public void createTable() throws DatabaseException;
+
+	
+	
 	/**
-	   Is used to create a new table in an database.
-	*/
-	public static final void createTable(final DatabaseMapping databaseMapping) throws DatabaseException;
+	 * It drop's the table from database based on database-mapping.
+	  	<p>
+			<pre> Drop the Liquor table.
+	
+	{@code
+	
+	Liquor liquor = new Liquor();
+	
+	try {
+		liquor.dropTable();
+	} catch(DatabaseException databaseException) {
+		//Log It.
+	}
+	
+	}
+	
+			</pre>
+		</p>
 
-	/**
-	   Is used to create a new index on a table in database.
-	*/
-	public static final void createIndex(final DatabaseMapping databaseMapping, final Index index) throws DatabaseException;
-
-	/**
-	   Is used to create a new index on a table in database.
-	*/
-	public static final void createIndex(final DatabaseMapping databaseMapping, final String indexName, final Iterator<String> columnNames, final boolean isUnique) throws DatabaseException;
-
-	/**
-	   Is used to create a new index on a table in database.
-	*/
-	public void createIndex(final Index index) throws DatabaseException;
-
-	/**
-	   Is used to create a new index on a table in database.
-	*/
-	public void createIndex(final String indexName, final Iterator<String> columnNames, final boolean isUnique) throws DatabaseException;
-
-	/**
-	   Is used to drop a index on a table in database.	
-	*/
-	public void dropIndex(final String indexName) throws DatabaseException;
-
+	 * @throws DatabaseException If not able to drop table.
+	 */
+	public void dropTable() throws DatabaseException;
+	
+	
+	
 	/**
 	   Is used to drop a index on a table in database.
-	*/
-	public void dropIndex(final DatabaseMapping databaseMapping, final String indexName) throws DatabaseException;
+	  	<p>
+			<pre> Create Index On Liquor table.
+	
+	{@code
+	
+	String indexName = "LIQUOR_INDEX_BASED_ON_LINK";
+	Liquor liquor = new Liquor();
+	
+	try {
+		liquor.dropIndex(indexName);
+	} catch(DatabaseException databaseException) {
+		//Log It.
+	}
+	
+	}
+			</pre>
+		</p>
+
+	 * @param indexName Name of a index needs to be drop.
+	 * @throws DatabaseException If not able to drop index on table.
+	 */
+	public void dropIndex(String indexName) throws DatabaseException;
+	
+	
 
 	/**
-	 It drop's the table from database
-	*/
-	public void dropTable() throws DatabaseException;
+ 	Returns all tuples based on query from mapped table for invoked class object.
+ 
+ 	<pre>
+ 	
+Example:
 
-	/**
-	 It drop's the table from database based on database-mapping.
-	*/
-	public static final void dropTable(final DatabaseMapping databaseMapping) throws DatabaseException;
+{@code
 
-	/**
-	 It drop's the whole database based on database-descriptor.
-	*/
-	public static final void dropDatabase(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
+Liquor[] liquors = null;
+try {
+	liquors = new Liquor().select().execute();
+} catch(DatabaseException de) {
+	//Log it.
+}
+ 		
+} 			
+ 	</pre>
 
-	/**
-	  Begins a transaction in EXCLUSIVE mode.
-	*/
-	public static final void beginTransaction(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
-
-	/**
-	 Marks the current transaction as successful.
-	*/	 
-	public static final void commitTransaction(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
-
-	/**
-	 End the current transaction.
-	*/
-	public static final void endTransaction(final DatabaseDescriptor databaseDescriptor);
-
-	/**
-	 Returns all tuples from mapped table for invoked class object.
-	*/
-	public final Object[] fetch() throws DatabaseException;
-
-	/**
-	 Returns selected column values for all tuples from mapped table for invoked class object.
-	*/
-	public final Object[] fetch(final Iterator<String> columnNames) throws DatabaseException;
-
-	/**
-	 Returns all tuples based on where clause from mapped table for invoked class object.
-	*/
-	public final Object[] fetch(final String whereClause) throws DatabaseException;
-
-
-	/**
-	 Returns selected column values of selected tuples based on where clause from mapped table for invoked class object.
-	*/
-	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames) throws DatabaseException;
-
-	/**
-	 Returns selected column values of all tuples based on where clause across multiple records and group the results by one or more columns from mapped table for invoked class object.
-	*/
-	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames, final Iterator<String> groupBy) throws DatabaseException;
-
-	/**
-	 Returns selected column values of all tuples based on where clause across multiple records and group the results by one or more columns, and can use having clause in combination with group by, for mapped table for invoked class object.
-	*/
-	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames, final Iterator<String> groupBy, final String having) throws DatabaseException;
-
-	/**
-	 Returns A result set with the rows being sorted by the values of one or more column values of all tuples based on where clause across multiple records and group the results by one or more columns, and can use having clause in combination with group by, for mapped table for invoked class object.
-	*/
-	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames, final Iterator<String> groupBy, final String having, final Iterator<String> orderBy) throws DatabaseException;
-
-	/**
-	 Returns A limited result set with the rows being sorted by the values of one or more column values of all tuples based on where clause across multiple records and group the results by one or more columns, and can use having clause in combination with group by, for mapped table for invoked class object.
-	*/
-	public final Object[] fetch(final String whereClause, final Iterator<String> columnNames, final Iterator<String> groupBy, final String having, final Iterator<String> orderBy, final String limit) throws DatabaseException;
-
-	/**
-	 Returns all tuples based on manual query from mapped table for invoked class object.
-	*/
-	public final Object[] fetchManual(final String query) throws DatabaseException;
-
-	/**
-	 It adds a record to any single table in a relational database.
-	*/
-	public final void save() throws DatabaseException;
-
-	/**
-	 It updates a record to any single table in a relational database.
-	*/
-	public final void update() throws DatabaseException;
-
-	/**
-	 It finds out weather tuple exists in table or not.
-	*/
-	public final void saveOrUpdate() throws DatabaseException;
-
-	/**
-	 It deletes a record to any single table in a relational database.
-	*/
-	public final void delete() throws DatabaseException;
-
-	/**
-	 It deletes one or more records from any single table in a relational database, based on where clause provided.
-	*/
-	public final void delete(final String whereClause) throws DatabaseException; 
-
-
-	/**
- 	 Returns the number of rows based on where clause provided.
-	*/
-	public final int count() throws DatabaseException;
+	 	@return ISelect object.
+	 	@throws DatabaseException If any error occur while getting tuples from a single table.
+	 */
+	public ISelect select() throws DatabaseException;
+	
+	
 	
 	/**
-	 Returns the number of rows based on where clause provided.
-	*/
-	public final int count(final String whereClause) throws DatabaseException;
+ 	Returns all tuples based on manual query from mapped table for invoked class object.
+ 
+ 	<pre>
+ 	
+Example:
 
-	/**
-	 Returns the average based on column name provided.
-	*/
-	public final int avg(final String columnName) throws DatabaseException;
+{@code
 
-	/**
-	 Returns the sum based on column name provided.
-	*/
-	public final int sum(final String columnName) throws DatabaseException;
+String query = "SELECT * FROM LIQUOR";
 
-	/**
-	 Returns the total based on column name provided.
-	*/
-	public final int total(final String columnName) throws DatabaseException;
+Liquor[] liquors = null;
+try {
+	liquors = new Liquor().select(query);
+} catch(DatabaseException de) {
+	//Log it.
+}
+ 		
+} 			
+ 	</pre>
 
-	/**
-	 Returns the minimum based on column name provided.
-	*/
-	public final int min(final String columnName) throws DatabaseException;
+		@param query Query to get tuples from database.
+	 	@return ISelect object.
+	 	@throws DatabaseException If any error occur while getting tuples from a single table.
+	 */
+	public Object[] select(String query) throws DatabaseException;
 
-
-
-
-	/**
-	 Returns the minimum based on column name provided.
-	*/
-	public final int min(final String columnName, final String groupBy) throws DatabaseException;
-
-	/**
-	 Returns the maximum based on column name provided.
-	*/
-	public final int max(final String columnName) throws DatabaseException;
-
-	/**
-	 Returns the maximum based on column name provided.
-	*/
-	public final int max(final String columnName, final String groupBy) throws DatabaseException;
-
-	/**
-	 Returns the group concat based on column name provided.	
-	*/
-	public final int groupConcat(final String columnName) throws DatabaseException;
-
-	/**
-	 Returns the group concat based on column name and where clause provided.
-	*/
-	public final String groupConcat(final String columnName, final String whereClause) throws DatabaseException;
-
-	/**
-	 Returns the group concat based on column name and where clause provided.
-	*/
-	public final String groupConcat(final String columnName, final String delimiter, final String whereClause) throws DatabaseException;
-
-	/**
-	 Returns database descriptor object based on the POJO class called.
-	*/
-	public final DatabaseDescriptor getDatabaseDescriptor() throws DatabaseException;
-
-	/**
-	 Returns the actual database mapping object mapped for invoked class object.
-	*/
-	public final DatabaseMapping getDatabaseMapping() throws DatabaseException;
-
-	/**
-	 Returns the mapped table name for invoked class object.
-	*/
-	public final String getTableName() throws DatabaseException;
-
-	/**
-	 Returns all column names of mapped table.
-	*/
-	public final Iterator<String> getColumnNames() throws DatabaseException;
+	
 	
 	/**
-	 Returns all column values in the same order of column names for invoked class object.
-	*/
-	public final Iterator<Object> getColumnValues() throws DatabaseException;
+	It adds a record to any single table in a relational database.
+
+   	<pre>
+   	
+Example: Make Liquor Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+try {
+	beer.save();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while saving tuples in database.
+	 */
+	public void save() throws DatabaseException;
+
+	
+	
+	/**
+	It updates a record to any single table in a relational database.
+
+   	<pre>
+
+Example: Make Beer Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+try {
+	beer.update();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while saving tuples in database.
+	 */
+	public void update() throws DatabaseException;
+
+	
+	
+	/**
+		It finds out whether tuple exists in table or not.
+		IF NOT EXISTS:
+			adds a record to any single table in a relational database.
+		ELSE:
+			updates a record to any single table in a relational database.
+	
+	   	<pre>
+	   	
+Example: Make Beer Object
+
+	{@code
+
+	Liquor beer = new Liquor();
+	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+	beer.setDescription(applicationContext.getString(R.string.beer_description));
+	beer.setHistory(applicationContext.getString(R.string.beer_history));
+	beer.setLink(applicationContext.getString(R.string.beer_link));
+	beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+  
+	try {
+		beer.saveOrUpdate();
+	} catch(DatabaseException de) {
+		//Log it.
+	}
+			
+	}			
+				
+	    </pre>
+	 
+	   	@throws DatabaseException If any error occurs while saving tuples in database.
+	 */
+	public void saveOrUpdate() throws DatabaseException;
+
+	
+	
+	/**
+	It deletes a record from single table in a relational database.
+
+   	<pre>
+
+Example: Make Beer Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+try {
+	beer.delete();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while saving tuples in database.
+	 */
+	public IDelete delete() throws DatabaseException;
+
+	
+	
+	/**
+	Returns the count of rows based on where clause provided.
+
+   	<pre>
+
+Example: Make Beer Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+int noOfBeers = 0;
+
+try {
+	noOfBeers = beer.count().execute();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while getting count of tuples from database.
+	 */
+	public ICount count() throws DatabaseException;
+	
+	
+	
+	/**
+	Returns the average based on where clause provided.
+
+   	<pre>
+
+Example: Make Beer Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+int noOfBeers = 0;
+
+try {
+	noOfBeers = beer.avg().execute();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while getting average from database.
+	 */
+	public IAverage avg() throws DatabaseException {
+		return new Where(getDatabaseMappingDescriptor(), IAverage.class.getName());
+	}
+
+	
+	
+	/**
+	Returns the sum based on where clause provided.
+
+   	<pre>
+
+Example: Make Beer Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+int noOfBeers = 0;
+
+try {
+	noOfBeers = beer.sum().execute();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while getting sum from database.
+	 */
+	public ISum sum() throws DatabaseException;
+
+	
+	
+	/**
+	Returns the total based on where clause provided.
+
+   	<pre>
+
+Example: Make Beer Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+int totalBeers = 0;
+
+try {
+	totalBeers = beer.avg().execute();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while getting total tuples from database.
+	 */
+	public ITotal total() throws DatabaseException;
+
+	
+	
+	/**
+	Returns the min based on where clause provided.
+
+   	<pre>
+
+Example: Make Beer Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+int minBeers = 0;
+
+try {
+	minBeers = beer.min().execute();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while getting min from database.
+	 */
+	public IMin min() throws DatabaseException;
+
+	
+	
+	/**
+	Returns the max based on where clause provided.
+
+   	<pre>
+
+Example: Make Beer Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+int maxBeers = 0;
+
+try {
+	maxBeers = beer.max().execute();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while getting max from database.
+	 */
+	public IMax max() throws DatabaseException;
+	
+	
 
 	/**
-	 Returns all columns with there data types for invoked class object.
-	*/
-	public final Map<String, String> getColumnTypes() throws DatabaseException;
+	Returns the group concat based on where clause provided.
+
+   	<pre>
+
+Example: Make Beer Object
+
+{@code
+
+Liquor beer = new Liquor();
+beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+beer.setDescription(applicationContext.getString(R.string.beer_description));
+beer.setHistory(applicationContext.getString(R.string.beer_history));
+beer.setLink(applicationContext.getString(R.string.beer_link));
+beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+int groupConcatBeers = 0;
+
+try {
+	groupConcatBeers = beer.groupConcat().execute();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+    </pre>
+ 
+   	@throws DatabaseException If any error occurs while getting group concat from database.
+	 */
+	public IGroupConcat groupConcat() throws DatabaseException;
+	
+	
 
 	/**
-	 Returns all primary keys of mapped table for invoked class object.
-	*/
-	public final Iterator<String> getPrimaryKeys() throws DatabaseException;
+	 * Returns database descriptor object based on the POJO class called.
 
+	 <pre>
+Example:
+
+	{@code
+	try {
+		DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();
+	} catch(DatabaseException databaseException) {
+		//Log It.
+	}
+	
+	}
+	</pre>
+	
+	 * @return Database Descriptor Object.
+	 * @throws DatabaseException If any error occur while getting database descriptor object.
+	 */
+	public DatabaseDescriptor getDatabaseDescriptor() throws DatabaseException;
+
+	
+	
 	/**
-	 Returns all mandatory fields which are associated with mapped table for invoked class object.
-	*/
-	public final Iterator<String> getMandatoryFields() throws DatabaseException;
+ 	Returns the actual database mapping object mapped for invoked class object.
+ 
+ 	<pre>
+ 	
+Example:
+{@code
+ 			
+DatabaseMapping databaseMapping = null;
+try {
+	databaseMapping = new Liquor().getDatabaseMapping();
+} catch(DatabaseException de) {
+	//Log it.
+}
 
+} 			
+		
+ 	</pre>
+ 	
+ 	@return DatabaseMapping Object
+ 	@throws DatabaseException If database mapping object not mapped for invoked class object.
+	 */
+	public DatabaseMappingDescriptor getDatabaseMappingDescriptor() throws DatabaseException;
 
+	
+	
 	/**
-	 Returns all unique fields which are associated with mapped table for invoked class object.
-	*/
-	public final Iterator<String> getUniqueFields() throws DatabaseException;
+ 	Returns the mapped table name for invoked class object.
+ 
+ 	<pre>
 
+Example:
+
+{@code
+
+String tableName = null;
+try {
+	tableName = new Liquor().getTableName();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}
+ 			
+ 	</pre>
+ 
+ 	@return Mapped Table name.
+ 	@throws DatabaseException If no mapped table found for invoked class object.
+	 */
+	public String getTableName() throws DatabaseException;
+
+	
+	
 	/**
-	 Returns all foreign keys of mapped table for invoked class object.
-	*/
-	public final Iterator<String> getForeignKeys() throws DatabaseException;
+ 	Returns all column names of mapped table.
+ 	
+ 	<pre>
 
+Example:
+
+{@code
+
+Iterator<String> columnNames = null;
+try {
+	columnNames = new Liquor().getColumnNames();
+} catch(DatabaseException de) {
+	//Log it.
+}
+ 		
+} 			
+ 	</pre>
+ 	
+ 	@return All column names of mapped table.
+ 	@throws DatabaseException If no mapped table found for invoked class object.
+	 */
+	public Iterator<String> getColumnNames() throws DatabaseException;
+
+	
+	
+	/**
+ 	Returns all column values in the same order of column names for invoked class object.
+ 	
+ 	<pre>
+
+Example:
+{@code
+
+Map<String, Object> values = null;
+try {
+	values = new Liquor().getColumnValues();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+}	
+ 	</pre>
+ 	
+ 	@return All column values for invoked object.
+ 	@throws DatabaseException If no mapped table found for invoked class object.
+	 */
+	public Map<String, Object> getColumnValues() throws DatabaseException;
+
+	
+	
+	/**
+ 	Returns all columns with there data types for invoked class object.
+
+ 	<pre>
+
+Example:
+
+{@code
+
+Map<String, String> columnTypes = null;
+try {
+	columnTypes = new Liquor().getColumnTypes();
+} catch(DatabaseException de) {
+	//Log it.
+}	
+
+} 		
+ 	</pre>
+ 	
+ 	@return All columns with there data types.
+ 	@throws DatabaseException If no mapped table found for invoked class object.
+	 */
+	public Map<String, String> getColumnTypes() throws DatabaseException;
+
+	
+	
+	/**
+ 	Returns all primary keys of mapped table for invoked class object.
+ 	
+ 	<pre>
+
+Example:
+ 		
+{@code
+
+Iterator<String> primaryKeys = null;
+try {
+	primaryKeys = new Liquor().getPrimeryKeys();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+} 	
+ 	</pre>
+ 
+ 	@return All primary keys.
+ 	@throws DatabaseException If not mapped table found for invoked class object.
+	 */
+	public Iterator<String> getPrimaryKeys() throws DatabaseException;
+
+	
+	
+	/**
+ 	Returns all mandatory fields which are associated with mapped table for invoked class object.
+ 
+ 	<pre>
+
+Example:
+ 			
+{@code
+
+Iterator<String> mandatoryFields = null;
+try {
+	mandatoryFields = new Liquor().getMandatoryFields();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+} 			
+ 	</pre>
+ 
+ 	@return All mandatory fields for mapped table.
+ 	@throws DatabaseException If no mapped table found for invoked class object.
+	 */
+	public Iterator<String> getMandatoryFields() throws DatabaseException;
+
+	
+	
+	/**
+ 	Returns all unique fields which are associated with mapped table for invoked class object.
+ 
+ 	<pre>
+
+Example:
+ 			
+{@code
+ 			
+Iterator<String> uniqueFields = null;
+try {
+	uniqueFields = new Liquor().getUniqueFields();
+} catch(DatabaseException de) {
+	//Log it.
+}
+ 		
+} 			
+ 	</pre>
+ 
+ 	@return All unique fields for mapped table.
+ 	@throws DatabaseException If no mapped table found for invoked class object.
+	 */
+	public Iterator<String> getUniqueFields() throws DatabaseException;
+
+	
+	
+	/**
+ 	Returns all foreign keys of mapped table for invoked class object.
+ 
+ 	<pre>
+ 		
+Example:
+ 			
+{@code
+ 			
+Iterator<String> foreignKeys = null;
+try {
+	foreignKeys = new Liquor().getForeignKeys();
+} catch(DatabaseException de) {
+	//Log it.
+}
+
+} 			
+ 		
+ 	</pre>
+ 
+ 	@return All foreign keys of mapped table.
+ 	@throws DatabaseException If no mapped table found for invoked class object.
+ */
+	public Iterator<String> getForeignKeys() throws DatabaseException;
+
+	
+	
+	/**
+	   Begins a transaction in EXCLUSIVE mode.
+	   <p>
+	   Transactions can be nested. When the outer transaction is ended all of the work done in that transaction and all of the nested transactions will be committed or rolled back.
+	   The changes will be rolled back if any transaction is ended without being marked as clean(by calling commitTransaction). Otherwise they will be committed.
+	  
+	   <pre>
+
+Example: Make Beer Object
+
+	{@code
+
+	Liquor beer = new Liquor();
+	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+	beer.setDescription(applicationContext.getString(R.string.beer_description));
+	beer.setHistory(applicationContext.getString(R.string.beer_history));
+	beer.setLink(applicationContext.getString(R.string.beer_link));
+	beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+	DatabaseDescriptor databaseDescriptor = beer.getDatabaseDescriptor();
+
+	try {
+		Database.beginTransaction(databaseDescriptor);
+	
+		beer.save();
+
+		Database.commitTransaction(databaseDescriptor);
+	} catch(DatabaseException de) {
+		//Log it.
+	} finally {
+		Database.endTransaction(databaseDescriptor);
+	}
+	  		
+	}  			
+	   </pre>
+	  
+	 * @throws DatabaseException If beginTransaction does not starts.
+	 */
+	public static void beginTransaction(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
+	
+	
+	
+	/**
+	   Marks the current transaction as successful. 
+	   <p> Finally it will End a transaction.
+	   <pre>
+
+Example: Make Beer Object
+	{@code
+
+	Liquor beer = new Liquor();
+	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+	beer.setDescription(applicationContext.getString(R.string.beer_description));
+	beer.setHistory(applicationContext.getString(R.string.beer_history));
+	beer.setLink(applicationContext.getString(R.string.beer_link));
+	beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+	DatabaseDescriptor databaseDescriptor = beer.getDatabaseDescriptor();
+  
+	try {
+		Database.beginTransaction(databaseDescriptor);
+  		
+		beer.save();
+  
+		Database.commitTransaction(databaseDescriptor);
+	} catch(DatabaseException de) {
+		//Log it.
+	} finally {
+		Database.endTransaction(databaseDescriptor);
+	}
+	
+	}
+
+	    </pre>
+	 * @throws DatabaseException If not able to commit the transaction.
+	 */
+	public static void commitTransaction(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
+	
+	
+	
+	/**
+	 * End the current transaction.
+	
+	<pre>
+
+Example:
+	{@code
+
+	Liquor beer = new Liquor();
+	beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+	beer.setDescription(applicationContext.getString(R.string.beer_description));
+	beer.setHistory(applicationContext.getString(R.string.beer_history));
+	beer.setLink(applicationContext.getString(R.string.beer_link));
+	beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+
+	DatabaseDescriptor databaseDescriptor = beer.getDatabaseDescriptor();
+  
+	try {
+		Database.beginTransaction(databaseDescriptor);
+  		
+		beer.save();
+  
+		Database.commitTransaction(databaseDescriptor);
+	} catch(DatabaseException de) {
+		//Log it.
+	} finally {
+		Database.endTransaction(databaseDescriptor);
+	}
+	
+	}
+	</pre>
+
+	 * @param databaseDescriptor Database Descriptor Object.
+	 */
+	public static void endTransaction(final DatabaseDescriptor databaseDescriptor);
 }
 
 ```
