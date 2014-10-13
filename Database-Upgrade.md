@@ -23,17 +23,17 @@ Siminov provides easy way to upgrade application database. It only support addin
 	<property name="database_name">SIMINOV-TEMPLATE</property>
 	<property name="description">Siminov Template Database Config</property>
 	<property name="version">1</property>
-	<property name="is_locking_required">true</property>
+	<property name="transaction_safe">true</property>
 	<property name="external_storage">false</property>
 		
-	<database-mappings>
-		<database-mapping path="Liquor-Mappings/Liquor.si.xml" />
-		<database-mapping path="Liquor-Mappings/LiquorBrand.si.xml" />
-	</database-mappings>
+	<database-mapping-descriptors>
+		<database-mapping-descriptor path="Liquor-Mappings/Liquor.si.xml" />
+		<database-mapping-descriptor path="Liquor-Mappings/LiquorBrand.si.xml" />
+	</database-mapping-descriptors>
 	
-	<libraries>
-		<library>siminov.orm.template.resources</library>
-	</libraries>
+	<library-descriptor>
+		<library-descriptor>siminov.orm.template.resources</library-descriptor>
+	</library-descriptor>
 
 </database-descriptor>
 ```
