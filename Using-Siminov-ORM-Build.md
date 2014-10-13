@@ -5,6 +5,6 @@
 **Example:** Siminov Template Application
 ***
 
-![Adding Siminov ORM JAR] (https://www.raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_add_siminov_jar.png)
+![Adding Siminov ORM JAR] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_add_siminov_jar.png)
 
 ***
