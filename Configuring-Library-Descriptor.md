@@ -3,24 +3,27 @@ Library Descriptor is the one who defines the properties of library.
 ```xml
 				<!-- Design Of LibraryDescriptor.si.xml -->
 
-<library>
+<library-descriptor>
 
-        <!-- General Library Properties -->
-    		<!-- Mandatory Field -->
+    <!-- General Properties Of Library -->
+    
+    <!-- Mandatory Field -->
 	<property name="name">name_of_library</property>
 	
-		<!-- Optional Field -->
+	<!-- Optional Field -->
 	<property name="description">description_of_library</property>
 
 	
 	
-	<!-- Database Mapping Descriptor Paths Needed Under This Library Descriptor -->	
-		<!-- Optional Field -->
-	<database-mappings>
-		<database-mapping path="full_path_of_database_mapping_descriptor_file" />
-	</database-mappings>
+	<!-- Database Mappings Needed Under This Library Descriptor -->
+	
+	<!-- Optional Field -->
+		<!-- Database Mapping Descriptors -->
+	<database-mapping-descriptors>
+		<database-mapping-descriptor>name_of_database_descriptor.full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
+	</database-mapping-descriptors>
 	 
-</library>
+</library-descriptor>
 
 ```
 
@@ -28,17 +31,17 @@ Library Descriptor is the one who defines the properties of library.
 ```xml
 		<!-- Example: LibraryDescriptor.si.xml Of Siminov ORM Template -->
 
-<library>
+<library-descriptor>
 
-	<property name="name">SIMINOV LIBRARY TEMPLATE</property>
-	<property name="description">Siminov Library Template</property>
+	<property name="name">SIMINOV ORM LIBRARY TEMPLATE</property>
+	<property name="description">Siminov ORM Library Template</property>
 
-	<!-- Database Mappings -->
-	<database-mappings>
-		<database-mapping path="Credential.si.xml" />
-	</database-mappings>
+	<database-mapping-descriptors>
+		<database-mapping-descriptor>SIMINOV-ORM-TEMPLATE.Credential.si.xml</database-mapping-descriptor>
+	</database-mapping-descriptors>
 	 
-</library>
+</library-descriptor>
+
 
 ```
 
@@ -52,19 +55,19 @@ Library Descriptor is the one who defines the properties of library.
 
 ## Library Descriptor Elements
 
-###### 1. General Properties About Library
+###### 1. General properties about library descriptor
 
 - _**name**_*: Name of library. It is mandatory field.
 
 - _**descriptor**_: Description of library. It is optional field.
 
-###### 2. Database Mapping Paths Needed Under This Database Descriptor.
+###### 2. Database mapping paths needed under this database descriptor.
 
 > <b>Note</b>
 > - Provide full database mapping descriptor file path if you have used xml format to define ORM.
 > - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
 
-###### 3. Important Points About Library Descriptor
+###### 3. Important points about library descriptor
 > <b>Note</b>
 > - Library descriptor file name should be same as LibraryDescriptor.si.xml.
 > - It should always be in root package specified in DatabaseDescriptor.si.xml file.
