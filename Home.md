@@ -123,7 +123,7 @@
 - [Deployment Layer] (https://github.com/Siminov/android-orm/wiki/Deployment-Layer)
 - [Resources Layer] (https://github.com/Siminov/android-orm/wiki/Resources-Layer)
 - [Database Layer] (https://github.com/Siminov/android-orm/wiki/Database-Layer)
-- [Model Layer] (https://github.com/Siminov/android-orm/wiki/Model-and-Annotation-Layer)
+- [Model Layer] (https://github.com/Siminov/android-orm/wiki/Model-Layer)
 - [Parser Layer] (https://github.com/Siminov/android-orm/wiki/Parser-Layer)
 - [Utils Layer] (https://github.com/Siminov/android-orm/wiki/Utils-Layer)
 
