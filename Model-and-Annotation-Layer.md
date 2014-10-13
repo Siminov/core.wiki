@@ -3,85 +3,292 @@ It holds Model POJO classes and Annotation defination required for database map
 ## 1. siminov.orm.model.ApplicationDescriptor
 
 ```java
+
 /**
- Exposes methods to GET and SET Application Descriptor information as per define in ApplicationDescriptor.si.xml file by application.
-*/
-public final class ApplicationDescriptor {
+ * Exposes methods to GET and SET Application Descriptor information as per define in ApplicationDescriptor.si.xml file by application.
+	<p>
+		<pre>
+		
+Example:
+	{@code
+		
+	<siminov>
+	    
+		<!-- General Application Description Properties -->
+		
+			<!-- Mandatory Field -->
+		<property name="name">application_name</property>	
+		
+			<!-- Optional Field -->
+		<property name="description">application_description</property>
+		
+			<!-- Mandatory Field (Default is 0.0) -->
+		<property name="version">application_version</property>
+	
+	
+		<!-- Database Descriptors Used By Application (zero-to-many) -->	
+			<!-- Optional Field's -->
+		<database-descriptors>
+			<database-descriptor>full_path_of_database_descriptor_file</database-descriptor>
+		</database-descriptors>
+			
+	
+		<!-- Library Descriptors Used By Application (zero-to-many) -->
+			<!-- Optional Field's -->
+		<library-descriptors>
+		 	<library-descriptor>full_path_of_library_descriptor_file</library-descriptor>   
+		</library-descriptors>
+		
+			
+		<!-- Event Handlers Implemented By Application (zero-to-many) -->
+		
+			<!-- Optional Field's -->
+		<event-handlers>
+			<event-handler>full_class_path_of_event_handler_(ISiminovHandler/IDatabaseHandler)</event-handler>
+		</event-handlers>
+	
+	</siminov>
+
+	}
+	
+		</pre>
+	</p>
+ *
+ */
+public class ApplicationDescriptor implements IDescriptor {
 
 	/**
-	 Get Application Descriptor Name as per defined in ApplicationDescriptor.si.xml file.
-	*/
+	 * Get Application Descriptor Name as per defined in ApplicationDescriptor.si.xml file.
+	 * @return Application Descriptor Name.
+	 */
 	public String getName();
+	
 
 	/**
-	 Set Description of Application as per defined in ApplicationDescriptor.si.xml file.
-	*/
+	 * Set Application Descriptor Name as per defined in ApplicationDescriptor.si.xml file.
+	 * @param name Name of Application Descriptor.
+	 */
+	public void setName(final String name);
+	
+	
+	/**
+	 * Set Description of Application as per defined in ApplicationDescriptor.si.xml file.
+	 * @return Description of application.
+	 */
 	public String getDescription();
-
+	
+	
 	/**
-	 Get Version of Application as per defined in ApplicationDescriptor.si.xml file.
-	*/
+	 * Set Description of Application as per defined in ApplicationDescriptor.si.xml file.
+	 * @param description Description of application.
+	 */
+	public void setDescription(final String description);
+	
+	
+	/**
+	 * Get Version of Application as per defined in ApplicationDescriptor.si.xml file.
+	 * @return Version of application.
+	 */
 	public double getVersion();
+	
+	
+	/**
+	 * Set Version of Application as per defined in ApplicationDescriptor.si.xml file.
+	 * @param version Version of application.
+	 */
+	public void setVersion(final double version);
+	
 
 	/**
-	 Check weather database needed by application or not.
-	*/
+	 * Get all Properties defined in descriptor.
+	 * @return All Property Values.
+	 */
+	public Iterator<String> getProperties();
+	
+	
+	/**
+	 * Get Property based on name provided.
+	 * @param name Name of Property.
+	 * @return Property value.
+	 */
+	public String getProperty(String name);
+	
+
+	/**
+	 * Check whether Property exist or not.
+	 * @param name Name of Property.
+	 * @return true/false, TRUE if property exist, FALSE if property does not exist.
+	 */
+	public boolean containProperty(String name);
+	
+	
+	/**
+	 * Add Property in property pool.
+	 * @param name Name of Property.
+	 * @param value value of Property.
+	 */
+	public void addProperty(String name, String value);
+	
+	
+	/**
+	 * Remove Property from property pool.
+	 * @param name Name of Property.
+	 */
+	public void removeProperty(String name);
+	
+
+	/**
+	 * Check whether database needed by application or not.
+	 * @return TRUE: If database needed by application, FALSE: If database is not needed by application.
+	 */
 	public boolean isDatabaseNeeded();
-
+	
+	
 	/**
-	 Check weather database descriptor exists in Resources or not.
-	*/
+	 * Check whether database descriptor exists in Resources or not.
+	 * @param databaseDescriptor Database Descriptor object.
+	 * @return TRUE: If Database Descriptor exists in Resources, FALSE: If Database Descriptor does not exists in Resources.
+	 */
 	public boolean containsDatabaseDescriptor(final DatabaseDescriptor databaseDescriptor);
+	
 
 	/**
-	 Check weather database descriptor exists in Resources or not, based on database descriptor path.
-	*/
+	 * Check whether database descriptor exists in Resources or not, based on database descriptor path.
+	 * @param containDatabaseDescriptorPath Database Descriptor path.
+	 * @return TRUE: If Database Descriptor exists in Resources, FALSE: If Database Descriptor does not exists in Resources.
+	 */
 	public boolean containsDatabaseDescriptorBasedOnPath(final String containDatabaseDescriptorPath);
+	
 
 	/**
-	 Check weather database descriptor exists in Resources or not, based on Database Descriptor name.
-	*/
+	 * Check whether database descriptor exists in Resources or not, based on Database Descriptor name.
+	 * @param databaseDescriptorName Database Descriptor Name.
+	 * @return TRUE: If Database Descriptor exists in Resources, FALSE: If Database Descriptor does not exists in Resources.
+	 */
 	public boolean containsDatabaseDescriptorBasedOnName(final String databaseDescriptorName);
-
+	
+	
 	/**
-	 Get Database Descriptor based on Database Descriptor Name.
-	*/
+	 * Get Database Descriptor based on Database Descriptor Name.
+	 * @param databaseDescriptorName Database Desciptor Name.
+	 * @return Database Descriptor Object.
+	 */
 	public DatabaseDescriptor getDatabaseDescriptorBasedOnName(final String databaseDescriptorName);
+	
 
 	/**
-	 Get Database Descriptor based on Database Descriptor Path.
+	 * Get Database Descriptor based on Database Descriptor Path.
+	 * @param databaseDescriptorPath Database Descriptor Path.
+	 * @return Database Descriptor Object.
+	 */
 	public DatabaseDescriptor getDatabaseDescriptorBasedOnPath(final String databaseDescriptorPath);
-
+	
+	
 	/**
-	 Get all database descriptor paths as per contained in ApplicationDescriptor.si.xml file.
-	*/
+	 * Get all database descriptor paths as per contained in ApplicationDescriptor.si.xml file.
+	 * @return Iterator which contains all database descriptor paths.
+	 */
 	public Iterator<String> getDatabaseDescriptorPaths();
-
+	
+	
 	/**
-	 Get all database descriptor names as per needed by application.
-	*/
+	 * Get all database descriptor names as per needed by application.
+	 * @return Iterator which contains all database descriptor names.
+	 */
 	public Iterator<String> getDatabaseDescriptorNames();
-
+	
+	
 	/**
-	 Get all database descriptor objects contains by Siminov.
-	*/
+	 * Add Database Descriptor path as per contained in ApplicationDescriptor.si.xml file.
+	 * @param databaseDescriptorPath DatabaseDescriptor path.
+	 */
+	public void addDatabaseDescriptorPath(final String databaseDescriptorPath);
+	
+	
+	/**
+	 * Get all database descriptor objects contains by Siminov.
+	 * @return Iterator which contains all database descriptor objects.
+	 */
 	public Iterator<DatabaseDescriptor> getDatabaseDescriptors();
+	
+	
+	/**
+	 * Add Database Descriptor object in respect to database descriptor path.
+	 * @param databaseDescriptorPath Database Descriptor Path.
+	 * @param databaseDescriptor Database Descriptor Object.
+	 */
+	public void addDatabaseDescriptor(final String databaseDescriptorPath, final DatabaseDescriptor databaseDescriptor);
+	
 
 	/**
-	 Get all database descriptor objects in sorted order.
-	*/
-	public Iterator<DatabaseDescriptor> orderedDatabaseDescriptors();
-
+	 * Remove Database Descriptor from Resources based on database path provided, as per defined in ApplicationDescriptor.si.xml file
+	 * @param databaseDescriptorPath Database Descriptor Path.
+	 */
+	public void removeDatabaseDescriptorBasedOnPath(final String databaseDescriptorPath);
+	
+	
 	/**
-	 It defines the behaviour of SIMINOV. (Should siminov load all database mapping at initialization or on demand).
-	*/
-	public boolean doLoadInitially();
-
+	 * Remove Database Descriptor from Resources based in database name provided, as per defined in DatabaseDescriptor.si.xml file
+	 * @param databaseDescriptorName DatabaseDescriptor Name.
+	 */
+	public void removeDatabaseDescriptorBasedOnName(final String databaseDescriptorName);
+	
+	
 	/**
-	 Get all event handlers as per defined in ApplicationDescriptor.si.xml file.
-	*/
+	 * Remove DatabaseDescriptor object from Resources.
+	 * @param databaseDescriptor DatabaseDescriptor object which needs to be removed.
+	 */
+	public void removeDatabaseDescriptor(final DatabaseDescriptor databaseDescriptor);
+	
+	
+	/**
+	 * Add library descriptor path
+	 * @param libraryDescriptorPath Library Descriptor Path 
+	 */
+	public void addLibraryDescriptorPath(final String libraryDescriptorPath);
+	
+	
+	/**
+	 * Get all library descriptor paths
+	 * @return Library Descriptor Paths
+	 */
+	public Iterator<String> getLibraryDescriptorPaths();
+	
+	
+	/**
+	 * Check whether it contains library descriptor path or not
+	 * @param libraryDescriptorPath Path of Library Descriptor
+	 * @return (true/false) TRUE: If library descriptor path exists | FALSE: If library descriptor path does not exists.
+	 */
+	public boolean containLibraryDescriptorPath(final String libraryDescriptorPath);
+	
+	
+	/**
+	 * Remove library descriptor path
+	 * @param libraryDescriptorPath Path of library descriptor 
+	 */
+	public void removeLibraryDescriptorPath(final String libraryDescriptorPath);
+	
+	
+	/**
+	 * Get all event handlers as per defined in ApplicationDescriptor.si.xml file.
+	 * @return All event handlers defined in ApplicationDescriptor.si.xml file
+	 */
 	public  Iterator<String> getEvents();
-
+	
+	
+	/**
+	 * Add event as per defined in ApplicationDescriptor.si.xml file.
+	 * @param event Event Handler class name.
+	 */
+	public void addEvent(final String event);
+	
+		
+	/**
+	 * Remove event as per defined event name
+	 * @param event Name of the event
+	 */
+	public void removeEvent(final String event);
 }
 
 ```
