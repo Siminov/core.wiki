@@ -5,9 +5,9 @@ One-To-One relationship is in which each row in one database table is linked to 
 ## One To One Syntax
 
 ```xml
-<database-mapping>
+<database-mapping-descriptor>
 
-	<table table_name="name-of-table" class_name="full-class-path-of-pojo-class">
+	<entity table_name="name-of-table" class_name="full-class-path-of-pojo-class">
 
 		<relationships>
 			
@@ -17,8 +17,8 @@ One-To-One relationship is in which each row in one database table is linked to 
 		    		
 		</relationships>		
 
-	</table>
+	</entity>
 
-</database-mapping>		
+</database-mapping-descriptor>		
 
 ```
