@@ -85,7 +85,7 @@ Any resource created by siminov framework is places in resource layer of siminov
 
 ```java
 public final class ResourceManager {
-public static ResourceManager getInstance();
+  public static ResourceManager getInstance();
 	
 	public Context getApplicationContext();
 	
