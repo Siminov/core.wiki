@@ -105,7 +105,13 @@ Application Descriptor is the one who connects application to Siminov Framework.
 - Path of all database descriptor's used in application.
 - Every database descriptor will have its own database object.
 
-###### 4. Event Handlers Implemented By Application
+###### 4. Paths of all Library Descriptors needed by the application.
+
+> <b>Note</b>: 
+> - Provide full package name under which LibraryDescriptor.si.xml file is placed.
+> - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
+
+###### 5. Event Handlers Implemented By Application
 
 - Siminov Framework provides two type of event handlers
 <p> <b>- ISiminovEvents:</b>
@@ -116,7 +122,7 @@ It contains events associated with database operations. such as <b>onDatabaseCre
 - Application can implement these event handlers based on there requirement.
 
 > <b>Note</b>
-> - Application descriptor le name should always be same as ApplicationDescriptor.si.xml only.
+> - Application descriptor file name should always be same as ApplicationDescriptor.si.xml only.
 > - It should always be in root folder of application assets.
 
 
