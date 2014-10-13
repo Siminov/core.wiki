@@ -25,7 +25,7 @@ flag so that if database does not exist it will create.
 <b>Example</b>
 
 ```java
-	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
 	IDatabase database = null;
 		
 	try {
@@ -48,7 +48,7 @@ Close the existing opened database through Database Descriptor.
 <b>Example</b>: 
 
 ```java
-	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
 	IDatabase database = null;
 		
 	try {
@@ -74,7 +74,7 @@ means to return any data (such as the number of affected rows). Instead, you're
 <b>Example</b>
 
 ```java
-	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
 	IDatabase database = null;
 		
 	try {
@@ -98,7 +98,7 @@ A pre-compiled statement that can be reused. The statement cannot return multipl
 <b>Example</b>
 
 ```java
-	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
 	IDatabase database = null;
 		
 	try {
@@ -121,7 +121,7 @@ Query the given table, returning a Cursor over the result set.
 <b>Example</b>
 
 ```java
-	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
 	IDatabase database = null;
 		
 	try {
@@ -144,7 +144,7 @@ Executes the method on database object.
 <b>Example</b>
 
 ```java
-	DatabaseDescriptor databaseDescriptor = Resources.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
 	IDatabase database = null;
 		
 	try {
