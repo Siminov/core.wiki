@@ -1,7 +1,5 @@
 Database class provides following API's to drop a table.
 
-## 1.
-
 ```java
 	public void dropTable() throws DatabaseException;
 ```
