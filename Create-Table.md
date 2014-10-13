@@ -4,12 +4,12 @@ Database and its table creation is automatically handled by Siminov. Table struc
 Database class also provides API to create table programmatically:
 
 
-- _**API: Create table programmatically **_
+- _API: Create table programmatically
 ```java
 	public void createTable() throws DatabaseException;
 ```
 
-- _**Example: Create table programmatically **_
+- _Example: Create table programmatically
 ```java
 	
 	Liquor liquor = new Liquor();
