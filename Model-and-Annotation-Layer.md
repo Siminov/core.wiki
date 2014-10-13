@@ -593,62 +593,228 @@ EXAMPLE:
 
 ```java
 /**
- Exposes methods to GET and SET Library Descriptor information as per define in LibraryDescriptor.si.xml file by application.
-*/
-public final class LibraryDescriptor {
+ * Exposes methods to GET and SET Library Descriptor information as per define in LibraryDescriptor.si.xml file by application.
+	<p>
+		<pre>
+		
+Example:
+	{@code
+	
+	<library-descriptor>
+	
+	    <!-- General Properties Of Library -->
+	    
+	    <!-- Mandatory Field -->
+		<property name="name">name_of_library</property>
+		
+		<!-- Optional Field -->
+		<property name="description">description_of_library</property>
+	
+		
+		
+		<!-- Database Mappings Needed Under This Library Descriptor -->
+		
+		<!-- Optional Field -->
+			<!-- Database Mapping Descriptors -->
+		<database-mapping-descriptors>
+			<database-mapping-descriptor>name_of_database_descriptor.full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
+		</database-mapping-descriptors>
+		 
+	</library-descriptor>
+	
+	}
+	
+		</pre>
+	</p>
+ *
+ */
+public class LibraryDescriptor implements IDescriptor {
+
 
 	/**
-	 Get library name.
-	*/
+	 * Get library name.
+	 * @return
+	 */
 	public String getName();
+	
+	
+	/**
+	 * Set library name as per defined in LibraryDescriptor.si.xml
+	 * @param name
+	 */
+	public void setName(final String name);
+	
+	
+	/**
+	 * Get descriptor as per defined in LibraryDescriptor.si.xml
+	 * @return
+	 */
+	public String getDescription();
+	
+	
+	/**
+	 * Set description as per defined in LibraryDescritor.core.xml
+	 * @param description
+	 */
+	public void setDescription(final String description);
+	
 
 	/**
-	 Get descriptor as per defined in LibraryDescriptor.si.xml
-	*/
-	public String getDescriptor();
+	 * Get all Properties defined in descriptor.
+	 * @return All Property Values.
+	 */
+	public Iterator<String> getProperties();
+	
+	
+	/**
+	 * Get Property based on name provided.
+	 * @param name Name of Property.
+	 * @return Property value.
+	 */
+	public String getProperty(String name);
+	
 
 	/**
-	 Check weather database mapping object exists or not, based on table name.
-	*/
+	 * Check whether Property exist or not.
+	 * @param name Name of Property.
+	 * @return true/false, TRUE if property exist, FALSE if property does not exist.
+	 */
+	public boolean containProperty(String name);
+	
+	
+	/**
+	 * Add Property in property pool.
+	 * @param name Name of Property.
+	 * @param value value of Property.
+	 */
+	public void addProperty(String name, String value);
+	
+	
+	/**
+	 * Remove Property from property pool.
+	 * @param name Name of Property.
+	 */
+	public void removeProperty(String name);
+	
+
+	/**
+	 * Check whether database mapping object exists or not, based on table name.
+	 * @param tableName Name of table.
+	 * @return TRUE: If database mapping exists, FALSE: If database mapping does not exists.
+	 */
 	public boolean containsDatabaseMappingBasedOnTableName(final String tableName);
-
+	
+	
 	/**
-	 Check weather database mapping object exists or not, based on POJO class name.
-	*/
+	 * Check whether database mapping object exists or not, based on POJO class name.
+	 * @param className POJO class name.
+	 * @return TRUE: If database mapping exists, FALSE: If database mapping does not exists.
+	 */
 	public boolean containsDatabaseMappingBasedOnClassName(final String className);
+	
 
 	/**
-	 Get all database mapping paths as per defined in DatabaseDescriptor.si.xml file.
-	*/
+	 * Get all database mapping paths as per defined in DatabaseDescriptor.si.xml file.
+	 * @return Iterator which contain all database mapping paths.
+	 */
 	public Iterator<String> getDatabaseMappingPaths();
+	
 
 	/**
-	 Get all database mapping objects contained.
-	*/
+	 * Add database mapping path as per defined in DatabaseDescriptor.si.xml file.
+	 	<p>
+	 		<pre>
+	 		
+EXAMPLE:
+	{@code
+	<database-descriptor>
+		<database-mappings>
+			<database-mapping path="Liquor-Mappings/Liquor.xml" />
+			<database-mapping path="Liquor-Mappings/LiquorBrand.xml" />
+		</database-mappings>
+	</database-descriptor>
+	}
+	
+		</pre>
+	</p>
+	 
+	 * @param databaseMappingPath Database Mapping Path.
+	 */
+	public void addDatabaseMappingPath(final String databaseMappingPath);
+	
+	
+	/**
+	 * Get all database mapping objects contained.
+	 * @return All database mapping objects.
+	 */
 	public Iterator<DatabaseMappingDescriptor> getDatabseMappings();
+	
 
 	/**
-	 Get database mapping object based on table name.
-	*/
+	 * Get database mapping object based on table name.
+	 * @param tableName Name of table.
+	 * @return DatabaseMapping object based on table name.
+	 */
 	public DatabaseMappingDescriptor getDatabseMappingBasedOnTableName(final String tableName);
+	
 
 	/**
-	 Get database mapping object based on POJO class name.
-	*/
+	 * Get database mapping object based on POJO class name.
+	 * @param className POJO class name.
+	 * @return Database Mapping object.
+	 */
 	public DatabaseMappingDescriptor getDatabseMappingBasedOnClassName(final String className);
-
+	
 
 	/**
-	 Get database mapping object based on path.
-	*/
+	 * Get database mapping object based on path.
+	 * @param databaseMappingPath Database Mapping path as per defined in Database Descriptor.xml file.
+	 * @return Database Mapping object.
+	 */
 	public DatabaseMappingDescriptor getDatabseMappingBasedOnPath(final String libraryDatabaseMappingPath);
+	
+	
+	/**
+	 * Add database mapping object in respect to database mapping path.
+	 * @param databaseMappingPath Database Mapping Path.
+	 * @param databaseMapping Database Mapping object.
+	 */
+	public void addDatabaseMapping(final String libraryDatabaseMappingPath, final DatabaseMappingDescriptor databaseMapping);
+	
 
 	/**
-	 Get all database mapping objects in sorted order. The order will be as per defined in DatabaseDescriptor.si.xml file.
-	*/
+	 * Remove database mapping object based on database mapping path.
+	 * @param databaseMappingPath Database Mapping Path.
+	 */
+	public void removeDatabaseMappingBasedOnPath(final String databaseMappingPath);
+	
+	
+	/**
+	 * Remove database mappping object based on POJO class name.
+	 * @param className POJO class name.
+	 */
+	public void removeDatabaseMappingBasedOnClassName(final String className);
+	
+	
+	/**
+	 * Remove database mapping object based on table name.
+	 * @param tableName Name of table.
+	 */
+	public void removeDatabaseMappingBasedOnTableName(final String tableName);
+	
+	
+	/**
+	 * Remove database mapping object based on database mapping object.
+	 * @param databaseMapping Database Mapping object which needs to be removed.
+	 */
+	public void removeDatabaseMapping(final DatabaseMappingDescriptor databaseMapping);
+	
+	
+	/**
+	 * Get all database mapping objects in sorted order. The order will be as per defined in DatabaseDescriptor.si.xml file.
+	 * @return Iterator which contains all database mapping objects.
+	 */
 	public Iterator<DatabaseMappingDescriptor> orderedDatabaseMappings();
-
-
 }
 
 ```
