@@ -823,507 +823,847 @@ EXAMPLE:
 
 ```java
 /**
-Exposes methods to GET and SET Library Descriptor information as per define in   DatabaseDescriptor.si.xml or LibraryDescriptor.si.xml  file by application.
-*/
-public final class DatabaseMappingDescriptor {
-
-	/**
-	 Get table name.
-	*/
-	public String getTableName();
-
-	/**
-	 Get POJO class name.
-	*/
-	public String getClassName();
-
-	/**
-	 Check weather column exists based on column name.
-	*/
-	public boolean containsColumnBasedOnColumnName(final String columnName);
-
-	/**
-	 Check weather column exists based on variable name.
-	*/
-	public boolean containsColumnBasedOnVariableName(final String variableName);
-
-	/**
-	 Get column based on column name.
-	*/
-	public Column getColumnBasedOnColumnName(final String columnName);
-
-	/**
-	 Get column based on variable name.
-	*/
-	public Column getColumnBasedOnVariableName(final String variableName);
-
-	/**
-	 Get all column names.
-	*/
-	public Iterator<String> getColumnNames();
-
-	/**
-	 Get all columns.
-	*/
-	public Iterator<Column> getColumns();
- 	
-	/**
-	 Check weather index exists based in index name.
-	*/
-	public boolean containsIndex(final String indexName);
-
-
-
-	/**
-	 Get index object based on index name.
-	*/
-	public Index getIndex(final String indexName);
-
-	/**
-	 Get all index names.
-	*/
-	public Iterator<String> getIndexNames();
-
-	/**
-	 Get all indexs.
-	*/
-	public Iterator<Index> getIndexes();
-
-	/**
-	 Check weather reference object exists or not based on map to name.
-	*/
-	public boolean containsReferenceBasedOnMapTo(final String mapTo);
-
-	/**
-	 Get reference object based on map to.
-	*/
-	public Reference getReferenceBasedOnMapTo(final String mapTo);
-
-	/**
-	 Get all reference map to names.
-	*/
-	public Iterator<String> getReferenceMapToNames();
-
-	/**
-	 Get all reference objects.
-	*/
-	public Iterator<Reference> getReferences();
-
-	/**
-	 Check weather map object exists based on map name.
-	*/
-	public boolean containsMapBasedOnMap(final String map);
-
-	/**
-	 Check weather map object exists based on map to name.
-	*/
-	public boolean containsMapBasedOnMapTo(final String mapTo);
-
-	/**
-	 Get map object based on map name.
-	*/
-	public Map getMapBasedOnMap(final String map);
-
-
-
-	/**
-	 Get map object based on map to name.
-	*/
-	public Map getMapBasedOnMapTo(final String mapTo);
-
-	/**
-	 Get all map object map names.
-	*/
-	public Iterator<String> getMapMapNames();
-
-	/**
-	 Get all map object map names.
-	*/
-	public Iterator<String> getMapMapNames();
-
-	/**
-	 Get all map object map to names.
-	*/
-	public Iterator<String> getMapMapToNames();
-
-	/**
-	 Get all maps.
-	*/
-	public Iterator<Map> getMaps();
-
-
-
-		/**
-	 	Exposes methods to GET and SET Column information as per define in DatabaseMappingDescriptor.si.xml file by application.
-		*/
-		public static final class Column {
-
-			/**
-		 	Get variable name.
-			*/
-			public String getVariableName();
+ * Exposes methods to GET and SET Library Descriptor information as per define in DatabaseDescriptor.si.xml or LibraryDescriptor.si.xml  file by application.
+	<p>
+		<pre>
+		
+Example:
+	{@code
 	
-			/**
-			 Get column name.
-			*/
-			public String getColumnName();
-
-			/**
-			 Get type of column.
-			*/
-			public String getType();
-
-			/**
-			 Get POJO class column getter method name.
-			*/
-			public String getGetterMethodName();
-
-			/**
-			 Get POJO class column setter method name.
-			*/
-			public String getSetterMethodName();
-
-			/**
-		 	 Get default value of column.
-			*/
-			public String getDefaultValue();
-
-			/**
-			 Get check constraint of column.
-			*/
-			public String getCheck();
-
-			/**
-			 Check weather column is primary key.
-			*/
-			public boolean isPrimaryKey();
-
-			/**
-		 	 Check weather column is unique or not.
-			*/
-			public boolean isUnique();
-
-			/**
-		 	 Check weather column value can be not or not.
-			*/
-			public boolean isNotNull();
-
+	<database-mapping-descriptor>
+	
+	    <!-- General Properties Of Table And Class -->
+	    
+		    <!-- TABLE_NAME: Mandatory Field -->
+		    <!-- CLASS_NAME: Mandatory Field -->
+		<entity table_name="name_of_table" class_name="mapped_pojo_class_name">
+			
+		    <!-- Column Properties Required Under This Table -->
+		    
+			<!-- Optional Field -->
+			
+				<!-- VARIABLE_NAME: Mandatory Field -->
+				<!-- COLUMN_NAME: Mandatory Field -->
+			<attribute column_name="column_name_of_table" variable_name="class_variable_name">
+			    
+				    <!-- Mandatory Field -->
+				<property name="type">java_variable_data_type</property>
+				
+					<!-- Optional Field (Default is false) -->
+				<property name="primary_key">true/false</property>
+				
+					<!-- Optional Field (Default is false) -->
+				<property name="not_null">true/false</property>
+				
+					<!-- Optional Field (Default is false) -->
+				<property name="unique">true/false</property>
+				
+					<!-- Optional Field -->
+				<property name="check">condition_to_be_checked (Eg: variable_name 'condition' value; variable_name > 0)</property>
+				
+					<!-- Optional Field -->
+				<property name="default">default_value_of_column (Eg: 0.1)</property>
+			
+			</attribute>		
+	
+			
+			
+			<!-- Index Properties -->
+					
+			<!-- Optional Field -->
+				<!-- NAME: Mandatory Field -->
+				<!-- UNIQUE: Optional Field (Default is false) -->
+			<index name="name_of_index" unique="true/false">
+				<column>column_name_needs_to_add</column>
+			</index>
+			
+			
+			
+			<!-- Map Relationship Properties -->
+					
+			<!-- Optional Field's -->	
+			<relationships>
+			    
+				    <!-- REFER: Mandatory Field -->
+				    <!-- REFER_TO: Mandatory Field -->
+				<one-to-one refer="class_variable_name" refer_to="map_to_pojo_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+						
+						<!-- Optional Field (Default is false) -->
+					<property name="load">true/false</property>
+				</one-to-one>		
+				
+					<!-- REFER: Mandatory Field -->
+				    <!-- REFER_TO: Mandatory Field -->
+				<one-to-many refer="class_variable_name" refer_to="map_to_pojo_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+						
+						<!-- Optional Field (Default is false) -->
+					<property name="load">true/false</property>
+				</one-to-many>		
+	
+					<!-- REFER: Mandatory Field -->
+				    <!-- REFER_TO: Mandatory Field -->
+				<many-to-one refer="class_variable_name" refer_to="map_to_pojo_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+						
+						<!-- Optional Field (Default is false) -->
+					<property name="load">true/false</property>
+				</many-to-one>		
+	
+					<!-- REFER: Mandatory Field -->
+				    <!-- REFER_TO: Mandatory Field -->
+				<many-to-many refer="class_variable_name" refer_to="map_to_pojo_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+						
+						<!-- Optional Field (Default is false) -->
+					<property name="load">true/false</property>
+				</many-to-many>		
+										
+			</relationships>
+	
+		</entity>
+	
+	</database-mapping-descriptor>	
+		
 		}
+	
+		</pre>
+	</p>
+ *
+ */
+public class DatabaseMappingDescriptor implements IDescriptor {
+	
+	/**
+	 * Get table name.
+	 * @return Name of table.
+	 */
+	public String getTableName();
+	
+	
+	/**
+	 * Set table name as per defined in DatabaseMappingDescriptor.si.xml file.
+	 * @param tableName Name of table.
+	 */
+	public void setTableName(final String tableName);
+	
+	
+	/**
+	 * Get POJO class name.
+	 * @return POJO class name.
+	 */
+	public String getClassName();
+	
+	
+	/**
+	 * Set POJO class name as per defined in DatabaseMappingDescriptor.si.xml file.
+	 * @param className POJO class name.
+	 */
+	public void setClassName(final String className);
+	
+
+	/**
+	 * Check whether column exists based on column name.
+	 * @param columnName Name of column.
+	 * @return TRUE: If column exists, FALSE: If column do not exists.
+	 */
+	public boolean containsAttributeBasedOnColumnName(final String columnName);
+	
+	
+	/**
+	 * Check whether column exists based on variable name.
+	 * @param variableName Name of variable.
+	 * @return TRUE: If column exists, FALSE: If column do not exists.
+	 */
+	public boolean containsAttributeBasedOnVariableName(final String variableName);
+	
+	
+	/**
+	 * Get column based on column name.
+	 * @param columnName Name of column name.
+	 * @return Column object.
+	 */
+	public Attribute getAttributeBasedOnColumnName(final String columnName);
+	
+
+	/**
+	 * Get column based on variable name.
+	 * @param variableName Name of variable.
+	 * @return Column object.
+	 */
+	public Attribute getAttributeBasedOnVariableName(final String variableName);
+	
+	
+	/**
+	 * Get all column names.
+	 * @return Iterator of all column names.
+	 */
+	public Iterator<String> getColumnNames();
+	
+	
+	/**
+	 * Get all columns.
+	 * @return Iterator of all columns.
+	 */
+	public Iterator<Attribute> getAttributes();
+	
+
+	/**
+	 * Add column to DatabaseMapping object.
+	 * @param attribute Column object.
+	 */
+	public void addAttribute(final Attribute attribute);
+	
+	
+	/**
+	 * Remove column based on variable name.
+	 * @param variableName Name of variable.
+	 */
+	public void removeAttributeBasedOnVariableName(final String variableName);
+	
+	
+	/**
+	 * Remove column based on column name.
+	 * @param columnName Name of column.
+	 */
+	public void removeAttributeBasedOnColumnName(final String columnName);
+	
+	
+	/**
+	 * Remove column based on column object.
+	 * @param attribute Column object which need to be removed.
+	 */
+	public void removeAttribute(final Attribute attribute);
+	
+	
+	/**
+	 * Check whether index exists based in index name.
+	 * @param indexName Name of index.
+	 * @return TRUE: If index exists, FALSE: If index do not exists.
+	 */
+	public boolean containsIndex(final String indexName);
+	
+	
+	/**
+	 * Get index object based on index name.
+	 * @param indexName Name of index.
+	 * @return Index object.
+	 */
+	public Index getIndex(final String indexName);
+	
+	
+	/**
+	 * Get all index names.
+	 * @return Iterator which contains all index names.
+	 */
+	public Iterator<String> getIndexNames();
+	
+	
+	/**
+	 * Get all indexes.
+	 * @return Iterator which contain all indexes.
+	 */
+	public Iterator<Index> getIndexes();
+	
+	
+	/**
+	 * Add index to DatabaseMapping object.
+	 * @param index Index object.
+	 */
+	public void addIndex(final Index index);
+	
+	
+	/**
+	 * Remove index object.
+	 * @param indexName Name of index.
+	 */
+	public void removeIndexBasedOnName(final String indexName);
+	
+	
+	/**
+	 * Remove index object.
+	 * @param index Index object.
+	 */
+	public void removeIndex(final Index index);
+	
+
+
+	/**
+	 * Get iterator of relationship objects. 
+	 * @return Relationship objects.
+	 */
+	public Iterator<Relationship> getRelationships();
+	
+	
+	/**
+	 * Get iterator of relationship objects based on refer.
+	 * @param refer Name of refer.
+	 * @return Relationship object based on refer.
+	 */
+	public Relationship getRelationshipBasedOnRefer(String refer);
+	
+	
+	/**
+	 * Get relationship object based on refer to.
+	 * @param referTo Name of refer to.
+	 * @return Relationship object based on refer to.
+	 */
+	public Relationship getRelationshipBasedOnReferTo(String referTo);
+	
+	
+	/**
+	 * Get one to one relationship object.
+	 * @return Iterator of relationship objects.
+	 */
+	public Iterator<Relationship> getOneToOneRelationships();
+	
+	
+	/**
+	 * Get one to many relationship object.
+	 * @return Iterator of relationship objects.
+	 */
+	public Iterator<Relationship> getOneToManyRelationships();
+	
+	
+	/**
+	 * Get many to one relationship object.
+	 * @return Iterator of relationship objects.
+	 */
+	public Iterator<Relationship> getManyToOneRelationships();
+	
+	
+	/**
+	 * Get many to many relationship object.
+	 * @return Iterator of relationship objects.
+	 */
+	public Iterator<Relationship> getManyToManyRelationships();
+	
+	
+	/**
+	 * Add relationship object.
+	 * @param relationship Relationship object.
+	 */
+	public void addRelationship(Relationship relationship);
+	
+	
+	/**
+	 * Get all Properties defined in descriptor.
+	 * @return All Property Values.
+	 */
+	public Iterator<String> getProperties();
+	
+	
+	/**
+	 * Get Property based on name provided.
+	 * @param name Name of Property.
+	 * @return Property value.
+	 */
+	public String getProperty(String name);
+	
+
+	/**
+	 * Check whether Property exist or not.
+	 * @param name Name of Property.
+	 * @return true/false, TRUE if property exist, FALSE if property does not exist.
+	 */
+	public boolean containProperty(String name);
+	
+	
+	/**
+	 * Add Property in property pool.
+	 * @param name Name of Property.
+	 * @param value value of Property.
+	 */
+	public void addProperty(String name, String value);
+	
+	
+	/**
+	 * Remove Property from property pool.
+	 * @param name Name of Property.
+	 */
+	public void removeProperty(String name);
+	
+	
+	/**
+	 * Exposes methods to GET and SET Column information as per define in DatabaseMappingDescriptor.si.xml file by application.
+	<p>
+		<pre>
+		
+Example:
+	{@code
+
+	<database-mapping>
+	
+		<table table_name="LIQUOR" class_name="siminov.orm.template.model.Liquor">
+			
+			<column variable_name="liquorType" column_name="LIQUOR_TYPE">
+				<property name="type">TEXT</property>
+				<property name="primary_key">true</property>
+				<property name="not_null">true</property>
+				<property name="unique">true</property>
+			</column>		
+			
+	</database-mapping>
+	}
+	
+		</pre>
+	</p>
+	 *
+	 */
+	public static class Attribute implements IDescriptor {
+		
+		
+		/**
+		 * Get variable name.
+		 * @return
+		 */
+		public String getVariableName();
+		
+		
+		/**
+		 * Set variable name as per defined in DatabaseMapping.core.xml file.
+		 * @param variableName Name of variable.
+		 */
+		public void setVariableName(final String variableName);
+		
+		
+		/**
+		 * Get column name.
+		 * @return Name Of Column. 
+		 */
+		public String getColumnName();
+		
+		
+		/**
+		 * Set column name as per defined in DatabaseMapping.core.xml file.
+		 * @param columnName Name of column name.
+		 */
+		public void setColumnName(final String columnName);
+		
+		
+		/**
+		 * Get type of column.
+		 * @return Type of column.
+		 */
+		public String getType();
+		
+		
+		/**
+		 * Set type of column as per defined in DatabaseMapping.core.xml file.
+		 * @param type Type of column.
+		 */
+		public void setType(final String type);
+		
+		
+		/**
+		 * Get POJO class column getter method name.
+		 * @return POJO class column getter method name.
+		 */
+		public String getGetterMethodName();
+		
+		
+		/**
+		 * Set POJO class column getter method name.
+		 * @param getMethodName POJO class coumn getter method name. 
+		 */
+		public void setGetterMethodName(final String getMethodName);
+		
+		
+		/**
+		 * Get POJO class column setter method name.
+		 * @return POJO class column setter method name.
+		 */
+		public String getSetterMethodName();
+		
+		
+		/**
+		 * Set POJO class column setter method name.
+		 * @param setMethodName POJO class column setter method name.
+		 */
+		public void setSetterMethodName(final String setMethodName);
+		
+		
+		/**
+		 * Get default value of column.
+		 * @return Default value of column.
+		 */
+		public String getDefaultValue();
+		
+		
+		/**
+		 * Set default value of column as per defined in DatabaseMapping.core.xml file.
+		 * @param defaultValue Default value of column.
+		 */
+		public void setDefaultValue(final String defaultValue);
+		
+		
+		/**
+		 * Get check constraint of column.
+		 * @return Check constraint of column.
+		 */
+		public String getCheck();
+		
+		
+		/**
+		 * Set check constraint of column as per defined in DatabaseMapping.core.xml file.
+		 * @param check Check constraint.
+		 */
+		public void setCheck(final String check);
+		
+		/**
+		 * Check whether column is primary key.
+		 * @return TRUE: If column is primary key, FALSE: If column is not primary key.
+		 */
+		public boolean isPrimaryKey();
+		
+		
+		/**
+		 * Set column as primary key or not.
+		 * @param primaryKey TRUE: If column is primary key, FALSE: If column is not primary key.
+		 */
+		public void setPrimaryKey(final boolean primaryKey);
+		
+		
+		/**
+		 * Check whether column is unique or not.
+		 * @return TRUE: If column is unique, FALSE: If column is not unique.
+		 */
+		public boolean isUnique();
+		
+		
+		/**
+		 * Set whether column is unique or not.
+		 * @param isUnique TRUE: If column is unique, FALSE: If column is not unique
+		 */
+		public void setUnique(final boolean isUnique);
+		
+		
+		/**
+		 * Check whether column value can be not or not.
+		 * @return TRUE: If column value can be null, FALSE: If column value can not be null.
+		 */
+		public boolean isNotNull();
+		
+		
+		/**
+		 * Set whether column can be null or not.
+		 * @param isNotNull TRUE: If column value can be null, FALSE: If column value can not be null.
+		 */
+		public void setNotNull(final boolean isNotNull);
+		
+		
+		/**
+		 * Get all Properties defined in descriptor.
+		 * @return All Property Values.
+		 */
+		public Iterator<String> getProperties();
+		
+		
+		/**
+		 * Get Property based on name provided.
+		 * @param name Name of Property.
+		 * @return Property value.
+		 */
+		public String getProperty(String name);
+		
 
 		/**
-	 	Exposes methods to GET and SET Reference information as per define in DatabaseMappingDescriptor.si.xml file by application.
-		*/
-		public static final class Reference {
-
-			/**
-			 Get action needs to be performed when delete occur.
-			*/
-			public String getOnDeleteAction();
-
-			/**
-		 	 Get action needs to be performed when update occur.
-			*/
-			public String getOnUpdateAction();
-
-			/**
-			 Get map to name.
-			*/
-			public String getMapTo();
-
-			/**
-			 Check weather map object exists based on refer.
-			*/
-			public boolean containsMapBasedOnRefer(final String refer);
-
-			/**
-		 	 Check weather map object exists based on refer to name.
-			*/
-			public boolean containsMapBasedOnReferTo(final String referTo);
-
-			/**
-			 Get map object based on refer name.
-			*/
-			public Map getMapBasedOnRefer(final String refer);
-
-			/**
-			 Get map object based on refer to name.	
-			*/
-			public Map getMapBasedOnReferTo(final String referTo);
-
-			/**
-			 Get all map refer names.
-			*/
-			public Iterator<String> getMapReferNames();
-
-			/**
-			 Get all map refer to names.
-			*/
-			public Iterator<String> getMapReferToNames();
-
-			/**
-			 Get all map objects.
-			*/
-			public Iterator<Map> getMaps();
-
-		}
-
+		 * Check whether Property exist or not.
+		 * @param name Name of Property.
+		 * @return true/false, TRUE if property exist, FALSE if property does not exist.
+		 */
+		public boolean containProperty(String name);
+		
+		
 		/**
-	 	 Exposes methods to GET and SET Reference Map information as per define in DatabaseMappingDescriptor.si.xml file by application.
-		*/
-		public static final class Map {
-
-			/**
-			 Get refer name.
-			*/
-			public String getRefer();
-
-			/**
-			 Get refer to name.
-			*/
-			public String getReferTo();
-
-		}
+		 * Add Property in property pool.
+		 * @param name Name of Property.
+		 * @param value value of Property.
+		 */
+		public void addProperty(String name, String value);
+		
+		
+		/**
+		 * Remove Property from property pool.
+		 * @param name Name of Property.
+		 */
+		public void removeProperty(String name);
 	}
 
-		/**
-	 	 Exposes methods to GET and SET Reference Map information as per define in DatabaseMappingDescriptor.si.xml file by application.
-		*/
-		public static final class Index {
-
-			/**
-		 	 Get index name.
-			*/
-			public String getName();
-
-			/**
-		 	 Check weather index should be unique or not.
-			*/
-			public boolean isUnique();
- 	
-			/**
-			 Check weather index contain column or not.
-			*/
-			public boolean containsColumn(final String column);
-
-			/**
-			 Get all columns.
-			*/
-			public Iterator<String> getColumns();
-
-		}
-
-		/**
-	 	 Exposes methods to GET and SET Map information as per define in DatabaseMappingDescriptor.si.xml file by application.
-		*/
-		public static final class Map {
-
-			/**
-		 	 Get map name.
-			*/
-			public String getMap();
-
-			/**
-			 Get map to name.
-			*/
-			public String getMapTo();
-
-			/**
-			 Get getter map method name.
-			*/
-			public String getGetterMapMethodName();
-
-			/**
-		 	 Get setter map method name.
-			*/
-			public String getSetterMapMethodName();
-
-			/**
-			 Get relationship type name.
-			*/
-			public String getRelationshipType();
-
-			/**
-			 Check weather value is load.
-			*/
-			public boolean isLoad();
-
-		}
 	
-}
+	/**
+	 * Exposes methods to GET and SET Reference Map information as per define in DatabaseMappingDescriptor.si.xml file by application.
+	<p>
+		<pre>
+	
+Example:
+	{@code
+	<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+		<column>HISTORY</column>
+	</index>
+	}
+	
+		</pre>
+	</p>
+	 *
+	 */
+	public static class Index implements IDescriptor {
+		
+		/**
+		 * Get index name.
+		 * @return Index Name.
+		 */
+		public String getName();
+		
+		
+		/**
+		 * Set index name as per defined in DatabaseMapping.core.xml file.
+		 * @param name Index Name.
+		 */
+		public void setName(final String name);
+		
+		
+		/**
+		 * Check whether index should be unique or not.
+		 * @return TRUE: If index is unique, FALSE: If index is not unqiue.
+		 */
+		public boolean isUnique();
+		
+		
+		/**
+		 * Set whether unqiue is unique or not.
+		 * @param unique TRUE: If index is unique, FALSE: If index is not unique.
+		 */
+		public void setUnique(final boolean unique);
+		
+		
+		/**
+		 * Check whether index contain column or not.
+		 * @param column Name of column.
+		 * @return TRUE: If index contains column, FALSE: If index does not contain column.
+		 */
+		public boolean containsColumn(final String column);
+		
+		
+		/**
+		 * Get all columns.
+		 * @return Iterator which contain all columns.
+		 */
+		public Iterator<String> getColumns();
+		
+		
+		/**
+		 * Add column to index.
+		 * @param column Name of column.
+		 */
+		public void addColumn(final String column);
+		
 
-```
+		/**
+		 * Remove column from index.
+		 * @param column Name of column.
+		 */
+		public void removeColumn(final String column);
+		
+		
+		public Iterator<String> getProperties();
+		
 
-## 5. siminov.orm.annotation.Table
+		/**
+		 * Get Property based on name provided.
+		 * @param name Name of Property.
+		 * @return Property value.
+		 */
+		public String getProperty(String name);
+		
 
-```java
-/**
- Exposes methods to GET table name as per in POJO Class Annotation by application.
- */
-public @interface Table {
+		/**
+		 * Check whether Property exist or not.
+		 * @param name Name of Property.
+		 * @return true/false, TRUE if property exist, FALSE if property does not exist.
+		 */
+		public boolean containProperty(String name);
+		
+		
+		/**
+		 * Add Property in property pool.
+		 * @param name Name of Property.
+		 * @param value value of Property.
+		 */
+		public void addProperty(String name, String value);
+		
+		
+		/**
+		 * Remove Property from property pool.
+		 * @param name Name of Property.
+		 */
+		public void removeProperty(String name);
+	}
 
 	/**
-	 Get table name.
-	*/
-	public String tableName();
+	 * Contains relationship details.
+	 */
+	public static class Relationship implements IDescriptor {
+		
+		/**
+		 * Get relationship type.
+		 * @return Type of relationship.
+		 */
+		public String getRelationshipType();
+		
+		
+		/**
+		 * Set relationship type.
+		 * @param relationshipType Type of relationship.
+		 */
+		public void setRelationshipType(String relationshipType);
+		
+		
+		/**
+		 * Get refer.
+		 * @return Name of refer.
+		 */
+		public String getRefer();
+		
+		
+		/**
+		 * Set refer.
+		 * @param refer Name of refer.
+		 */
+		public void setRefer(String refer);
+		
+		
+		/**
+		 * Get refer to.
+		 * @return Name of refer to.
+		 */
+		public String getReferTo();
+		
 
-}
-```
+		/**
+		 * Set refer to.
+		 * @param referTo Name of refer to.
+		 */
+		public void setReferTo(String referTo);
+		
+		
+		/**
+		 * Get on update.
+		 * @return Action on update.
+		 */
+		public String getOnUpdate();
+		
+		
+		/**
+		 * Set on update.
+		 * @param onUpdate Action on update.
+		 */
+		public void setOnUpdate(String onUpdate);
+		
+		
+		/**
+		 * Get on delete.
+		 * @return Action on delete.
+		 */
+		public String getOnDelete();
+		
+		
+		/**
+		 * Set on delete.
+		 * @param onDelete Action on delete.
+		 */
+		public void setOnDelete(String onDelete);
+		
+		
+		/**
+		 * Get getter refer method name.
+		 * @return Getter refer method name.
+		 */
+		public String getGetterReferMethodName();
+		
+		
+		/**
+		 * Set getter refer method name.
+		 * @param getterReferMethodName Name of getter refer method name.
+		 */
+		public void setGetterReferMethodName(String getterReferMethodName);
+		
+		
+		/**
+		 * Get setter refer method name.
+		 * @return Name of setter refer method name.
+		 */
+		public String getSetterReferMethodName();
+		
+		
+		/**
+		 * Set setter refer method name.
+		 * @param setterReferMethodName Name of setter refer name.
+		 */
+		public void setSetterReferMethodName(String setterReferMethodName);
+		
+		
+		/**
+		 * Check whether load property value is set to TRUE/FASLE.
+		 * @return TRUE: If load property value is set to true; FALSE: If load property value is set to false.
+		 */
+		public boolean isLoad();
+		
+		
+		/**
+		 * Set load property value.
+		 * @param load TRUE: If load property value is true; FALSE: If load property value is false.
+		 */
+		public void setLoad(boolean load);
+		
+		
+		/**
+		 * Get all Properties defined in descriptor.
+		 * @return All Property Values.
+		 */
+		public Iterator<String> getProperties();
+		
+		
+		/**
+		 * Get Property based on name provided.
+		 * @param name Name of Property.
+		 * @return Property value.
+		 */
+		public String getProperty(String name);
+		
 
-## 6. siminov.orm.annotation.Column
-
-```java
-/**
- Exposes methods to GET column names and its properties as per in POJO Class Annotation by application.
- */
-public @interface Column {
-
-	/**
-	 Get column name.
-	*/
-	public String columnName();
-
-	/**
-	 Get column properties.
-	*/
-	public Property[] properties() default;
-
-}
-
-```
-
-## 7. siminov.orm.annotation.Property
-
-```java
-/**
- Exposes methods to GET properties as per in POJO Class Annotation by application.
- */
-public @interface Property {
-
-	/**
-	 Get property name.
-	*/
-	public String name();
-
-	/**
-	 Get property value.
-	*/
-	public String value();
-
-}
-
-```
-
-## 8. siminov.orm.annotation.Index
-
-```java
-/**
- Exposes methods to GET index properties as per in POJO Class Annotation by application.
- */
-public @interface Index {
-
-	/**
-	 Get index name.
-	*/
-	public String name();
-
-	/**
-	 Get index columns.
-	*/
-	public IndexColumn[] value();
-
-	/**
-	 Check if index is unique.
-	*/
-	public boolean unique();
-
-}
-
-```
-
-## 9. siminov.orm.annotation.IndexColumn
-
-```java
-/**
- Exposes methods to GET index column as per in POJO Class Annotation by application.
- */
-public @interface IndexColumn {
-
-	/**
-	 Get column.
-	*/
-	public String column();
-
-}
-
-```
-
-## 10. siminov.orm.annotation.Indexes
-
-```java
-/**
- Exposes methods to GET indexes properties as per in POJO Class Annotation by application.
- */
-public @interface Indexes {
-
-	/**
-	 Get index's.
-	*/
-	public Index[] value();
-
-}
-
-```
-
-## 11. siminov.orm.annotation.Reference
-
-```java
-/**
- Exposes methods to GET Reference properties as per in POJO Class Annotation by application.
- */
-public @interface Reference {
-
-	/**
-	 Get map to.
-	*/
-	public String mapTo();
-
-	/**
-	 Get refer to.
-	*/
-	public String referTo();
-
-	/**
-	 Get on update.	
-	*/
-	public String onUpdate();
-
-	/**
-	 Get on delete.
-	*/
-	public String onDelete();
-
-}
-
-```
-
-## 12. siminov.orm.annotation.Map
-
-```java
-/**
- Exposes methods to GET Map properties as per in POJO Class Annotation by application.
- */
-public @interface Map {
-
-	/**
-	 Get map to name.
-	*/
-	public String mapTo();
-
-	/**
-	 Get properties.
-	*/
-	public Property[] properties() default;
-
+		/**
+		 * Check whether Property exist or not.
+		 * @param name Name of Property.
+		 * @return true/false, TRUE if property exist, FALSE if property does not exist.
+		 */
+		public boolean containProperty(String name);
+		
+		
+		/**
+		 * Add Property in property pool.
+		 * @param name Name of Property.
+		 * @param value value of Property.
+		 */
+		public void addProperty(String name, String value);
+		
+		
+		/**
+		 * Remove Property from property pool.
+		 * @param name Name of Property.
+		 */
+		public void removeProperty(String name);
+				
+		
+		/**
+		 * Get database mapping descriptor object.
+		 * @return DatabaseMappingDescriptor object.
+		 */
+		public DatabaseMappingDescriptor getReferedDatabaseMappingDescriptor();
+		
+		
+		/**
+		 * Set refered database mapping descriptor object.
+		 * @param referedDatabaseMappingDescriptor DatabaseMappingDescriptor object.
+		 */
+		public void setReferedDatabaseMappingDescriptor(DatabaseMappingDescriptor referedDatabaseMappingDescriptor);
+	}
 }
 
 ```
