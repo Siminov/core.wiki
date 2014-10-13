@@ -28,7 +28,6 @@
 
 ### 3.1 Initializing Siminov
 - [Initializing] (https://github.com/Siminov/android-orm/wiki/Initializing-Siminov)
-- [Lazy Initialization VS Initial Initialization] (https://github.com/Siminov/android-orm/wiki/Lazy-Initialization-VS-Initial-Initialization)
 
 ### 3.2 Handling Database
 - [Handling Multiple Schema's] (https://github.com/Siminov/android-orm/wiki/Handling-Multiple-Schema's)
