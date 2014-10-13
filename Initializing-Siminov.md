@@ -3,7 +3,7 @@ Every application when it starts they need to first initialize Siminov. They ca
 
 There are two ways to initialize siminov.
 
-## _**Initializing Siminov By Extending Application Class**_
+## _**Initializing siminov by extending application class**_
 
 ```java
 public class ApplicationSiminov extends Application {
@@ -28,7 +28,7 @@ public class ApplicationSiminov extends Application {
 > - Android provides support in every application to create an application wide class. The base class for this is the <i>android.app.Application<i/> class.
 
 
-## _**Initializing Siminov By Extending Activity Class**_
+## _**Initializing siminov by extending activity class**_
 
 ```java
 public class HomeActivity extends Activity {
@@ -80,56 +80,53 @@ Siminov provides <b>Initialization Layer</b> which handles the creation of datab
 - Step 2: If application database does not exists, siminov will create database required by the application.
 - Step 3: If application database exists, then it will read all descriptors defined by application based on load initially property defined in ApplicationDescriptor.si.xml file.
 
-#### 2. Initialize Resources Layer
+#### 2. Initialize Resource Manager Layer
 Any resource created by siminov framework is places in resource layer of siminov. You can use API's provided by Resources class to get required object.
 
 ```java
-public final class Resources {
-
-	public static Resources getInstance();
-
+public final class ResourceManager {
+        public static ResourceManager getInstance();
+	
 	public Context getApplicationContext();
-
+	
+	public void setApplicationContext(final Context context);
+	
 	public ApplicationDescriptor getApplicationDescriptor();
-
-	public Iterator<String> getDatabaseDescriptorsPaths();
-
+	
+	public void setApplicationDescriptor(final ApplicationDescriptor applicationDescriptor);
+	
+	public Iterator<String> getDatabaseDescriptorPaths();
+	
 	public DatabaseDescriptor getDatabaseDescriptorBasedOnPath(final String databaseDescriptorPath);
-
+	
 	public DatabaseDescriptor getDatabaseDescriptorBasedOnName(final String databaseDescriptorName);
-
+	
 	public Iterator<DatabaseDescriptor> getDatabaseDescriptors();
-
+	
 	public DatabaseDescriptor getDatabaseDescriptorBasedOnClassName(final String className);
-
+	
+	public String getDatabaseDescriptorNameBasedOnClassName(final String className);
+	
 	public DatabaseDescriptor getDatabaseDescriptorBasedOnTableName(final String tableName);
-
-	public DatabaseMapping getDatabaseMappingBasedOnClassName(final String className);
-
-	public DatabaseMapping getDatabaseMappingBasedOnTableName(final String tableName);
-
-	public Iterator<String> getLibraryPaths();
 	
-	public Iterator<String> getLibraryPathsBasedOnDatabaseDescriptorName(final String databaseDescriptorName);
-
-	public Iterator<LibraryDescriptor> getLibraries();
-
-	public Iterator<LibraryDescriptor> getLibrariesBasedOnDatabaseDescriptorName(final String databaseDescriptorName);
+	public String getDatabaseDescriptorNameBasedOnTableName(final String tableName);
 	
-	public Iterator<DatabaseMapping> getLibraryDatabaseMappingsBasedOnLibraryDescriptorPath(final String libraryPath);
-
-	public IDatabase getDatabaseBasedOnDatabaseDescriptorName(final String databaseName);
-
-	public IDatabase getDatabaseBasedOnDatabaseMappingPojoClass(final Class<?> classObject);
-
-        public IDatabase getDatabaseBasedOnDatabaseMappingClassName(final String databaseMappingClassName);
-
-	public IDatabase getDatabaseBasedOnDatabaseMappingTableName(final String databaseMappingTableName);
-
-	public Iterator<IDatabase> getDatabases();
-
+	public DatabaseMappingDescriptor getDatabaseMappingDescriptorBasedOnClassName(final String className);
+	
+	public DatabaseMappingDescriptor getDatabaseMappingDescriptorBasedOnTableName(final String tableName);
+	
+	public Iterator<DatabaseMappingDescriptor> getDatabaseMappingDescriptors();
+	
+	public DatabaseMappingDescriptor requiredDatabaseMappingDescriptorBasedOnClassName(final String className);
+	
+	public DatabaseBundle getDatabaseBundle(final String databaseName);
+	
+	public Iterator<DatabaseBundle> getDatabaseBundles();
+	
+	public void removeDatabaseBundle(final String databaseDescriptorName);
+	
 	public ISiminovEvents getSiminovEventHandler();
-
+	
 	public IDatabaseEvents getDatabaseEventHandler();
 }
 ```
