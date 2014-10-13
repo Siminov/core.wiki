@@ -193,7 +193,7 @@ public interface ISelectClause {
 
 LiquorBrand[] liquorBrands = new LiquorBrand().select()
 				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
-				.fetch();
+				.execute();
 ```
 ## 2. Select Manually API
 
