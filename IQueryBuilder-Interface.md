@@ -4,40 +4,46 @@
 
 public interface IQueryBuilder {
 
-	public String formCreateTableQuery(final String tableName, final Iterator<String> columnNames, final Iterator<String> columnTypes, final Iterator<String> defaultValues, final Iterator<String> checks, final Iterator<String> primaryKeys, final Iterator<Boolean> isNotNull, final Iterator<String> uniqueColumns, final String foreignKeys);
+	public String formTableInfoQuery(final Map<String, Object> parameters);
 
-	public String formCreateIndexQuery(final String indexName, final String tableName, final Iterator<String> columnNames, final boolean isUnique);
+	public String formFetchDatabaseVersionQuery(final Map<String, Object> parameters);
 	
-	public String formDropTableQuery(final String tableName);
+	public String formUpdateDatabaseVersionQuery(final Map<String, Object> parameters);
 	
-	public String formDropIndexQuery(String tableName, String indexName);
+	public String formAlterAddColumnQuery(final Map<String, Object> parameters);
+
+	public String formTableNames(final Map<String, Object> parameters);
 	
-	public String formFetchQuery(final String tableName, final String whereClause, final Iterator<String> columnNames, final Iterator<String> groupBys, final String having, final Iterator<String> orderBy, final String limit);
+	public String formCreateTableQuery(final Map<String, Object> parameters);
+
+	public String formCreateIndexQuery(final Map<String, Object> parameters);
 	
-	public String formSaveBindQuery(final String tableName, final Iterator<String> columnNames);
+	public String formDropTableQuery(final Map<String, Object> parameters);
 	
-	public String formUpdateBindQuery(final String tableName, final Iterator<String> columnNames, final String whereClause);
+	public String formDropIndexQuery(final Map<String, Object> parameters);
 	
-	public String formDeleteQuery(final String tableName, final String whereClause);
+	public String formSelectQuery(final Map<String, Object> parameters);
+
+	public String formSaveBindQuery(final Map<String, Object> parameters);
 	
-	public String formCountQuery(final String tableName, final String whereClause);
+	public String formUpdateBindQuery(final Map<String, Object> parameters);
 	
-	public String formAvgQuery(final String tableName, final String columnName);
+	public String formDeleteQuery(final Map<String, Object> parameters);
 	
-	public String formMaxQuery(final String tableName, final String columnName, final String groupBy);
+	public String formCountQuery(final Map<String, Object> parameters);
 	
-	public String formMinQuery(final String tableName, final String columnName, final String groupBy);
+	public String formAvgQuery(final Map<String, Object> parameters);
 	
-	public String formGroupConcatQuery(final String tableName, final String columnName, final String delimiter, final String whereClause);
+	public String formSumQuery(final Map<String, Object> parameters);
 	
-	public String formSumQuery(final String tableName, final String columnName);
+	public String formTotalQuery(final Map<String, Object> parameters);
+
+	public String formMaxQuery(final Map<String, Object> parameters);
 	
-	public String formTotalQuery(final String tableName, final String columnName);
+	public String formMinQuery(final Map<String, Object> parameters);
 	
-	public Iterator<String> formTriggers(final DatabaseMappingDescriptor databaseMappingDescriptor);
+	public String formGroupConcatQuery(final Map<String, Object> parameters);
 	
-	public String formForeignKeys(final DatabaseMappingDescriptor databaseMappingDescriptor);
-	
+	public String formForeignKeyQuery(final Map<String, Object> parameters);
 }
-
 ```
