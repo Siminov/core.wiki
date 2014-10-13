@@ -3,22 +3,22 @@
 ```java
 public interface ISiminovEvents {
 
-	public void firstTimeSiminovInitialized();
+	public void onFirstTimeSiminovInitialized();
 
-	public void siminovInitialized();
+	public void onSiminovInitialized();
 
-	public void siminovStopped();
+	public void onSiminovStopped();
 }
 ```
 
-###### 1. First Time Siminov Initialized - firstTimSiminovInitialized()
+###### 1. On First Time Siminov Initialized - onFirstTimSiminovInitialized()
 It is triggered when siminov is initialized for first time. In this you can perform tasks which are related to initialization of things only first time of application starts.
 
 - Example: Preparing initial data for application, which is required by application in its life
-time, Since it is to be done only once, therefore we will use <i>firstTimeSiminovInitialized</i> API.
+time, Since it is to be done only once, therefore we will use <i>onFirstTimeSiminovInitialized</i> API.
 
 ```java
-public void firstTimeSiminovInitialized() {
+public void onFirstTimeSiminovInitialized() {
 	new DatabaseUtils().prepareData();
 }
 ```
@@ -27,14 +27,14 @@ public void firstTimeSiminovInitialized() {
 > - This API will be triggered only once when siminov is initialized first time.
 
 
-###### 2. Siminov Initialized - siminovInitialized()
+###### 2. On Siminov Initialized - onSiminovInitialized()
 It is triggered whenever siminov is initialized.
 
 > <b>Note</b>
-> - This doesn't gets triggered when siminov is first time initialized, instead of this <i>firstTimeSiminovInitialized</i> API will be triggered.
+> - This doesn't gets triggered when siminov is first time initialized, instead of this <i>onFirstTimeSiminovInitialized</i> API will be triggered.
 
 
-###### 3. Siminov Stopped - siminovStopped()
+###### 3. On Siminov Stopped - onSiminovStopped()
 It is triggered when siminov is shutdown.
 
 ## Example: Siminov Template Application - ISiminov Event Handler
