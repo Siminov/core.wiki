@@ -87,7 +87,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 ## Application Descriptor Elements
 
-###### 1. General Properties About Application
+###### 1. General properties about application
 
 - _**name**_*: Name of application. It is mandatory field. If any resources is created by Siminov Framework then it will be under this folder name.
 
@@ -101,17 +101,17 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 - _**version**_: Version of application. It is mandatory field. Default is 0.0.
 
-###### 3. Paths Of Database Descriptor's Used In Application
+###### 3. Paths of database descriptor's used in application
 - Path of all database descriptor's used in application.
 - Every database descriptor will have its own database object.
 
-###### 4. Paths of all Library Descriptors needed by the application.
+###### 4. Paths of all library descriptors needed by the application.
 
 > <b>Note</b>: 
 > - Provide full package name under which LibraryDescriptor.si.xml file is placed.
 > - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
 
-###### 5. Event Handlers Implemented By Application
+###### 5. Event handlers implemented by application
 
 - Siminov Framework provides two type of event handlers
 <p> <b>- ISiminovEvents:</b>
