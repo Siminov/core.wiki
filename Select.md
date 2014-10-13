@@ -107,7 +107,7 @@ public interface ISelect {
 	 * @return Return array of model objects.
 	 * @throws DatabaseException Throws exception if any error occur while getting tuples from table. 
 	 */
-	public Object[] fetch() throws DatabaseException;
+	public Object[] execute() throws DatabaseException;
 	
 }
 
@@ -198,11 +198,11 @@ LiquorBrand[] liquorBrands = new LiquorBrand().select()
 ## 2. Select Manually API
 
 ```java
-	public ISelect select(String query) throws DatabaseException;
+	public Object[] select(String query) throws DatabaseException;
 ```
 
 
-### Example: Select Liquor Where Type Equal To RUM.
+### Example: Select liquor where type equal to RUM.
 
 ```java
        String query = "SELECT * FROM LIQUOR";
