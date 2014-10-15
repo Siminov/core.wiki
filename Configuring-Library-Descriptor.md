@@ -61,7 +61,7 @@ Library Descriptor is the one who defines the properties of library.
 
 - _**descriptor**_: Description of library. It is optional field.
 
-###### 2. Database mapping paths needed under this database descriptor.
+###### 2. Database mapping descriptor paths needed under this database descriptor.
 
 > <b>Note</b>
 > - Provide full database mapping descriptor file path if you have used xml format to define ORM.
