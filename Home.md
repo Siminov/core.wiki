@@ -24,9 +24,9 @@
 - [Configuring Library Descriptor] (https://github.com/Siminov/android-orm/wiki/Configuring-Library-Descriptor)
 - [Configuring Database Mapping Descriptor] (https://github.com/Siminov/android-orm/wiki/Configuring-Database-Mapping-Descriptor)
 
-## 3. Start With Siminov
+## 3. Start With Framework
 
-### 3.1 Initializing Siminov
+### 3.1 Initializing Framework
 - [Initializing] (https://github.com/Siminov/android-orm/wiki/Initializing-Siminov)
 
 ### 3.2 Handling Database
@@ -35,8 +35,8 @@
 
 ## 4. Event Notifiers
 
-- [ISiminov Events] (https://github.com/Siminov/android-orm/wiki/ISiminov-Event)
-- [IDatabase Events] (https://github.com/Siminov/android-orm/wiki/IDatabase-Event)
+- [Siminov Events] (https://github.com/Siminov/android-orm/wiki/ISiminov-Event)
+- [Database Events] (https://github.com/Siminov/android-orm/wiki/IDatabase-Event)
 
 
 ## 5. Database API's
@@ -103,9 +103,9 @@
 
 ## 7. Database Layer
 
-- [IDatabase Interface] (https://github.com/Siminov/android-orm/wiki/IDatabase-Interface)
-- [IDataTypeHandler Interface] (https://github.com/Siminov/android-orm/wiki/IDataTypeHandler-Interface)
-- [IQueryBuilder Interface] (https://github.com/Siminov/android-orm/wiki/IQueryBuilder-Interface)
+- [Database Interface] (https://github.com/Siminov/android-orm/wiki/IDatabase-Interface)
+- [Data Type Handler Interface] (https://github.com/Siminov/android-orm/wiki/IDataTypeHandler-Interface)
+- [Query Builder Interface] (https://github.com/Siminov/android-orm/wiki/IQueryBuilder-Interface)
 
 ## 7. Handling Libraries
 
@@ -117,15 +117,5 @@
 - [Siminov Exception] (https://github.com/Siminov/android-orm/wiki/Siminov-Exception)
 - [Deployment Exception] (https://github.com/Siminov/android-orm/wiki/Deployment-Exception)
 - [Database Exception] (https://github.com/Siminov/android-orm/wiki/Database-Exception)
-
-## 9. Siminov Architecture
-
-- [Deployment Layer] (https://github.com/Siminov/android-orm/wiki/Deployment-Layer)
-- [Resources Layer] (https://github.com/Siminov/android-orm/wiki/Resources-Layer)
-- [Database Layer] (https://github.com/Siminov/android-orm/wiki/Database-Layer)
-- [Model Layer] (https://github.com/Siminov/android-orm/wiki/Model-Layer)
-- [Parser Layer] (https://github.com/Siminov/android-orm/wiki/Parser-Layer)
-- [Utils Layer] (https://github.com/Siminov/android-orm/wiki/Utils-Layer)
-
 
 [![githalytics.com alpha](https://cruel-carlota.pagodabox.com/3601cb9bfc8cadf6cc5899fb89bd8649 "githalytics.com")](http://githalytics.com/Siminov/android-orm)
