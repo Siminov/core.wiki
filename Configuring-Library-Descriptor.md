@@ -74,4 +74,4 @@ Library Descriptor is the one who defines the properties of library.
 
 ## Example: Siminov Sample Application - Library Descriptor
 
-![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_library_sample_path_example.png "Siminov Template Application")
+![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_library_sample_path_example.png "Siminov Core Sample Application")

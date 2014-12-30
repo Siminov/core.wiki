@@ -128,4 +128,4 @@ It contains events associated with database operations. such as <b>onDatabaseCre
 
 ## Example: Siminov Sample Application - Application Descriptor
 
-![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_application_sample_application_descriptor_path_example.png "Siminov Template Application")
+![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_application_sample_application_descriptor_path_example.png "Siminov Core Sample Application")

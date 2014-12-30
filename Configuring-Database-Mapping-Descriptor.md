@@ -234,4 +234,4 @@ record does not need to be stored multiple times in the relating table.
 
 ## Example: Siminov Sample Application - Database Mapping Descriptor
 
-![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_database_descriptor_mapping_path_example.png "Siminov Template Application")
+![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_database_descriptor_mapping_path_example.png "Siminov Core Sample Application")

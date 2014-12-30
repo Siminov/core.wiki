@@ -72,7 +72,7 @@ Database Descriptor is the one who defines the schema of database.
 
 ***
 
-![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_database_name.png "Siminov Template Application Data Folder Structure")
+![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_database_name.png "Siminov Core Sample Application Data Folder Structure")
 
 ***
 
@@ -107,4 +107,4 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 
 ## Example: Siminov Sample Application - DatabaseDescriptor.si.xml
 
-![Siminov Sample Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_database_descriptor_path_example.png "Siminov Template Application - DatabaseDescriptor.si.xml")
+![Siminov Sample Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_database_descriptor_path_example.png "Siminov Core Sample Application - DatabaseDescriptor.si.xml")
