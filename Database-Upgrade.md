@@ -16,12 +16,12 @@ For more detail you can refer the http://www.sqlite.org/lang_altertable.html
 Siminov provides easy way to upgrade application database. It only support adding new table to existing database, adding a new column to existing table, and deleting existing table.
 
 ```xml
-		<!-- Example: DatabaseDescriptor.si.xml Of Siminov ORM Template -->
+		<!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
 
 <database-descriptor>
 
-	<property name="database_name">SIMINOV-TEMPLATE</property>
-	<property name="description">Siminov Template Database Config</property>
+	<property name="database_name">SIMINOV-CORE-SAMPLE</property>
+	<property name="description">Siminov Core Sample Database Config</property>
 	<property name="version">1</property>
 	<property name="transaction_safe">true</property>
 	<property name="external_storage">false</property>
@@ -32,7 +32,7 @@ Siminov provides easy way to upgrade application database. It only support addin
 	</database-mapping-descriptors>
 	
 	<library-descriptor>
-		<library-descriptor>siminov.orm.template.resources</library-descriptor>
+		<library-descriptor>siminov.core.sample.resources</library-descriptor>
 	</library-descriptor>
 
 </database-descriptor>

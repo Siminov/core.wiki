@@ -1,4 +1,4 @@
-Application Descriptor is the one who connects application to Siminov Framework. It provide basic information about application, which defines the behavior of application.
+Application Descriptor is the one who connects application to Siminov Core Framework. It provide basic information about application, which defines the behavior of application.
 
 ```xml
 				<!-- Design Of ApplicationDescriptor.si.xml -->
@@ -46,13 +46,13 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 
 ```xml
-		<!-- Example: ApplicationDescriptor.si.xml Of Siminov ORM Template -->
+		<!-- Example: ApplicationDescriptor.si.xml Of Siminov Core Sample -->
 
 
 <siminov>
 
-	<property name="name">SIMINOV ORM TEMPLATE</property>	
-	<property name="description">Siminov ORM Template Application</property>
+	<property name="name">SIMINOV CORE SAMPLE</property>	
+	<property name="description">Siminov Core Sample Application</property>
 	<property name="version">1.0</property>
 
 	
@@ -64,14 +64,14 @@ Application Descriptor is the one who connects application to Siminov Framework.
 	
 	<!-- Event Handlers -->
 	<event-handlers>
-	    <event-handler>siminov.orm.template.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.orm.template.events.DatabaseEventHandler</event-handler>
+	    <event-handler>siminov.core.sample.events.SiminovEventHandler</event-handler>
+	    <event-handler>siminov.core.sample.events.DatabaseEventHandler</event-handler>
 	</event-handlers>
 
 	
 	<!-- Library Descriptors -->
 	<library-descriptors>
-	 	<library-descriptor>siminov.orm.library.template.resources</library-descriptor>   
+	 	<library-descriptor>siminov.core.library.sample.resources</library-descriptor>   
 	</library-descriptors>
 			
 </siminov>
@@ -93,7 +93,7 @@ Application Descriptor is the one who connects application to Siminov Framework.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -126,6 +126,6 @@ It contains events associated with database operations. such as <b>onDatabaseCre
 > - It should always be in root folder of application assets.
 
 
-## Example: Siminov Template Application - Application Descriptor
+## Example: Siminov Sample Application - Application Descriptor
 
-![Siminov Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_application_template_application_descriptor_path_example.png "Siminov Template Application")
+![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_application_sample_application_descriptor_path_example.png "Siminov Template Application")

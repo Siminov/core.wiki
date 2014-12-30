@@ -99,11 +99,11 @@ Database Mapping Descriptor is one which does ORM, it maps POJO class to databas
 
 
 ```xml
-		<!-- Example: DatabaseMappingDescriptor.si.xml Of Siminov ORM Template -->
+		<!-- Example: DatabaseMappingDescriptor.si.xml Of Siminov Core Sample -->
 
 <database-mapping-descriptor>
 
-	<entity table_name="LIQUOR" class_name="siminov.orm.template.model.Liquor">
+	<entity table_name="LIQUOR" class_name="siminov.core.sample.model.Liquor">
 		
 		<attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
 			<property name="type">java.lang.String</property>
@@ -135,7 +135,7 @@ Database Mapping Descriptor is one which does ORM, it maps POJO class to databas
 
 		<relationships>
 
-		    <one-to-many refer="liquorBrands" refer_to="siminov.orm.template.model.LiquorBrand" on_update="cascade" on_delete="cascade">
+		    <one-to-many refer="liquorBrands" refer_to="siminov.core.sample.model.LiquorBrand" on_update="cascade" on_delete="cascade">
 				<property name="load">true</property>
 			</one-to-many>		
 		    
@@ -232,6 +232,6 @@ record does not need to be stored multiple times in the relating table.
 > - It descriptor le should be in same place as per defined in DatabaseDescriptor.si.xml file.
 
 
-## Example: Siminov Template Application - Database Mapping Descriptor
+## Example: Siminov Sample Application - Database Mapping Descriptor
 
-![Siminov Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_database_descriptor_mapping_path_example.png "Siminov Template Application")
+![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_database_descriptor_mapping_path_example.png "Siminov Template Application")

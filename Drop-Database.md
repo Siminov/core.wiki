@@ -8,7 +8,7 @@ Database class provides API to drop complete database from an application.
 	}
 ```
 
-- _**Example**_: Siminov Template Application
+- _**Example**_: Siminov Sample Application
 
 ```java
 	DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();

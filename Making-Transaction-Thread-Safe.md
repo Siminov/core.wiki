@@ -10,6 +10,6 @@ Configuring transaction thread-safe in siminov. To enable/disable transaction t
 
 ***
 
-![Siminov Template Application - IS Locking Enable] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_transaction_safe_example.png "Siminov Template Application - IS Locking Enable")
+![Siminov Sample Application - IS Locking Enable] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_transaction_safe_example.png "Siminov Template Application - IS Locking Enable")
 
 ***

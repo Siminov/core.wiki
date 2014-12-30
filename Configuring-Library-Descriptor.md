@@ -29,15 +29,15 @@ Library Descriptor is the one who defines the properties of library.
 
 
 ```xml
-		<!-- Example: LibraryDescriptor.si.xml Of Siminov ORM Template -->
+		<!-- Example: LibraryDescriptor.si.xml Of Siminov Core Sample -->
 
 <library-descriptor>
 
-	<property name="name">SIMINOV ORM LIBRARY TEMPLATE</property>
-	<property name="description">Siminov ORM Library Template</property>
+	<property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
+	<property name="description">Siminov Core Library Sample</property>
 
 	<database-mapping-descriptors>
-		<database-mapping-descriptor>SIMINOV-ORM-TEMPLATE.Credential.si.xml</database-mapping-descriptor>
+		<database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
 	</database-mapping-descriptors>
 	 
 </library-descriptor>
@@ -64,14 +64,14 @@ Library Descriptor is the one who defines the properties of library.
 ###### 2. Database mapping descriptor paths needed under this database descriptor.
 
 > <b>Note</b>
-> - Provide full database mapping descriptor file path if you have used xml format to define ORM.
-> - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
+> - Provide full database mapping descriptor file path if you have used xml format to define ORM.
+> - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
 
 ###### 3. Important points about library descriptor
 > <b>Note</b>
 > - Library descriptor file name should be same as LibraryDescriptor.si.xml.
 > - It should always be in root package specified in DatabaseDescriptor.si.xml file.
 
-## Example: Siminov Template Application - Library Descriptor
+## Example: Siminov Sample Application - Library Descriptor
 
-![Siminov Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_library_template_path_example.png "Siminov Template Application")
+![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_library_sample_path_example.png "Siminov Template Application")

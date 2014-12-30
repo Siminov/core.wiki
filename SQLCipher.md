@@ -16,38 +16,38 @@ downloads/).
     - (a). Copy <b>sqlcipher.jar</b>, <b>guava-r09.jar</b>, <b>commons-codec.jar</b> in your application libs folder.
 
 ***
-![] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_sqlcipher_application_setup_1.png)
+![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_1.png)
 ***
 
     - (b). Copy dll file in your libs folder.
 
 ***
-![] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_sqlcipher_application_setup_2.png)
+![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_2.png)
 ***
 
     - (c). Copy <b>icudt461.zip</b> in your application assets folder.
 
 ***
-![] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_sqlcipher_application_setup_3.png)
+![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_3.png)
 ***
 
 - Download and copy <b>Siminov SQLCipher</b> jar in application libs folder.
 
 ***
-![] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_sqlcipher_template_application_add_siminov_sqlcipher_jar.png)
+![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sqlcipher_sample_application_add_siminov_sqlcipher_jar.png)
 ***
 
 -  To configure SQLCipher with Siminov add type property as <b>sqlcipher</b> and <b>password</b> attribute in <b>DatabaseDescriptor.si.xml</b>.
 
 ***
-![] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png)
+![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png)
 ***
 
 > <b>Note</b>
-> - For any future reference you can download <b>SIMINOV-SQLCIPHER-TEMPLATE</b> Application and can check how we have configured application with SQLCipher.
+> - For any future reference you can download <b>SIMINOV-CORE-SQLCIPHER-SAMPLE</b> Application and can check how we have configured application with SQLCipher.
 
-## Example: Siminov SQLCipher Template Application Structure
+## Example: Siminov Core SQLCipher Sample Application Structure
 
 ***
-![] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_sqlcipher_application_setup.png)
+![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup.png)
 ***

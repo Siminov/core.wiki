@@ -39,12 +39,12 @@ Database Descriptor is the one who defines the schema of database.
 ```
 
 ```xml
-		<!-- Example: DatabaseDescriptor.si.xml Of Siminov ORM Template -->
+		<!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
 
 <database-descriptor>
 
-	<property name="database_name">SIMINOV-ORM-TEMPLATE</property>
-	<property name="description">Siminov ORM Template Database Config</property>
+	<property name="database_name">SIMINOV-CORE-SAMPLE</property>
+	<property name="description">Siminov Core Sample Database Config</property>
 	<property name="version">1</property>
 	<property name="transaction_safe">true</property>
 
@@ -72,7 +72,7 @@ Database Descriptor is the one who defines the schema of database.
 
 ***
 
-![Siminov Template Application Data Folder Structure] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_data_folder_structure_for_database_name.png "Siminov Template Application Data Folder Structure")
+![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_database_name.png "Siminov Template Application Data Folder Structure")
 
 ***
 
@@ -95,8 +95,8 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 ###### 2. Paths of database mapping descriptor needed under this database descriptor.
 
 > <b>Note</b>
-> - Provide full database mapping descriptor file path if you have used XML format to define ORM.
-> - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
+> - Provide full database mapping descriptor file path if you have used XML format to define ORM.
+> - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
 
 
 ###### 4. Important points about DatabaseDescriptor.si.xml
@@ -105,6 +105,6 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 > - You can specify any name for DatabaseDescriptor.si.xml file.
 > - If any database folder is created, it will be on the name of database defined in DatabaseDescriptor.si.xml file.
 
-## Example: Siminov Template Application - DatabaseDescriptor.si.xml
+## Example: Siminov Sample Application - DatabaseDescriptor.si.xml
 
-![Siminov Template Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_database_descriptor_path_example.png "Siminov Template Application - DatabaseDescriptor.si.xml")
+![Siminov Sample Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_database_descriptor_path_example.png "Siminov Template Application - DatabaseDescriptor.si.xml")

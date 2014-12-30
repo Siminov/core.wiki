@@ -1,4 +1,4 @@
-Every application when it starts they need to first initialize Siminov. They can do this by invoking initialize method of <i>siminov.orm.Siminov</i> class by passing <b>Application-Context</b> object as parameter to method.
+Every application when it starts they need to first initialize Siminov. They can do this by invoking initialize method of <i>siminov.core.Siminov</i> class by passing <b>Application-Context</b> object as parameter to method.
 
 
 There are two ways to initialize siminov.
@@ -16,7 +16,7 @@ public class ApplicationSiminov extends Application {
 	
 	private void initializeSiminov() {
 		
-                IInitializer initializer = siminov.orm.Siminov.initialize();
+                IInitializer initializer = siminov.core.Siminov.initialize();
                 initializer.addParameter(this);
 
                 initializer.start();
@@ -38,7 +38,7 @@ public class HomeActivity extends Activity {
 	}
 
 	private void initializeSiminov() {
-                IInitializer initializer = siminov.orm.Siminov.initialize();
+                IInitializer initializer = siminov.core.Siminov.initialize();
                 initializer.addParameter(getApplicationContext());
 
                 initializer.start();
@@ -52,12 +52,12 @@ public class HomeActivity extends Activity {
 - _**Important points about Initializing Siminov**_
 
 > <b>Note</b>
-> - Application should call <i>siminov.orm.Siminov</i> initialize only once in the life time of application.
+> - Application should call <i>siminov.core.Siminov</i> initialize only once in the life time of application.
 > - Once siminov initialize it can not be re initialized.
 
 
 ## IInitializer Interface
-siminov.orm.Siminov.initialize() API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
+siminov.core.Siminov.initialize() API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
 
 
 ```java

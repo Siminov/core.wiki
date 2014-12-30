@@ -37,6 +37,6 @@ It is triggered whenever siminov is initialized.
 ###### 3. On Siminov Stopped - onSiminovStopped()
 It is triggered when siminov is shutdown.
 
-## Example: Siminov Template Application - ISiminov Event Handler
+## Example: Siminov Sample Application - ISiminov Event Handler
 
-![Example: Siminov Template Application - ISiminov Event Handler] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/isiminov_application_template_example.png "Example: Siminov Template Application - ISiminov Event Handler")
+![Example: Siminov Sample Application - ISiminov Event Handler] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/isiminov_application_sample_example.png "Example: Siminov Template Application - ISiminov Event Handler")

@@ -1,6 +1,6 @@
 An Android library project is a development project that holds shared Android source code and resources. Other Andriod application projects can reference the library project and, at build time, include its compiled sources in their .apk files. Multiple application projects can reference the same library project and any single application project can reference multiple library projects.
 
-Siminov provides mechanism to configure ORM for your library projects.
+Siminov provides mechanism to configure Core for your library projects.
 
 ## Steps needs to be followed
 
@@ -9,4 +9,4 @@ Siminov provides mechanism to configure ORM for your library projects.
 - Select the is Library check box and click <b>Apply</b>.
 - Click <b>OK</b> to close the properties window.
 
-![] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/setting_up_a_library_project.png "")
+![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/setting_up_a_library_project.png "")

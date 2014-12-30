@@ -3,7 +3,7 @@
 ```xml
 <database-mapping-descriptor>
 
-	<entity table_name="LIQUOR" class_name="siminov.orm.template.model.Liquor">
+	<entity table_name="LIQUOR" class_name="siminov.core.sample.model.Liquor">
 
 		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
 			<column>HISTORY</column>
