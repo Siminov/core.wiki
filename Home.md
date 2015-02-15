@@ -1,4 +1,4 @@
-# Siminov Core (Object Relationship Mapping) - Android Wiki 
+# Siminov Core (Object Relationship Mapping) - Windows Wiki 
 
 > Siminov Core is a open source Object/Relational Mapping solution for Android environments. It maps data from an object model representation to a relational data model representation (and visa versa).
 
