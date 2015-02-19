@@ -31,10 +31,6 @@ Siminov provides easy way to upgrade application database. It only support addin
 		<database-mapping-descriptor path="Liquor-Mappings/LiquorBrand.si.xml" />
 	</database-mapping-descriptors>
 	
-	<library-descriptor>
-		<library-descriptor>siminov.core.sample.resources</library-descriptor>
-	</library-descriptor>
-
 </database-descriptor>
 ```
 
