@@ -1,6 +1,6 @@
 Application Descriptor is the one who connects application to Siminov Core Framework. It provide basic information about application, which defines the behavior of application.
 
-``xml
+```xml
 				<!-- Design Of ApplicationDescriptor.si.xml -->
 
 
@@ -42,7 +42,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 </siminov>
 
 
-``
+```
 
 
 ```xml
