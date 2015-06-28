@@ -85,6 +85,14 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ###### 1. General properties about application
 
+<ul>
+<li>
+wqe
+</li>
+<li>
+wqe
+</li>
+</ul>
 - _**name**_*: Name of application. It is mandatory field. If any resources is created by Siminov Framework then it will be under this folder name.
 
 ***
