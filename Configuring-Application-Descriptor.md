@@ -99,7 +99,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 - _**descriptor**_: Description of application. It is optional field. 
 
-- _**version**_: Version of application. It is mandatory field. Default is 0.0.
+- version: Version of application. It is mandatory field. Default is 0.0.
 
 ###### 3. Paths of database descriptor's used in application
 - Path of all database descriptor's used in application.
