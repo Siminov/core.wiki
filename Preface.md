@@ -7,7 +7,6 @@ Siminov not only takes care of the mapping from Java classes to database tables 
 Siminov may not be the best solution for data-centric applications that only use stored-procedures to implement the business logic in the database, it is most useful with object-oriented domain models and business logic in the Java-based. However, Siminov can certainly help you to remove or encapsulate vendor-specific SQLite code and will help with the common task of result set translation from a tabular representation to a graph of objects.
 
 ### Get Involved
-<br>
 Use Siminov and report any bugs or issues you find. See https://www.github.com/Siminov/android-core/issues for details. Try your hand at fixing some bugs or implementing enhancements. Again, see https://www.github.com/Siminov/android-core/issues. Engage with the community using mailing lists, forums, IRC, or other ways listed at https://www.github.com/Siminov. Help improve or translate this documentation. Contact us on the developer mailing list if you have interest.Spread the word. Let the rest of your organization know about the benefits of Siminov.
 
 ### Github Guide
