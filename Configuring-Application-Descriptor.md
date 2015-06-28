@@ -1,7 +1,7 @@
 Application Descriptor is the one who connects application to Siminov Core Framework. It provide basic information about application, which defines the behavior of application. 
  
     <!-- Application Descriptor Design -->
-<siminov>
+    <siminov>
     
 	<!-- General Application Description Properties -->
 	
@@ -36,7 +36,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 		<event-handler>full_class_path_of_event_handler_(ISiminovHandler/IDatabaseHandler)</event-handler>
 	</event-handlers>
 
-</siminov>
+    </siminov>
 
 
 
