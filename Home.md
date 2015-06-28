@@ -1,8 +1,8 @@
-# Siminov Core (Object Relationship Mapping) - Android Wiki 
+# Siminov Core (Object Relationship Mapping) - Wiki 
 
-> Siminov Core is a open source Object/Relational Mapping solution for Android environments. It maps data from an object model representation to a relational data model representation (and visa versa).
+> Siminov Core is a open source Object/Relational Mapping solution for all different environments - (Android - Java, iOS - Objective-C|Swift, Windows - C#, OS X - Objective-C|Swift). It maps data from an object model representation to a relational data table representation (and visa versa).
 
-> Siminov Core not only takes care of the mapping from Java classes to database tables (and from Java data types to SQL data types), but also provides data query and retrieval facilities.
+> Siminov Core not only takes care of the mapping from model classes to database tables (and from Model data types to SQL data types), but also provides data query and retrieval facilities.
 
 > - [Get Involved] (https://github.com/Siminov/android-core/wiki/Preface)
 
@@ -42,7 +42,7 @@
 ## 5. Database API's
 
 #### 5.1 Data Types
-- [Java - SQLite] (https://github.com/Siminov/android-core/wiki/Java-to-SQLite-Data-Types)
+- [Model - SQLite] (https://github.com/Siminov/android-core/wiki/Model-to-SQLite-Data-Types)
 
 #### 5.2 Basic Database APS's
 - [Create Database] (https://github.com/Siminov/android-core/wiki/Create-Database)
@@ -117,5 +117,3 @@
 - [Siminov Exception] (https://github.com/Siminov/android-core/wiki/Siminov-Exception)
 - [Deployment Exception] (https://github.com/Siminov/android-core/wiki/Deployment-Exception)
 - [Database Exception] (https://github.com/Siminov/android-core/wiki/Database-Exception)
-
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/3601cb9bfc8cadf6cc5899fb89bd8649 "githalytics.com")](http://githalytics.com/Siminov/android-core)
