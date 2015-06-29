@@ -1,5 +1,5 @@
-- Download Siminov Core jar from http://www.siminov.github.io/android-core/builds.html
-- Add Siminov Core jar into your application libs folder.
+- Download Siminov Core build files from [Builds](http://siminov.com/build.html).
+- Add build files into your application.
 
 
 **Example:** Siminov Core Sample Application
