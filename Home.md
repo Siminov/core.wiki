@@ -8,7 +8,7 @@
 
 ## 1. Project Setup
 
-### 1.1 Obtaining Siminov Core
+### 1.1 Obtaining Core
 
 - [Release Bundle Downloads] (https://github.com/Siminov/android-core/wiki/Release-Bundle-Downloads)
 
