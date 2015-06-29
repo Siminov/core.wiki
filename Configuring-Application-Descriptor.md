@@ -20,14 +20,14 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	<!-- Database Descriptors Used By Application (zero-to-many) -->	
 		<!-- Optional Field's -->
 	<database-descriptors>
-		<database-descriptor>full_path_of_database_descriptor_file</database-descriptor>
+		<database-descriptor>database_descriptor_file_name</database-descriptor>
 	</database-descriptors>
 		
 
 	<!-- Library Descriptors Used By Application (zero-to-many) -->
 		<!-- Optional Field's -->
 	<library-descriptors>
-	 	<library-descriptor>full_path_of_library_descriptor_file</library-descriptor>   
+	 	<library-descriptor>library_descriptor_file_name</library-descriptor>   
 	</library-descriptors>
 	
 		
@@ -35,7 +35,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	
 		<!-- Optional Field's -->
 	<event-handlers>
-		<event-handler>full_class_path_of_event_handler_(ISiminovHandler/IDatabaseHandler)</event-handler>
+		<event-handler>event_handler_name(ISiminovHandler/IDatabaseHandler/SICSiminovHandler/SICDatabaseHandler)</event-handler>
 	</event-handlers>
 
     </siminov>
@@ -44,7 +44,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ```xml
 
-              <!-- Example: ApplicationDescriptor.si.xml Of Siminov Core Sample -->
+              <!-- Android Sample: ApplicationDescriptor.si.xml -->
     <siminov>
 
 	<property name="name">SIMINOV CORE SAMPLE</property>	
@@ -63,7 +63,70 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	    <event-handler>siminov.core.sample.events.SiminovEventHandler</event-handler>
 	    <event-handler>siminov.core.sample.events.DatabaseEventHandler</event-handler>
 	</event-handlers>
+	
+	<!-- Library Descriptors -->
+	<library-descriptors>
+	 	<library-descriptor>siminov.core.library.sample.resources</library-descriptor>   
+	</library-descriptors>
+			
+    </siminov>
 
+```
+
+
+```xml
+
+              <!-- Android Sample: ApplicationDescriptor.si.xml -->
+    <siminov>
+
+	<property name="name">SIMINOV CORE SAMPLE</property>	
+	<property name="description">Siminov Core Sample Application</property>
+	<property name="version">1.0</property>
+
+	
+	<!-- Database Descriptors -->
+	<database-descriptors>
+		<database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+	</database-descriptors>
+
+	
+	<!-- Event Handlers -->
+	<event-handlers>
+	    <event-handler>siminov.core.sample.events.SiminovEventHandler</event-handler>
+	    <event-handler>siminov.core.sample.events.DatabaseEventHandler</event-handler>
+	</event-handlers>
+	
+	<!-- Library Descriptors -->
+	<library-descriptors>
+	 	<library-descriptor>siminov.core.library.sample.resources</library-descriptor>   
+	</library-descriptors>
+			
+    </siminov>
+
+```
+
+
+```xml
+
+              <!-- Android Sample: ApplicationDescriptor.si.xml -->
+    <siminov>
+
+	<property name="name">SIMINOV CORE SAMPLE</property>	
+	<property name="description">Siminov Core Sample Application</property>
+	<property name="version">1.0</property>
+
+	
+	<!-- Database Descriptors -->
+	<database-descriptors>
+		<database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+	</database-descriptors>
+
+	
+	<!-- Event Handlers -->
+	<event-handlers>
+	    <event-handler>siminov.core.sample.events.SiminovEventHandler</event-handler>
+	    <event-handler>siminov.core.sample.events.DatabaseEventHandler</event-handler>
+	</event-handlers>
 	
 	<!-- Library Descriptors -->
 	<library-descriptors>
