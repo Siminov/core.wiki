@@ -12,7 +12,10 @@
 **Sample - iOS:** 
 ***
 
-![Adding Core iOS Build Files] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/siminov_core_sample_application_add_siminov_jar.png)
+![Adding Core iOS Build Files] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/referencing_a_library_project.png)
+
+![Adding Core iOS Build Files] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/referencing_a_library_project_1.png)
+***
 
 ***
 
