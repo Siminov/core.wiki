@@ -220,6 +220,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 > **Note**
 > - Application descriptor file name should always be same as ApplicationDescriptor.si.xml only.
+>
 > - It should always be in root folder of application assets.
 
 
