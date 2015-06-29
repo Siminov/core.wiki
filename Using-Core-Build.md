@@ -9,7 +9,7 @@
 
 ***
 
-**Sample - iOS:** 
+**iOS Sample** - Adding Core .A and include folder into your application 
 ***
 
 ![Adding Core iOS Build Files] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/referencing_a_library_project.png)
