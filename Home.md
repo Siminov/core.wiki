@@ -14,7 +14,7 @@
 
 ### 1.2 Setting Up Application
 
-- [Using Siminov Core Build] (https://github.com/Siminov/android-core/wiki/Using-Siminov-Core-Build)
+- [Using Siminov Core Build] (https://github.com/Siminov/android-core/wiki/Using-Core-Build)
 
 ## 2. Building Application
 
