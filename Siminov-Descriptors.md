@@ -8,4 +8,4 @@ Siminov Framework works based on a set of defined descriptors which can be broad
 
 - _**Library Descriptor - LibraryDescriptor.si.xml**_: Library Descriptor is the one who defines the properties of library.
 
-- _**Database Mapping Descriptor - DatabaseMappingDescriptor.si.xml**_: Database Mapping Descriptor is one which does ORM, it maps POJO class to database table. 
+- _**Database Mapping Descriptor - DatabaseMappingDescriptor.si.xml**_: Database Mapping Descriptor is one which does ORM, it maps your model class to relational database table. 
