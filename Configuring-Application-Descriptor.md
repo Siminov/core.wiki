@@ -196,8 +196,8 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 **- Android:ISiminovEvents | iOS:SICISiminovEvents | Windows:ISiminovEvents:** : It contains events associated with life cycle of Siminov Framework. such as **Android:onSiminovInitialized | iOS:onSiminovInitialized | Windows:OnSiminovInitialized**, **Android:onFirstTimeSiminovInitialized | iOS:onFirstTimeSiminovInitialized | Windows:OnFirstTimeSiminovInitialized**, **Android:onSiminovStopped | iOS:onSiminovStopped | Windows:OnSiminovStopped**.
 
-<p> <b>- Android:IDatabaseEvents | iOS:SICIDatabaseEvents | Windows:IDatabaseEvents :</b>
-It contains events associated with database operations. such as <b>Android:onDatabaseCreated | iOS:onDatabaseCreated | Windows:OnDatabaseCreated</b>, <b>Android:onDatabaseDropped | iOS:onDatabaseDropped | Windows:OnDatabaseDropped</b>, <b>Android:onTableCreated | iOS:onTableCreated | Windows:OnTableCreated</b>, <b>Android:onTableDropped | iOS:onTableDropped | Windows:OnTableDropped</b>, <b>Android:onIndexCreated | iOS:onIndexCreated | Windows:OnIndexCreated</b>, <b>Android:onIndexDropped | iOS:onIndexDropped | Windows:onIndexDropped</b>.
+**- Android:IDatabaseEvents | iOS:SICIDatabaseEvents | Windows:IDatabaseEvents :**
+It contains events associated with database operations. such as **Android:onDatabaseCreated | iOS:onDatabaseCreated | Windows:OnDatabaseCreated**, **Android:onDatabaseDropped | iOS:onDatabaseDropped | Windows:OnDatabaseDropped**, **Android:onTableCreated | iOS:onTableCreated | Windows:OnTableCreated**, **Android:onTableDropped | iOS:onTableDropped | Windows:OnTableDropped**, **Android:onIndexCreated | iOS:onIndexCreated | Windows:OnIndexCreated**, **Android:onIndexDropped | iOS:onIndexDropped | Windows:onIndexDropped**.
 
 - Application can implement these event handlers based on there requirement.
 
