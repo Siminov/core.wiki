@@ -124,8 +124,8 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	
 	<!-- Event Handlers -->
 	<event-handlers>
-	    <event-handler>SiminovEventHandler</event-handler>
-	    <event-handler>DatabaseEventHandler</event-handler>
+	    <event-handler>Siminov.Core.Sample.Events.SiminovEventHandler</event-handler>
+	    <event-handler>Siminov.Core.Sample.Events.DatabaseEventHandler</event-handler>
 	</event-handlers>
 	
 	<!-- Library Descriptors -->
