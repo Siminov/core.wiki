@@ -76,7 +76,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ```xml
 
-              <!-- Android Sample: ApplicationDescriptor.si.xml -->
+              <!-- iOS Sample: ApplicationDescriptor.si.xml -->
     <siminov>
 
 	<property name="name">SIMINOV CORE SAMPLE</property>	
@@ -92,13 +92,13 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	
 	<!-- Event Handlers -->
 	<event-handlers>
-	    <event-handler>siminov.core.sample.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.core.sample.events.DatabaseEventHandler</event-handler>
+	    <event-handler>SiminovEventHandler</event-handler>
+	    <event-handler>DatabaseEventHandler</event-handler>
 	</event-handlers>
 	
 	<!-- Library Descriptors -->
 	<library-descriptors>
-	 	<library-descriptor>siminov.core.library.sample.resources</library-descriptor>   
+	 	<library-descriptor>Siminov.Core.Library.Sample.Resources</library-descriptor>   
 	</library-descriptors>
 			
     </siminov>
@@ -108,7 +108,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ```xml
 
-              <!-- Android Sample: ApplicationDescriptor.si.xml -->
+              <!-- Windows Sample: ApplicationDescriptor.si.xml -->
     <siminov>
 
 	<property name="name">SIMINOV CORE SAMPLE</property>	
@@ -124,13 +124,13 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	
 	<!-- Event Handlers -->
 	<event-handlers>
-	    <event-handler>siminov.core.sample.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.core.sample.events.DatabaseEventHandler</event-handler>
+	    <event-handler>SiminovEventHandler</event-handler>
+	    <event-handler>DatabaseEventHandler</event-handler>
 	</event-handlers>
 	
 	<!-- Library Descriptors -->
 	<library-descriptors>
-	 	<library-descriptor>siminov.core.library.sample.resources</library-descriptor>   
+	 	<library-descriptor>Siminov.Core.Library.Sample.Resources</library-descriptor>   
 	</library-descriptors>
 			
     </siminov>
