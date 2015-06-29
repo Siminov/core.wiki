@@ -1,6 +1,7 @@
 ![Siminov Descriptors] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_descriptors.png "Siminov Descriptors")
 
-Siminov Framework works based on a set of defined descriptors which can be broadly classified as 
+Siminov Framework works based on a set of defined descriptors which can be broadly classified as: 
+
 - _**Application Descriptor - ApplicationDescriptor.si.xml**_: Application Descriptor is the one who connects application to Siminov Framework. It provide basic information about application, which defines the behavior of application.
 
 - _**Database Descriptor - DatabaseDescriptor.si.xml**_: Database Descriptor is the one who defines the schema of database.
