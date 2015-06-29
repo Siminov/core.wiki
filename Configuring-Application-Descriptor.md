@@ -74,11 +74,11 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ```
 
-> _**Note**_: Application Developer can provide their own properties also, and by using following API's they can use properties.<br>
-> - _**Get Properties - getProperties()**_: It will return all properties associated with Application Descriptor.<br>
-> - _**Get Property - getProperty(Name of Property)**_: It will return property value associated with property name provided. <br>
-> - _**Contains Property - containsProperty(Name of Property)**_: It will return TRUE/FALSE whether property exists or not.<br>
-> - _**Add Property - addProperty(Name of Property, Value of Property )**_: It will add new property to the  collection of Application Descriptor properties.<br>
+> _**Note**_: Application Developer can provide their own properties also, and by using following API's they can use properties.
+> - _**Get Properties - getProperties()**_: It will return all properties associated with Application Descriptor.
+> - _**Get Property - getProperty(Name of Property)**_: It will return property value associated with property name provided. 
+> - _**Contains Property - containsProperty(Name of Property)**_: It will return TRUE/FALSE whether property exists or not.
+> - _**Add Property - addProperty(Name of Property, Value of Property )**_: It will add new property to the  collection of Application Descriptor properties.
 > - _**Remove Property - removeProperty(Name of Property)**_: It will remove property from Application Descriptor properties based on name provided.
 
 ## Application Descriptor Elements
