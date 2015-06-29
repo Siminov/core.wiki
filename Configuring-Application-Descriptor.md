@@ -193,8 +193,9 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 ###### 5. Event handlers implemented by application
 
 - Siminov Framework provides two type of event handlers
-<p> <b>- Android:ISiminovEvents | iOS:SICISiminovEvents | Windows:ISiminovEvents:</b>
-It contains events associated with life cycle of Siminov Framework. such as <b>Android:onSiminovInitialized | iOS:onSiminovInitialized | Windows:OnSiminovInitialized</b>, <b>Android:onFirstTimeSiminovInitialized | iOS:onFirstTimeSiminovInitialized | Windows:OnFirstTimeSiminovInitialized</b>, <b>Android:onSiminovStopped | iOS:onSiminovStopped | Windows:OnSiminovStopped</b>.
+
+- **Android:ISiminovEvents | iOS:SICISiminovEvents | Windows:ISiminovEvents:** : It contains events associated with life cycle of Siminov Framework. such as **Android:onSiminovInitialized | iOS:onSiminovInitialized | Windows:OnSiminovInitialized**, **Android:onFirstTimeSiminovInitialized | iOS:onFirstTimeSiminovInitialized | Windows:OnFirstTimeSiminovInitialized**, **Android:onSiminovStopped | iOS:onSiminovStopped | Windows:OnSiminovStopped**.
+
 <p> <b>- Android:IDatabaseEvents | iOS:SICIDatabaseEvents | Windows:IDatabaseEvents :</b>
 It contains events associated with database operations. such as <b>Android:onDatabaseCreated | iOS:onDatabaseCreated | Windows:OnDatabaseCreated</b>, <b>Android:onDatabaseDropped | iOS:onDatabaseDropped | Windows:OnDatabaseDropped</b>, <b>Android:onTableCreated | iOS:onTableCreated | Windows:OnTableCreated</b>, <b>Android:onTableDropped | iOS:onTableDropped | Windows:OnTableDropped</b>, <b>Android:onIndexCreated | iOS:onIndexCreated | Windows:OnIndexCreated</b>, <b>Android:onIndexDropped | iOS:onIndexDropped | Windows:onIndexDropped</b>.
 
