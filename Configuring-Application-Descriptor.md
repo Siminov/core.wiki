@@ -202,8 +202,19 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 **Android:onSiminovStopped | iOS:onSiminovStopped | Windows:OnSiminovStopped**.
 
-**- Android:IDatabaseEvents | iOS:SICIDatabaseEvents | Windows:IDatabaseEvents :**
-It contains events associated with database operations. such as **Android:onDatabaseCreated | iOS:onDatabaseCreated | Windows:OnDatabaseCreated**, **Android:onDatabaseDropped | iOS:onDatabaseDropped | Windows:OnDatabaseDropped**, **Android:onTableCreated | iOS:onTableCreated | Windows:OnTableCreated**, **Android:onTableDropped | iOS:onTableDropped | Windows:OnTableDropped**, **Android:onIndexCreated | iOS:onIndexCreated | Windows:OnIndexCreated**, **Android:onIndexDropped | iOS:onIndexDropped | Windows:onIndexDropped**.
+**- Android:IDatabaseEvents | iOS:SICIDatabaseEvents | Windows:IDatabaseEvents :** : It contains events associated with database operations. such as:
+
+**Android:onDatabaseCreated | iOS:onDatabaseCreated | Windows:OnDatabaseCreated** 
+
+**Android:onDatabaseDropped | iOS:onDatabaseDropped | Windows:OnDatabaseDropped** 
+
+**Android:onTableCreated | iOS:onTableCreated | Windows:OnTableCreated** 
+
+**Android:onTableDropped | iOS:onTableDropped | Windows:OnTableDropped** 
+
+**Android:onIndexCreated | iOS:onIndexCreated | Windows:OnIndexCreated** 
+
+**Android:onIndexDropped | iOS:onIndexDropped | Windows:onIndexDropped**.
 
 - Application can implement these event handlers based on there requirement.
 
@@ -212,6 +223,6 @@ It contains events associated with database operations. such as **Android:onData
 > - It should always be in root folder of application assets.
 
 
-## Example: Siminov Sample Application - Application Descriptor
+## Android Sample: Application Descriptor
 
-![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_application_sample_application_descriptor_path_example.png "Siminov Core Sample Application")
+![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_application_sample_application_descriptor_path_example.png "Android Sample: Application Descriptor")
