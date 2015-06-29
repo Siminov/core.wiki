@@ -218,11 +218,11 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 - Application can implement these event handlers based on there requirement.
 
-> <b>Note</b>
+> **Note**
 > - Application descriptor file name should always be same as ApplicationDescriptor.si.xml only.
 > - It should always be in root folder of application assets.
 
 
-## Android Sample: Application Descriptor
+### Android Sample: Application Descriptor
 
 ![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_application_sample_application_descriptor_path_example.png "Android Sample: Application Descriptor")
