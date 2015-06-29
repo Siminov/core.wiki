@@ -42,10 +42,9 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 
 ```xml
-		<!-- Example: ApplicationDescriptor.si.xml Of Siminov Core Sample -->
+               <!-- Example: ApplicationDescriptor.si.xml Of Siminov Core Sample -->
 
-
-<siminov>
+    <siminov>
 
 	<property name="name">SIMINOV CORE SAMPLE</property>	
 	<property name="description">Siminov Core Sample Application</property>
@@ -70,7 +69,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	 	<library-descriptor>siminov.core.library.sample.resources</library-descriptor>   
 	</library-descriptors>
 			
-</siminov>
+    </siminov>
 
 ```
 
