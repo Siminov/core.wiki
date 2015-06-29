@@ -153,11 +153,26 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ###### 1. General properties about application
 
-- _**name**_*: Name of application. It is mandatory field. If any resources is created by Siminov Framework then it will be under this folder name.
+- _**name**_*: Name of application. It is mandatory field. If any resources is created by Core, then it will be under this folder name.
+
+**Android Sample - Application data folder based on name defined**
+*** 
+
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+**iOS Sample - Application data folder based on name defined**
+*** 
+
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+
+***
+
+**Android Sample - Application data folder based on name defined**
+*** 
+
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
