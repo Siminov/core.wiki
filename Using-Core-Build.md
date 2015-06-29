@@ -2,7 +2,7 @@
 - Add build files into your application.
 
 
-**Android Sample - Adding Core Build Files:** 
+**Android Sample** - Adding Core Build Files:
 ***
 
 ![Adding Core Android Build Files] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_add_siminov_jar.png)
