@@ -193,7 +193,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 ###### 5. Event handlers implemented by application
 
 - Siminov Framework provides two type of event handlers
-<p> <b>- ISiminovEvents:</b>
+<p> <b>- Android:ISiminovEvents | iOS:SICISiminovEvents | Windows:ISiminovEvents:</b>
 It contains events associated with life cycle of Siminov Framework. such as <b>onSiminovInitialized</b>, <b>onFirstTimeSiminovInitialized</b>, <b>onSiminovStopped</b>.
 <p> <b>- IDatabaseEvents:</b>
 It contains events associated with database operations. such as <b>onDatabaseCreated</b>, <b>onDatabaseDropped</b>, <b>onTableCreated</b>, <b>onTableDropped</b>, <b>onIndexCreated</b>, <b>onIndexDropped</b>.
