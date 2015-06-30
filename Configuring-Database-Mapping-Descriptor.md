@@ -277,11 +277,11 @@ byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mand
 
 **Windows Variable Types**: (_int, long, float, bool, char, System.String, byte, void, short_). It is mandatory property.
 
-- **primary_key***: <b>TRUE/FALSE</b>. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
+- **primary_key***: **TRUE/FALSE**. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
 
-- **not_null***: <b>TRUE/FALSE</b>. It defines whether the column value can be empty or not. It is optional property. Default value is false.
+- **not_null***: **TRUE/FALSE**. It defines whether the column value can be empty or not. It is optional property. Default value is false.
 
-- _**unique**_*: <b>TRUE/FALSE</b>. It defines whether the column value should be unique or not. It is optional property. Default value is false.
+- _**unique**_*: **TRUE/FALSE**. It defines whether the column value should be unique or not. It is optional property. Default value is false.
 
 - _**default**_: It defines the default value of column. It is optional property.
 
@@ -333,7 +333,7 @@ record does not need to be stored multiple times in the relating table.
 
 - **on_update***: **cascade/restrict/no action/set null/set_default**. It defines action needs to be done, when update occur.
 
-- _**on_delete**_*: **cascade/restrict/no action/set null/set_default**. It defines action needs to be done, when delete occur.
+- **on_delete***: **cascade/restrict/no action/set null/set_default**. It defines action needs to be done, when delete occur.
 
 
 **Relationship Properties**
