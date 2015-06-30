@@ -1,27 +1,89 @@
-<b>ISiminov</b> is a event handler which automatically gets triggered when action happen in framework. Application have to provide implementation for <i>ISiminov</i> event notifier and register them with siminov.
+Core provides event handler which automatically gets triggered when any action happen in framework. Application have to provide implementation for event notifier and register them with Core.
+
+#### Android Sample: Event Handler
 
 ```java
-public interface ISiminovEvents {
+
+    public interface ISiminovEvents {
 
 	public void onFirstTimeSiminovInitialized();
 
 	public void onSiminovInitialized();
 
 	public void onSiminovStopped();
-}
+    }
 ```
 
-###### 1. On First Time Siminov Initialized - onFirstTimSiminovInitialized()
-It is triggered when siminov is initialized for first time. In this you can perform tasks which are related to initialization of things only first time of application starts.
+#### iOS Sample: Event Handler
+
+```objective-c
+
+    @protocol SICISiminovEvents <NSObject>
+
+    - (void)onFirstTimeSiminovInitialized;
+
+    - (void)onSiminovInitialized;
+
+    - (void)onSiminovStopped;
+
+    @end
+
+```
+
+#### Windows Sample: Event Handler
+
+```c#
+
+    public interface ISiminovEvents 
+    {
+
+	void OnFirstTimeSiminovInitialized();
+
+	void OnSiminovInitialized();
+
+	void OnSiminovStopped();
+    }
+
+```
+
+###### 1. On First Time Siminov Initialized - [Android:onFirstTimSiminovInitialized | iOS:onFirstTimSiminovInitialized | Windows:OnFirstTimSiminovInitialized]
+
+It is triggered when core is initialized for first time. In this you can perform tasks which are related to initialization of things only first time of application starts.
 
 - Example: Preparing initial data for application, which is required by application in its life
-time, Since it is to be done only once, therefore we will use <i>onFirstTimeSiminovInitialized</i> API.
+time, Since it is to be done only once, therefore we will use this API:
+
+#### Android Sample: First Time Siminov Initialized 
 
 ```java
-public void onFirstTimeSiminovInitialized() {
+
+    public void onFirstTimeSiminovInitialized() {
 	new DatabaseUtils().prepareData();
-}
+    }
+
 ```
+
+#### iOS Sample: First Time Siminov Initialized
+
+```objective-c
+
+- (void)onFirstTimeSiminovInitialized {
+	[DatabaseUtils prepareData];
+}
+
+```
+
+#### Windows Sample: First Time Siminov Initialized
+
+```c#
+
+    public void OnFirstTimeSiminovInitialized() 
+    {
+	new DatabaseUtils().PrepareData();
+    }
+
+```
+
 
 > <b>Note</b>
 > - This API will be triggered only once when siminov is initialized first time.
