@@ -157,21 +157,44 @@ The default is false. It is optional field.
 > Siminov does not provide any security for database. If you want your database data needs to encrypted,
 then you can include SQLCipher implementation provided by Siminov framework in your application. For more detail see SQLCipher Encryption section of this developer guide.
 
-- _**external_storage**_: It specifies whether database resources needs to be saved on external storage or not (SDCard). It is optional field. Default is false.
+- **external_storage**: It specifies whether database resources needs to be saved on external storage or not (SDCard). It is optional field. Default is false.
 
 ###### 2. Paths of database mapping descriptor needed under this database descriptor.
 
-> <b>Note</b>
-> - Provide full database mapping descriptor file path if you have used XML format to define ORM.
-> - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
+> **Note**
+>
+> - Provide database mapping descriptor file path and name.
 
 
 ###### 4. Important points about DatabaseDescriptor.si.xml
 
-> <b>Note</b>
+> **Note**
+>
 > - You can specify any name for DatabaseDescriptor.si.xml file.
+>
 > - If any database folder is created, it will be on the name of database defined in DatabaseDescriptor.si.xml file.
 
-## Example: Siminov Sample Application - DatabaseDescriptor.si.xml
 
-![Siminov Sample Application - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_database_descriptor_path_example.png "Siminov Core Sample Application - DatabaseDescriptor.si.xml")
+### Android Sample: DatabaseDescriptor.si.xml
+
+***
+
+![Android Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_database_descriptor_path_example.png "Android Sample - DatabaseDescriptor.si.xml")
+
+***
+
+### iOS Sample: DatabaseDescriptor.si.xml
+
+***
+
+![iOS Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/siminov_core_sample_application_database_descriptor_path_example.png "Android Sample - DatabaseDescriptor.si.xml")
+
+***
+
+### Windows Sample: DatabaseDescriptor.si.xml
+
+***
+
+![Windows Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/siminov_core_sample_application_database_descriptor_path_example.png "Windows Sample - DatabaseDescriptor.si.xml")
+
+***
