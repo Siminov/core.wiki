@@ -219,6 +219,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 - Application can implement these event handlers based on there requirement.
 
 > **Note**
+>
 > - Application descriptor file name should always be same as ApplicationDescriptor.si.xml only.
 >
 > - It should always be in root folder of application assets.
