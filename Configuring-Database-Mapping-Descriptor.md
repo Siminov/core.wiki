@@ -255,21 +255,23 @@ Database Mapping Descriptor is one which does ORM, it maps your model class to r
 ## Database Mapping Descriptor Elements
 
 ###### 1. Entity Tag
-It map database table to its corresponding POJO class.
+It map database table to its corresponding model class.
 
-- _**table_name**_*: Name of table. It is mandatory field.
-- _**class name**_*: Name of POJO class name which is to be mapped to table name. It is mandatory field.
+- **table_name***: Name of table. It is mandatory field.
+- **class name***: Name of model class name which is to be mapped to relational table name. It is mandatory field.
 
 ###### 2. Attribute Tag
-It map database table column to its corresponding variable of POJO class.
+It map database table column to its corresponding variable of model class.
 
-- _**column_name**_*: Name of column. It is mandatory field.
-- _**variable_name**_*: Name of variable. It is mandatory field.
+- **column_name***: Name of column. It is mandatory field.
+- **variable_name***: Name of variable. It is mandatory field.
 
 <p><b>Properties Of Attribute Tag</b>
-- _**type**_*: Java variable type (<i>int, java.lang.Integer, long, java.lang.Long, 
+- **type***: 
+
+**Android Variable Types**: (_int, java.lang.Integer, long, java.lang.Long, 
 float, java.lang.Float, boolean, java.lang.Boolean, char, java.lang.Character, java.lang.String,
-byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short</i>). It is mandatory property.
+byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mandatory property.
 
 For more details see Data Type section of this developer guide.
 
