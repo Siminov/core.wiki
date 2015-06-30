@@ -185,6 +185,9 @@ Siminov provides **Initialization Layer** which handles the creation of database
 #### 2. Initialize Resource Manager Layer
 Any resource created by siminov framework is places in resource layer of siminov. You can use API's provided by Resources class to get required object.
 
+
+#### Android: Resource Manager
+
 ```java
 
     public final class ResourceManager {
@@ -232,4 +235,105 @@ Any resource created by siminov framework is places in resource layer of siminov
 	
 	public IDatabaseEvents getDatabaseEventHandler();
     }
+```
+
+
+#### iOS: Resource Manager
+
+```objective-c
+
+    @interface SICResourceManager : NSObject {
+    }
+
+    + (SICResourceManager*)getInstance;
+
+    - (SICApplicationDescriptor *)getApplicationDescriptor;
+
+    - (void)setApplicationDescriptor:(SICApplicationDescriptor * const)applicationDescriptorInstance;
+
+    - (NSEnumerator *)getDatabaseDescriptorPaths;
+
+    - (SICDatabaseDescriptor *)getDatabaseDescriptorBasedOnPath:(NSString *)databaseDescriptorPath;
+
+    - (SICDatabaseDescriptor *)getDatabaseDescriptorBasedOnName:(NSString *)databaseDescriptorName;
+
+    - (NSEnumerator *)getDatabaseDescriptors;
+
+    - (SICDatabaseDescriptor *)getDatabaseDescriptorBasedOnClassName:(NSString *)className;
+
+    - (SICDatabaseDescriptor *)getDatabaseDescriptorBasedOnTableName:(NSString *)tableName;
+
+    - (NSString *)getDatabaseDescriptorNameBasedOnTableName:(NSString *)tableName;
+
+    - (SICDatabaseMappingDescriptor *)getDatabaseMappingDescriptorBasedOnClassName:(NSString * const)className;
+
+    - (SICDatabaseMappingDescriptor *)getDatabaseMappingDescriptorBasedOnTableName:(NSString * const)tableName;
+
+    - (NSEnumerator *)getDatabaseMappingDescriptors;
+
+    - (SICDatabaseMappingDescriptor *)requiredDatabaseMappingDescriptorBasedOnClassName:(NSString * const)className;
+
+    - (SICDatabaseBundle *)getDatabaseBundle:(NSString * const)databaseName;
+
+    - (NSEnumerator *)getDatabaseBundles;
+
+    - (void)removeDatabaseBundle:(NSString * const)databaseDescriptorName;
+
+    - (id<SICISiminovEvents>)getSiminovEventHandler;
+
+    - (id<SICIDatabaseEvents>)getDatabaseEventHandler;
+
+    @end
+
+```
+
+#### Windows: Resource Manager
+
+
+```c#
+
+    public class ResourceManager 
+    {
+
+        static ResourceManager GetInstance();
+	
+	ApplicationDescriptor GetApplicationDescriptor();
+	
+	void SetApplicationDescriptor(ApplicationDescriptor applicationDescriptor);
+	
+	IEnumerator<String> GetDatabaseDescriptorPaths();
+	
+	DatabaseDescriptor GetDatabaseDescriptorBasedOnPath(String databaseDescriptorPath);
+	
+	DatabaseDescriptor GetDatabaseDescriptorBasedOnName(String databaseDescriptorName);
+	
+	IEnumerator<DatabaseDescriptor> GetDatabaseDescriptors();
+	
+	DatabaseDescriptor GetDatabaseDescriptorBasedOnClassName(String className);
+	
+	String GetDatabaseDescriptorNameBasedOnClassName(String className);
+	
+	DatabaseDescriptor GetDatabaseDescriptorBasedOnTableName(String tableName);
+	
+	String GetDatabaseDescriptorNameBasedOnTableName(String tableName);
+	
+	DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnClassName(String className);
+	
+	DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnTableName(String tableName);
+	
+	IEnumerator<DatabaseMappingDescriptor> GetDatabaseMappingDescriptors();
+	
+	DatabaseMappingDescriptor RequiredDatabaseMappingDescriptorBasedOnClassName(String className);
+	
+	DatabaseBundle GetDatabaseBundle(String databaseName);
+	
+	IEnumerator<DatabaseBundle> GetDatabaseBundles();
+	
+	void RemoveDatabaseBundle(String databaseDescriptorName);
+	
+	ISiminovEvents GetSiminovEventHandler();
+	
+	IDatabaseEvents GetDatabaseEventHandler();
+    }
+
 ```
