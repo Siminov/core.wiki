@@ -5,7 +5,7 @@ Every application when it starts they need to first initialize Core. This can b
 
 There are two ways to initialize Core on Android.
 
-#### -_**Initializing Core by extending application class**_
+#### - _**Initializing Core by extending application class**_
 
 ```java
 
