@@ -1,4 +1,4 @@
-Every application when it starts they need to first initialize Core. This can be done by invoking initialize API of Android:_siminov.core.Siminov_ | iOS:SICSiminov | Windows:Siminov.Core.Siminov class by passing required parameters to the method.
+Every application when it starts they need to first initialize Core. This can be done by invoking initialize API of Android:_siminov.core.Siminov_ | iOS:_SICSiminov_ | Windows:_Siminov.Core.Siminov_ class by passing required parameters to the method.
 
 
 ## Android Initialization
