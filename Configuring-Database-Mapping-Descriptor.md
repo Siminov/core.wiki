@@ -277,18 +277,15 @@ byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mand
 
 **Windows Variable Types**: (_int, long, float, bool, char, System.String, byte, void, short_). It is mandatory property.
 
+- **primary_key***: <b>TRUE/FALSE</b>. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
 
-For more details see Data Type section of this developer guide.
+- **not_null***: <b>TRUE/FALSE</b>. It defines whether the column value can be empty or not. It is optional property. Default value is false.
 
-- _**primary_key**_*: <b>TRUE/FALSE</b>. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
+- **unique***: <b>TRUE/FALSE</b>. It defines whether the column value should be unique or not. It is optional property. Default value is false.
 
-- _**not_null**_*: <b>TRUE/FALSE</b>. It defines whether the column value can be empty or not. It is optional property. Default value is false.
+- **default**: It defines the default value of column. It is optional property.
 
-- _**unique**_*: <b>TRUE/FALSE</b>. It defines whether the column value should be unique or not. It is optional property. Default value is false.
-
-- _**default**_: It defines the default value of column. It is optional property.
-
-- _**check**_: It is used to put condition on column value. It is optional property.
+- **check**: It is used to put condition on column value. It is optional property.
 
 
 > <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
