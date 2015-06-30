@@ -67,9 +67,9 @@ time, Since it is to be done only once, therefore we will use this API:
 
 ```objective-c
 
-- (void)onFirstTimeSiminovInitialized {
+    - (void)onFirstTimeSiminovInitialized {
 	[DatabaseUtils prepareData];
-}
+    }
 
 ```
 
@@ -85,8 +85,9 @@ time, Since it is to be done only once, therefore we will use this API:
 ```
 
 
-> <b>Note</b>
-> - This API will be triggered only once when siminov is initialized first time.
+> **Note**
+>
+> - This API will be triggered only once when Core is initialized first time.
 
 
 ###### 2. On Siminov Initialized - onSiminovInitialized()
