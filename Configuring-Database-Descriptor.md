@@ -109,7 +109,7 @@ Database Descriptor is the one who defines the schema of database.
 >
 > - **Add Property - [Android:addProperty:Name-of-Property value:Value-of-Property | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:addProperty:Name-of-Property value:Value-of-Property]**: It will add new property to the  collection of Database Descriptor properties.
 >
-> - **Remove Property - [Android:removeProperty:Name-of-Property | iOS:removeProperty:Name-of-Property | Windows:removeProperty:Name-of-Property]: It will remove property from Database Descriptor properties based on name provided.
+> - **Remove Property - [Android:removeProperty:Name-of-Property | iOS:removeProperty:Name-of-Property | Windows:removeProperty:Name-of-Property]**: It will remove property from Database Descriptor properties based on name provided.
 
 ## Database Descriptor Elements
 
@@ -145,11 +145,15 @@ Database Descriptor is the one who defines the schema of database.
 
 - _**descriptor**_: Description of database. It is optional field.
 
-- _**is_transaction_safe**_: TRUE/FALSE, Control whether or not the database is made thread-safe by using locks around critical sections.
-<p>This is pretty expensive, so if you know that your DB will only be used by a multi threads then you should set this to true.
-<p>The default is false. It is optional field.
+- **transaction_safe**: TRUE/FALSE, Control whether or not the database is made thread-safe by using locks around critical sections.
 
-> <b>Note</b>
+This is pretty expensive, so if you know that your DB will only be used by a multi threads then you should set this to true.
+
+The default is false. It is optional field.
+
+
+> **Note**
+>
 > Siminov does not provide any security for database. If you want your database data needs to encrypted,
 then you can include SQLCipher implementation provided by Siminov framework in your application. For more detail see SQLCipher Encryption section of this developer guide.
 
