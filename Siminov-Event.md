@@ -98,9 +98,30 @@ It is triggered whenever Core is initialized.
 > - This doesn't gets triggered when Core is first time initialized, instead of this API will be triggered.
 
 
-###### 3. On Siminov Stopped - onSiminovStopped()
-It is triggered when siminov is shutdown.
+###### 3. On Siminov Stopped - [Android:onSiminovStopped | iOS:onSiminovStopped | Windows:OnSiminovStopped]
+It is triggered when Core is shutdown.
 
-## Example: Siminov Sample Application - ISiminov Event Handler
+## Android Sample: ISiminov Event Handler
 
-![Example: Siminov Sample Application - ISiminov Event Handler] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/isiminov_core_application_sample_example.png "Example: Siminov Core Sample Application - ISiminov Event Handler")
+***
+
+![Android Sample: ISiminov Event Handler] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/isiminov_core_application_sample_example.png "Android Sample: ISiminov Event Handler")
+
+***
+
+## iOS Sample: SICISiminov Event Handler
+
+***
+
+![iOS Sample: SICISiminov Event Handler] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/isiminov_core_application_sample_example.png "iOS Sample: SICISiminov Event Handler")
+
+***
+
+## Windows Sample: ISiminov Event Handler
+
+***
+
+![Windows Sample: ISiminov Event Handler] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/isiminov_core_application_sample_example.png "Windows Sample: ISiminov Event Handler")
+
+***
+
