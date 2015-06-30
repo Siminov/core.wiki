@@ -118,21 +118,57 @@ There are two ways to initialize Core on Android.
 > - Once Core is initialized it can not be re-initialized.
 
 
-## IInitializer Interface
-siminov.core.Siminov.initialize() API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
+## Android:IInitializer Interface
+_siminov.core.Siminov.initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
 
 
 ```java
 
-public interface IInitializer {
+    public interface IInitializer {
 
 	public void addParameter(Object object);
 	
 	public void start();
 	
-}
+    }
 
 ```
+
+
+## iOS:SICIInitializer Interface
+[SICSiminov initializer] API returns SICIInitializer interface through which we can pass parameters needed by Siminov Framework to work functionally.
+
+
+```objective-c
+
+    @protocol SICIInitializer <NSObject>
+
+    - (void)addParameter:(id)object;
+
+    - (void)initialize;
+
+    @end
+
+```
+
+
+## Windows:IInitializer Interface
+_Siminov.Core.Siminov.Initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
+
+
+```c#
+
+    public interface IInitializer 
+    {
+
+	void AddParameter(Object object);
+	
+	void Start();
+	
+    }
+
+```
+
 
 ## Steps Performed While Initializing Siminov
 #### 1. Database Creation
