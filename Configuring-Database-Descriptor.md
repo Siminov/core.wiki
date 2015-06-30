@@ -73,7 +73,7 @@ Database Descriptor is the one who defines the schema of database.
 
 ###### 1. General properties about database
 
-- _**database_name**_*: Name of database. It is mandatory field. All database files (.db)'s will be placed under the this folder name.
+- **database_name***: Name of database. It is mandatory field. All database files (.db)'s will be placed under the this folder name.
 
 ***
 
