@@ -39,7 +39,45 @@ Database Descriptor is the one who defines the schema of database.
 ```
 
 ```xml
-    <!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
+    <!-- Android Sample: DatabaseDescriptor.si.xml -->
+
+    <database-descriptor>
+
+	<property name="database_name">SIMINOV-CORE-SAMPLE</property>
+	<property name="description">Siminov Core Sample Database Config</property>
+	<property name="version">1</property>
+	<property name="transaction_safe">true</property>
+
+	<database-mapping-descriptors>
+		<database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
+		<database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
+	</database-mapping-descriptors>
+
+    </database-descriptor>
+
+```
+
+```xml
+    <!-- iOS Sample: DatabaseDescriptor.si.xml -->
+
+    <database-descriptor>
+
+	<property name="database_name">SIMINOV-CORE-SAMPLE</property>
+	<property name="description">Siminov Core Sample Database Config</property>
+	<property name="version">1</property>
+	<property name="transaction_safe">true</property>
+
+	<database-mapping-descriptors>
+		<database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
+		<database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
+	</database-mapping-descriptors>
+
+    </database-descriptor>
+
+```
+
+```xml
+    <!-- Windows Sample: DatabaseDescriptor.si.xml -->
 
     <database-descriptor>
 
