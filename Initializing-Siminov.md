@@ -1,11 +1,11 @@
-Every application when it starts they need to first initialize Siminov. This can be done by invoking initialize API of Android:_siminov.core.Siminov_ | iOS:SICSiminov | Windows:Siminov.Core.Siminov class by passing required parameters to the method.
+Every application when it starts they need to first initialize Core. This can be done by invoking initialize API of Android:_siminov.core.Siminov_ | iOS:SICSiminov | Windows:Siminov.Core.Siminov class by passing required parameters to the method.
 
 
 ## Android Initialization
 
-There are two ways to initialize core on Android.
+There are two ways to initialize Core on Android.
 
-#### _**Initializing core by extending application class**_
+#### _**Initializing Core by extending application class**_
 
 ```java
 
@@ -30,10 +30,10 @@ There are two ways to initialize core on Android.
 
 > **Note**
 >
-> - Android provides support in every application to create an application wide class. The base class for this is the _android.app.Application_ class.
+> - Android provides support in every application to create an application wide class. The base class for this is  the _android.app.Application_ class.
 
 
-## _**Initializing siminov by extending activity class**_
+#### _**Initializing Core by extending activity class**_
 
 ```java
 
@@ -54,13 +54,70 @@ There are two ways to initialize core on Android.
 ```
 
 > Note
-> - If you are initializing siminov from activity sub class then you should pass application context not the activity context. See above example.
+>
+> - If you are initializing Core from activity sub class then you should pass application context not the activity context. See above example.
 
-- _**Important points about Initializing Siminov**_
+- _**Important points about Initializing Core**_
 
-> <b>Note</b>
+> **Note**
+>
 > - Application should call <i>siminov.core.Siminov</i> initialize only once in the life time of application.
-> - Once siminov initialize it can not be re initialized.
+>
+> - Once Core is initialized it can not be re-initialized.
+
+
+## iOS Initialization
+
+#### _**Initializing Core from AppDelegate**_
+
+```objective-c
+
+    id<SICIInitializer> initializer = [SICSiminov initializer];
+    [initializer initialize];
+
+```
+
+- _**Important points about Initializing Core**_
+
+> Note
+>
+> - Application should call _SICSiminov_ initialize only once in the life time of application.
+>
+> - Once Core is initialized it can not be re-initialized.
+
+
+## Windows Initialization
+
+#### _**Initializing Core by extending application class**_
+
+```c#
+
+    sealed partial class App : Application
+    {
+        /// <summary>
+        /// Initializes the singleton application object.  This is the first line of authored code
+        /// executed, and as such is the logical equivalent of main() or WinMain().
+        /// </summary>
+        public App()
+        {
+            this.InitializeComponent();
+            this.Suspending += OnSuspending;
+
+            new Siminov.Core.Sample.Siminov().InitializeSiminov();
+        }
+    }
+
+```
+
+> **Note**
+>
+> - Windows provides support in every application to create an application wide class. The base class for this is the _Windows.UI.Xaml.Application_ class.
+
+> **Note**
+>
+> - Application should call _Siminov.Core.Siminov_ initialize only once in the life time of application.
+>
+> - Once Core is initialized it can not be re-initialized.
 
 
 ## IInitializer Interface
