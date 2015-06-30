@@ -91,7 +91,7 @@ Library Descriptor is the one who defines the properties of library.
 >
 > - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:AddProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Library Descriptor properties.
 >
-> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property)]: It will remove property from Library Descriptor properties based on name provided.
+> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-of-Property | Windows:RemoveProperty(Name-of-Property)]**: It will remove property from Library Descriptor properties based on name provided.
 >
 
 
@@ -106,10 +106,12 @@ Library Descriptor is the one who defines the properties of library.
 ###### 2. Database mapping descriptor paths needed under this database descriptor.
 
 > **Note**
+>
 > - Provide database mapping descriptor file name and path.
 
 ###### 3. Important points about library descriptor
 > **Note**
+>
 > - Library descriptor file name should be same as LibraryDescriptor.si.xml.
 > - It should always be in root package specified in DatabaseDescriptor.si.xml file.
 
