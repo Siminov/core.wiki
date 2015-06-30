@@ -1,15 +1,16 @@
-Database Mapping Descriptor is one which does ORM, it maps POJO class to database table.
+Database Mapping Descriptor is one which does ORM, it maps your model class to relation database table.
 
 ```xml
-				<!-- Design Of DatabaseMappingDescriptor.si.xml -->
 
-<database-mapping-descriptor>
+      <!-- Design Of DatabaseMappingDescriptor.si.xml -->
+
+    <database-mapping-descriptor>
 
     <!-- General Properties Of Table And Class -->
     
 	    <!-- TABLE_NAME: Mandatory Field -->
 	    <!-- CLASS_NAME: Mandatory Field -->
-	<entity table_name="name_of_table" class_name="mapped_pojo_class_name">
+	<entity table_name="name_of_table" class_name="mapped_model_class_name">
 		
 	    <!-- Column Properties Required Under This Table -->
 	    
@@ -20,7 +21,7 @@ Database Mapping Descriptor is one which does ORM, it maps POJO class to databas
 		<attribute column_name="column_name_of_table" variable_name="class_variable_name">
 		    
 			    <!-- Mandatory Field -->
-			<property name="type">java_variable_data_type</property>
+			<property name="type">android_variable_data_type|ios_variable_data_type|windows|variable_data_type</property>
 			
 				<!-- Optional Field (Default is false) -->
 			<property name="primary_key">true/false</property>
@@ -59,7 +60,7 @@ Database Mapping Descriptor is one which does ORM, it maps POJO class to databas
 		    
 			    <!-- REFER: Mandatory Field -->
 			    <!-- REFER_TO: Mandatory Field -->
-			<one-to-one refer="class_variable_name" refer_to="map_to_pojo_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+			<one-to-one refer="class_variable_name" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
 					
 					<!-- Optional Field (Default is false) -->
 				<property name="load">true/false</property>
@@ -67,7 +68,7 @@ Database Mapping Descriptor is one which does ORM, it maps POJO class to databas
 			
 				<!-- REFER: Mandatory Field -->
 			    <!-- REFER_TO: Mandatory Field -->
-			<one-to-many refer="class_variable_name" refer_to="map_to_pojo_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+			<one-to-many refer="class_variable_name" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
 					
 					<!-- Optional Field (Default is false) -->
 				<property name="load">true/false</property>
@@ -75,7 +76,7 @@ Database Mapping Descriptor is one which does ORM, it maps POJO class to databas
 
 				<!-- REFER: Mandatory Field -->
 			    <!-- REFER_TO: Mandatory Field -->
-			<many-to-one refer="class_variable_name" refer_to="map_to_pojo_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+			<many-to-one refer="class_variable_name" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
 					
 					<!-- Optional Field (Default is false) -->
 				<property name="load">true/false</property>
@@ -83,7 +84,7 @@ Database Mapping Descriptor is one which does ORM, it maps POJO class to databas
 
 				<!-- REFER: Mandatory Field -->
 			    <!-- REFER_TO: Mandatory Field -->
-			<many-to-many refer="class_variable_name" refer_to="map_to_pojo_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+			<many-to-many refer="class_variable_name" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
 					
 					<!-- Optional Field (Default is false) -->
 				<property name="load">true/false</property>
@@ -93,15 +94,16 @@ Database Mapping Descriptor is one which does ORM, it maps POJO class to databas
 
 	</entity>
 
-</database-mapping-descriptor>
+    </database-mapping-descriptor>
 
 ```
 
 
 ```xml
-		<!-- Example: DatabaseMappingDescriptor.si.xml Of Siminov Core Sample -->
 
-<database-mapping-descriptor>
+        <!-- Android Sample: DatabaseMappingDescriptor.si.xml -->
+
+    <database-mapping-descriptor>
 
 	<entity table_name="LIQUOR" class_name="siminov.core.sample.model.Liquor">
 		
@@ -143,10 +145,112 @@ Database Mapping Descriptor is one which does ORM, it maps POJO class to databas
 											
 	</entity>
 
-</database-mapping-descriptor>		
+    </database-mapping-descriptor>		
 			
-
 ```
+
+
+```xml
+
+        <!-- iOS Sample: DatabaseMappingDescriptor.si.xml -->
+
+    <database-mapping-descriptor>
+
+	<entity table_name="LIQUOR" class_name="Liquor">
+		
+		<attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
+			<property name="type">NSString</property>
+			<property name="primary_key">true</property>
+			<property name="not_null">true</property>
+			<property name="unique">true</property>
+		</attribute>		
+
+		<attribute variable_name="description" column_name="DESCRIPTION">
+			<property name="type">NSString</property>
+		</attribute>
+
+		<attribute variable_name="history" column_name="HISTORY">
+			<property name="type">NSString</property>
+		</attribute>
+
+		<attribute variable_name="link" column_name="LINK">
+			<property name="type">NSString</property>
+			<property name="default">www.wikipedia.org</property>
+		</attribute>
+
+		<attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
+			<property name="type">NSString</property>
+		</attribute>
+
+		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+			<attribute>HISTORY</attribute>
+		</index>
+
+		<relationships>
+
+		    <one-to-many refer="liquorBrands" refer_to="LiquorBrand" on_update="cascade" on_delete="cascade">
+				<property name="load">true</property>
+			</one-to-many>		
+		    
+		</relationships>
+											
+	</entity>
+
+    </database-mapping-descriptor>		
+			
+```
+
+
+```xml
+
+        <!-- Windows Sample: DatabaseMappingDescriptor.si.xml -->
+
+    <database-mapping-descriptor>
+
+	<entity table_name="LIQUOR" class_name="Siminov.Core.Sample.Model.Liquor">
+		
+		<attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
+			<property name="type">System.String</property>
+			<property name="primary_key">true</property>
+			<property name="not_null">true</property>
+			<property name="unique">true</property>
+		</attribute>		
+
+		<attribute variable_name="description" column_name="DESCRIPTION">
+			<property name="type">System.String</property>
+		</attribute>
+
+		<attribute variable_name="history" column_name="HISTORY">
+			<property name="type">System.String</property>
+		</attribute>
+
+		<attribute variable_name="link" column_name="LINK">
+			<property name="type">System.String</property>
+			<property name="default">www.wikipedia.org</property>
+		</attribute>
+
+		<attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
+			<property name="type">System.String</property>
+		</attribute>
+
+		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+			<attribute>HISTORY</attribute>
+		</index>
+
+		<relationships>
+
+		    <one-to-many refer="liquorBrands" refer_to="Siminov.Core.Sample.Model.LiquorBrand" on_update="cascade" on_delete="cascade">
+				<property name="load">true</property>
+			</one-to-many>		
+		    
+		</relationships>
+											
+	</entity>
+
+    </database-mapping-descriptor>		
+			
+```
+
 
 ## Database Mapping Descriptor Elements
 
