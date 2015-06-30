@@ -1,6 +1,7 @@
 Database Descriptor is the one who defines the schema of database.
 
 ```xml
+
     <!-- Design Of DatabaseDescriptor.si.xml -->
 
     <database-descriptor>
@@ -39,6 +40,7 @@ Database Descriptor is the one who defines the schema of database.
 ```
 
 ```xml
+
     <!-- Android Sample: DatabaseDescriptor.si.xml -->
 
     <database-descriptor>
@@ -58,6 +60,7 @@ Database Descriptor is the one who defines the schema of database.
 ```
 
 ```xml
+
     <!-- iOS Sample: DatabaseDescriptor.si.xml -->
 
     <database-descriptor>
@@ -77,6 +80,7 @@ Database Descriptor is the one who defines the schema of database.
 ```
 
 ```xml
+
     <!-- Windows Sample: DatabaseDescriptor.si.xml -->
 
     <database-descriptor>
