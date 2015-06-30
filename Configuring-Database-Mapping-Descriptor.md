@@ -266,7 +266,7 @@ It map database table column to its corresponding variable of model class.
 - **column_name***: Name of column. It is mandatory field.
 - **variable_name***: Name of variable. It is mandatory field.
 
-<p><b>Properties Of Attribute Tag</b>
+**Properties Of Attribute Tag**
 - _**type**_*: 
 
 **Android Variable Types**: (_int, java.lang.Integer, long, java.lang.Long, 
