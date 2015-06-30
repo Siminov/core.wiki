@@ -1,7 +1,7 @@
 Database Descriptor is the one who defines the schema of database.
 
 ```xml
-               <!-- Design Of DatabaseDescriptor.si.xml -->
+    <!-- Design Of DatabaseDescriptor.si.xml -->
 
     <database-descriptor>
 
