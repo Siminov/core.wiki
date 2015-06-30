@@ -292,32 +292,32 @@ byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mand
 >
 > - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties]**: It will return all properties associated with Database Mapping Descriptor Column.
 >
-> - **Get Property - [Android:getProperty:(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]: It will return property value associated with property name provided.
+> - **Get Property - [Android:getProperty:(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]**: It will return property value associated with property name provided.
 >
-> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]: It will return TRUE/FALSE whether property exists or not.
+> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
 >
-> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-Of-Property Windows:AddProperty(Name-Of-Property, Value-Of-Property)]: It will add new property to the  collection of Database Mapping Descriptor Column properties.
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-Of-Property Windows:AddProperty(Name-Of-Property, Value-Of-Property)]**: It will add new property to the  collection of Database Mapping Descriptor Column properties.
 >
-> - Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-Of-Property | Windows:RemoveProperty(Name-Of-Property)]: It will remove property from Database Mapping Descriptor Column properties based on name provided.
+> - Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-Of-Property | Windows:RemoveProperty(Name-Of-Property)]**: It will remove property from Database Mapping Descriptor Column properties based on name provided.
 
 ###### 3. Index Tag
 It defines the structure of index needed on the table.
 
 - _**name**_*: Name of the index. It is mandatory field.
 
-- _**unique**_: <i>TRUE/FALSE</i>. It defines whether index needs to be unique or not. It is not mandatory property. Default value is false.
+- _**unique**_: _TRUE/FALSE_. It defines whether index needs to be unique or not. It is not mandatory property. Default value is false.
 
 (A unique index guarantees that the index key contains no duplicate values and therefore every row in the table is in some way unique).
 
-<p><b>Index Column Tag</b>
-- _**column**_*: Name of columns included in index. Atleast one column should be included.
+**Index Column Tag**
+- _**column**_*: Name of columns included in index. At least one column should be included.
 
 ###### 4. Relationship Tag
 It defines relationship between object. Relationship can be of four types:
 
 - _**One To One Relationship (one-to-one)**_: In a one-to-one relationship, each row in one database table is linked to one and only one other row in another table.
 
-- _**One To Many Relationship (one-to-many)**_: In a one-to-many relationship, each row in the related to table can be related to many rows in the relating table. This effectively save storage as the related
+- _**One To Many Relationship (one-to-many)**_: In a one-to-many relationship, each row in the related to table can be related to many rows in the relating table. This effectively save storage as the related
 record does not need to be stored multiple times in the relating table.
 
 - _**Many To One Relationship (many-to-one)**_: In a many-to-one relationship one entity (typically a column or set of columns) contains values that refer to another entity (a column or set of columns) that has unique values.
@@ -325,26 +325,49 @@ record does not need to be stored multiple times in the relating table.
 - _**Many To Many Relationship (many-to-many)**_: In a many-to-many relationship, one or more rows in a table can be related to 0, 1 or many rows in another table. A mapping table is required in order to implement such a relationship.
 
 
-<p><b>Relationship Attributes</b>
+**Relationship Attributes**
 
 - _**refer**_*: Name of variable which needs to be mapped. It is mandatory field.
 
-- _**refer_to**_*: Class name of mapped variable. It is mandatory field.
+- **refer_to***: Class name of mapped variable. It is mandatory field.
 
-- _**on_update**_*: <i>cascade/restrict/no action/set null/set_default</b>. It defines action needs to be done, when update occur.
+- **on_update***: **cascade/restrict/no action/set null/set_default**. It defines action needs to be done, when update occur.
 
-- _**on_delete**_*: <i>cascade/restrict/no action/set null/set_default</b>. It defines action needs to be done, when delete occur.
+- _**on_delete**_*: **cascade/restrict/no action/set null/set_default**. It defines action needs to be done, when delete occur.
 
 
-<p><b>Relationship Properties</b>
+**Relationship Properties**
 
 - _**load**_*: It defines whether it need to be load or not.
 
-> <b>Note</b>
+> **Note**
+>
 > - Application developer can assign any name to DatabaseMappingDescriptor.si.xml file.
-> - It descriptor le should be in same place as per defined in DatabaseDescriptor.si.xml file.
+>
+> - Descriptor file should be in same place as per defined in DatabaseDescriptor.si.xml file.
 
 
-## Example: Siminov Sample Application - Database Mapping Descriptor
+### Android Sample: Database Mapping Descriptor
 
-![Siminov Sample Application] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_database_descriptor_mapping_path_example.png "Siminov Core Sample Application")
+***
+
+![Android Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_database_descriptor_mapping_path_example.png "Android Sample: Database Mapping Descriptor")
+
+***
+
+### iOS Sample: Database Mapping Descriptor
+
+***
+
+![iOS Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/siminov_core_sample_database_descriptor_mapping_path_example.png "iOS Sample: Database Mapping Descriptor")
+
+***
+
+### Windows Sample: Database Mapping Descriptor
+
+***
+
+![Windows Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/siminov_core_sample_database_descriptor_mapping_path_example.png "Windows Sample: Database Mapping Descriptor")
+
+***
+
