@@ -1,9 +1,9 @@
 Database Descriptor is the one who defines the schema of database.
 
 ```xml
-				<!-- Design Of DatabaseDescriptor.si.xml -->
+               <!-- Design Of DatabaseDescriptor.si.xml -->
 
-<database-descriptor>
+    <database-descriptor>
 
     <!-- General Database Descriptor Properties -->
     
@@ -34,14 +34,14 @@ Database Descriptor is the one who defines the schema of database.
 		<database-mapping-descriptor>full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
 	</database-mapping-descriptors>
 	
-</database-descriptor>
+    </database-descriptor>
 
 ```
 
 ```xml
-		<!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
+                 <!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
 
-<database-descriptor>
+    <database-descriptor>
 
 	<property name="database_name">SIMINOV-CORE-SAMPLE</property>
 	<property name="description">Siminov Core Sample Database Config</property>
@@ -53,16 +53,21 @@ Database Descriptor is the one who defines the schema of database.
 		<database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
 	</database-mapping-descriptors>
 
-</database-descriptor>
+    </database-descriptor>
 
 ```
 
-> <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
-> - Get Properties - getProperties(): It will return all properties associated with Database Descriptor.
-> - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
-> - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
-> - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Database Descriptor properties.
-> - Remove Property - removeProperty(Name of Property): It will remove property from Database Descriptor properties based on name provided.
+> **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
+>
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties]**: It will return all properties associated with Database Descriptor.
+>
+> - **Get Property - [Android:getProperty:Name-of-Property | iOS:getProperty:Name-of-Property | Windows:GetProperty:Name-of-Property]**: It will return property value associated with property name provided.
+>
+> - **Contains Property - [Android:containsProperty:Name-of-Property | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty:Name-of-Property]**: It will return TRUE/FALSE whether property exists or not.
+>
+> - **Add Property - [Android:addProperty:Name-of-Property value:Value-of-Property | iOS:addProperty:Name-of-Property value:Value-of-Property | Windows:addProperty:Name-of-Property value:Value-of-Property]**: It will add new property to the  collection of Database Descriptor properties.
+>
+> - **Remove Property - [Android:removeProperty:Name-of-Property | iOS:removeProperty:Name-of-Property | Windows:removeProperty:Name-of-Property]: It will remove property from Database Descriptor properties based on name provided.
 
 ## Database Descriptor Elements
 
