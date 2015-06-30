@@ -111,6 +111,7 @@ There are two ways to initialize Core on Android.
 >
 > - Windows provides support in every application to create an application wide class. The base class for this is the _Windows.UI.Xaml.Application_ class.
 
+
 > **Note**
 >
 > - Application should call _Siminov.Core.Siminov_ initialize only once in the life time of application.
