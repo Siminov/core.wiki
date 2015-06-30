@@ -92,7 +92,7 @@ Database Descriptor is the one who defines the schema of database.
 **Windows Sample : Application data folder structure**
 ***
 
-![Android Sample Application Data Folder Structure] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_database_name.png "Android Core Sample Application Data Folder Structure")
+![Windows Sample Application Data Folder Structure] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_database_name.png "Windows Core Sample Application Data Folder Structure")
 
 ***
 
