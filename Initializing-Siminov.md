@@ -57,7 +57,6 @@ There are two ways to initialize Core on Android.
 >
 > - If you are initializing Core from activity sub class then you should pass application context not the activity context. See above example.
 
-- _**Important points about Initializing Core**_
 
 > **Note**
 >
@@ -77,7 +76,6 @@ There are two ways to initialize Core on Android.
 
 ```
 
-- _**Important points about Initializing Core**_
 
 > Note
 >
