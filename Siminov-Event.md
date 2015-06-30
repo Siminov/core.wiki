@@ -90,11 +90,12 @@ time, Since it is to be done only once, therefore we will use this API:
 > - This API will be triggered only once when Core is initialized first time.
 
 
-###### 2. On Siminov Initialized - onSiminovInitialized()
-It is triggered whenever siminov is initialized.
+###### 2. On Siminov Initialized - [Android:onSiminovInitialized | iOS:onSiminovInitialized | Windows:OnSiminovInitialized]
+It is triggered whenever Core is initialized.
 
-> <b>Note</b>
-> - This doesn't gets triggered when siminov is first time initialized, instead of this <i>onFirstTimeSiminovInitialized</i> API will be triggered.
+> **Note**
+>
+> - This doesn't gets triggered when Core is first time initialized, instead of this API will be triggered.
 
 
 ###### 3. On Siminov Stopped - onSiminovStopped()
