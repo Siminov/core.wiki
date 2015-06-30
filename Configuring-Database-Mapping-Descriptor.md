@@ -273,6 +273,11 @@ It map database table column to its corresponding variable of model class.
 float, java.lang.Float, boolean, java.lang.Boolean, char, java.lang.Character, java.lang.String,
 byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mandatory property.
 
+**iOS Variable Types**: (_int, long, float, bool, char, NSString, byte, void, short_). It is mandatory property.
+
+**Windows Variable Types**: (_int, long, float, bool, char, System.String, byte, void, short_). It is mandatory property.
+
+
 For more details see Data Type section of this developer guide.
 
 - _**primary_key**_*: <b>TRUE/FALSE</b>. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
