@@ -257,14 +257,14 @@ Database Mapping Descriptor is one which does ORM, it maps your model class to r
 ###### 1. Entity Tag
 It map database table to its corresponding model class.
 
-- _**table_name**_*: Name of table. It is mandatory field.
-- _**class name**_*: Name of model class name which is to be mapped to relational table name. It is mandatory field.
+- **table_name***: Name of table. It is mandatory field.
+- **class_name***: Name of model class name which is to be mapped to relational table name. It is mandatory field.
 
 ###### 2. Attribute Tag
 It map database table column to its corresponding variable of model class.
 
-- _**column_name**_*: Name of column. It is mandatory field.
-- _**variable_name**_*: Name of variable. It is mandatory field.
+- **column_name***: Name of column. It is mandatory field.
+- **variable_name***: Name of variable. It is mandatory field.
 
 <p><b>Properties Of Attribute Tag</b>
 - _**type**_*: 
@@ -277,9 +277,9 @@ byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mand
 
 **Windows Variable Types**: (_int, long, float, bool, char, System.String, byte, void, short_). It is mandatory property.
 
-- _**primary_key**_*: <b>TRUE/FALSE</b>. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
+- **primary_key***: <b>TRUE/FALSE</b>. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
 
-- _**not_null**_*: <b>TRUE/FALSE</b>. It defines whether the column value can be empty or not. It is optional property. Default value is false.
+- **not_null***: <b>TRUE/FALSE</b>. It defines whether the column value can be empty or not. It is optional property. Default value is false.
 
 - _**unique**_*: <b>TRUE/FALSE</b>. It defines whether the column value should be unique or not. It is optional property. Default value is false.
 
@@ -288,12 +288,17 @@ byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mand
 - _**check**_: It is used to put condition on column value. It is optional property.
 
 
-> <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
-> - Get Properties - getProperties(): It will return all properties associated with Database Mapping Descriptor Column.
-> - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
-> - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
-> - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Database Mapping Descriptor Column properties.
-> - Remove Property - removeProperty(Name of Property): It will remove property from Database Mapping Descriptor Column properties based on name provided.
+> **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
+>
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties]**: It will return all properties associated with Database Mapping Descriptor Column.
+>
+> - **Get Property - [Android:getProperty:(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]: It will return property value associated with property name provided.
+>
+> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]: It will return TRUE/FALSE whether property exists or not.
+>
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-Of-Property Windows:AddProperty(Name-Of-Property, Value-Of-Property)]: It will add new property to the  collection of Database Mapping Descriptor Column properties.
+>
+> - Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-Of-Property | Windows:RemoveProperty(Name-Of-Property)]: It will remove property from Database Mapping Descriptor Column properties based on name provided.
 
 ###### 3. Index Tag
 It defines the structure of index needed on the table.
