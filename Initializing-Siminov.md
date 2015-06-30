@@ -33,7 +33,7 @@ There are two ways to initialize Core on Android.
 > - Android provides support in every application to create an application wide class. The base class for this is  the _android.app.Application_ class.
 
 
-#### _**Initializing Core by extending activity class**_
+#### - _**Initializing Core by extending activity class**_
 
 ```java
 
@@ -68,7 +68,7 @@ There are two ways to initialize Core on Android.
 
 ## iOS Initialization
 
-#### _**Initializing Core from AppDelegate**_
+#### - _**Initializing Core from AppDelegate**_
 
 ```objective-c
 
@@ -88,7 +88,7 @@ There are two ways to initialize Core on Android.
 
 ## Windows Initialization
 
-#### _**Initializing Core by extending application class**_
+#### - _**Initializing Core by extending application class**_
 
 ```c#
 
