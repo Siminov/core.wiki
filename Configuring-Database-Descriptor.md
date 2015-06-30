@@ -75,11 +75,27 @@ Database Descriptor is the one who defines the schema of database.
 
 - **database_name***: Name of database. It is mandatory field. All database files (.db)'s will be placed under the this folder name.
 
+**Android Sample : Application data folder structure**
 ***
 
 ![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_database_name.png "Siminov Core Sample Application Data Folder Structure")
 
 ***
+
+**iOS Sample : Application data folder structure**
+***
+
+![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_database_name.png "Siminov Core Sample Application Data Folder Structure")
+
+***
+
+**Windows Sample : Application data folder structure**
+***
+
+![Android Sample Application Data Folder Structure] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_database_name.png "Android Core Sample Application Data Folder Structure")
+
+***
+
 
 - _**type**_: It defines the type of database. It is optional field. Default is sqlite.
 
