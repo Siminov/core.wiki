@@ -121,7 +121,7 @@ It is triggered when Core is shutdown.
 
 ***
 
-![Windows Sample: ISiminov Event Handler] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/isiminov_core_application_sample_example.png "Windows Sample: ISiminov Event Handler")
+![Windows Sample: ISiminov Event Handler] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/isiminov_core_application_sample_example.png "Windows Sample: ISiminov Event Handler")
 
 ***
 
