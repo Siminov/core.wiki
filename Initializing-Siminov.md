@@ -1,12 +1,15 @@
-Every application when it starts they need to first initialize Siminov. They can do this by invoking initialize method of <i>siminov.core.Siminov</i> class by passing <b>Application-Context</b> object as parameter to method.
+Every application when it starts they need to first initialize Siminov. This can be done by invoking initialize API of Android:_siminov.core.Siminov_ | iOS:SICSiminov | Windows:Siminov.Core.Siminov class by passing required parameters to the method.
 
 
-There are two ways to initialize siminov.
+## Android Initialization
 
-## _**Initializing siminov by extending application class**_
+There are two ways to initialize core on Android.
+
+#### _**Initializing core by extending application class**_
 
 ```java
-public class ApplicationSiminov extends Application {
+
+    public class ApplicationSiminov extends Application {
 
 	public void onCreate() { 
 		super.onCreate();
@@ -21,17 +24,20 @@ public class ApplicationSiminov extends Application {
 
                 initializer.start();
 	}
-}
+    }
+
 ```
 
-> <b>Note</b>
-> - Android provides support in every application to create an application wide class. The base class for this is the <i>android.app.Application<i/> class.
+> **Note**
+>
+> - Android provides support in every application to create an application wide class. The base class for this is the _android.app.Application_ class.
 
 
 ## _**Initializing siminov by extending activity class**_
 
 ```java
-public class HomeActivity extends Activity {
+
+    public class HomeActivity extends Activity {
 	
 	public void onCreate(Bundle savedInstanceState) {
 		initializeSiminov();
@@ -43,10 +49,11 @@ public class HomeActivity extends Activity {
 
                 initializer.start();
 	}
-}
+    }
+
 ```
 
-> <b>Note</b>
+> Note
 > - If you are initializing siminov from activity sub class then you should pass application context not the activity context. See above example.
 
 - _**Important points about Initializing Siminov**_
