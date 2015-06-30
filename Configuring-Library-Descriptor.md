@@ -136,6 +136,6 @@ Library Descriptor is the one who defines the properties of library.
 
 ***
 
-![Windows Sample: Library Descriptor] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/siminov_core_library_sample_path_example.png "Windows Sample: Library Descriptor")
+![Windows Sample: Library Descriptor] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/siminov_core_library_sample_path_example.png "Windows Sample: Library Descriptor")
 
 ***
