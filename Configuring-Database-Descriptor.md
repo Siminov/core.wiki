@@ -39,7 +39,7 @@ Database Descriptor is the one who defines the schema of database.
 ```
 
 ```xml
-                 <!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
+    <!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
 
     <database-descriptor>
 
