@@ -13,7 +13,7 @@ Database class also provides API to create table programmatically:
 
 ```
 
-#### Android Sample: Create Table
+###### Android Sample: Create Table
 
 ```java
 	
@@ -35,7 +35,7 @@ Database class also provides API to create table programmatically:
 
 ```
 
-#### iOS Sample: Create Table
+###### iOS Sample: Create Table
 
 ```objective-c
 	
@@ -58,7 +58,7 @@ Database class also provides API to create table programmatically:
 
 ```
 
-#### Windows Sample: Create Table
+###### Windows Sample: Create Table
 
 ```c#
 	
