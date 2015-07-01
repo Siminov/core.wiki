@@ -1,7 +1,7 @@
 Based on model variable type Core decides the data type of column.
 
 
-## Android - Java Data-Types
+## 1. Android - Java Data-Types
 
 - _**int**_: Java int primitive data type is converted to **INTEGER** SQLite data type.
 
@@ -175,6 +175,191 @@ Based on model variable type Core decides the data type of column.
 
 ```
 
+## 2. iOS - Objective-C Data-Types
+
+- _**int**_: Objective-C int primitive data type is converted to **INTEGER** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">int</property>
+    </attribute>
+
+```
+
+- _**long**_: Objective-C long primitive data type is converted to **INTEGER** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">long</property>
+    </attribute>
+
+```
+
+- _**float**_: Objective-C float primitive data type is converted to **REAL** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">float</property>
+    </attribute>
+
+```
+
+- _**bool**_: Objective-C bool primitive data type is converted to **NUMERIC** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">bool</property>
+    </attribute>
+
+```
+
+- _**char**_: Objective-C char array primitive data type is converted to **TEXT** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">char</property>
+    </attribute>
+
+```
+
+- _**NSString**_: Objective-C NSString class data type is converted to **TEXT** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">NSString</property>
+    </attribute>
+
+```
+
+- _**byte**_: Objective-C byte array data type is converted to **NONE** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">byte</property>
+    </attribute>
+
+```
+
+- _**void**_: Objective-C void primitive data type is converted to **NONE** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">void</property>
+    </attribute>
+
+```
+
+- _**short**_: Objective-C short primitive is converted to **INTEGER** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">short</property>
+    </attribute>
+
+```
+
+
+## 3. Widnows - C# Data-Types
+
+- _**int**_: C# int primitive data type is converted to **INTEGER** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">int</property>
+    </attribute>
+
+```
+
+- _**long**_: C# long primitive data type is converted to **INTEGER** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">long</property>
+    </attribute>
+
+```
+
+- _**float**_: C# float primitive data type is converted to **REAL** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">float</property>
+    </attribute>
+
+```
+
+- _**bool**_: C# boolean primitive data type is converted to **NUMERIC** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">bool</property>
+    </attribute>
+
+```
+
+- _**char**_: C# char array primitive data type is converted to **TEXT** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">char</property>
+    </attribute>
+
+```
+
+- _**String**_: C# String class data type is converted to **TEXT** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">System.String</property>
+    </attribute>
+
+```
+
+- _**byte**_: C# byte array data type is converted to **NONE** SQLite data type.
+
+```xml
+
+     <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">byte</property>
+     </attribute>
+
+```
+
+- _**void**_: C# void primitive data type is converted to **NONE** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">void</property>
+    </attribute>
+
+```
+
+- _**short**_: C# short primitive is converted to **INTEGER** SQLite data type.
+
+```xml
+
+    <attribute variable_name="name-of-variable" column_name="name-of-column">
+		<property name="type">short</property>
+    </attribute>
+
+```
+
 
 ## 2. SQLite Data-Types
 
@@ -187,4 +372,3 @@ Based on model variable type Core decides the data type of column.
 - _**NONE**_: This SQLite data type generally contain _BLOB_, _NO DATA TYPE SPECIFIED_.
 
 - _**NUMERIC**_: This SQLite data type generally contain _NUMERIC_, _DECIMAL(10,5)_, _BOOLEAN_, _DATE_, _DATETIME_.
-
