@@ -99,3 +99,20 @@ It is triggered when a index is dropped from table. This API provides Database d
 ![Android Sample: IDatabase Event Handler] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/idatabase_application_sample_example.png "Android Sample: IDatabase Event Handler")
 
 ***
+
+## iOS Sample: SICIDatabase Event Handler
+
+***
+
+![iOS Sample: SICIDatabase Event Handler] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/idatabase_application_sample_example.png "iOS Sample: SICIDatabase Event Handler")
+
+***
+
+
+## Windows Sample: IDatabase Event Handler
+
+***
+
+![Windows Sample: IDatabase Event Handler] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/idatabase_application_sample_example.png "Windows Sample: IDatabase Event Handler")
+
+***
