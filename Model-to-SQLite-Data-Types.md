@@ -361,7 +361,7 @@ Based on model variable type Core decides the data type of column.
 ```
 
 
-## 2. SQLite Data-Types
+## 4. SQLite Data-Types
 
 - _**INTEGER**_: This SQLite data type generally contain _INT_, _INTEGER_, _TINYINT_, _SMALLINT_, _MEDIUMINT_, _BIGINT_, _UNSIGNED BIG INT_, _INT2_, _INT8_.
 
