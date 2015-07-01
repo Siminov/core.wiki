@@ -1,12 +1,16 @@
-Database and its table creation is automatically handled by Siminov. Table structure is defined using database mapping descriptor.
+## Create Table
 
-<p>
+Database and its table creation is handled by Core itself. Table structure is defined using database mapping descriptor file.
+
 Database class also provides API to create table programmatically:
 
 
-- API: Create table programmatically
+#### Android API: Create Table
+
 ```java
-	public void createTable() throws DatabaseException;
+
+    public void createTable() throws DatabaseException;
+
 ```
 
 - Example: Create table programmatically
