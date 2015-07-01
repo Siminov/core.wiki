@@ -2,8 +2,6 @@
 
 Database class provides API to drop complete database from an application.
 
-- _**API**_: Drop Database
-
 #### Android - Drop Database API
 
 ```java
@@ -14,7 +12,7 @@ Database class provides API to drop complete database from an application.
 
 ```
 
-#### _**Android Sample**_: Drop Database
+###### _**Android Sample**_: Drop Database
 
 ```java
 
@@ -38,7 +36,7 @@ Database class provides API to drop complete database from an application.
 ```
 
 
-#### _**iOS Sample**_: Drop Database
+###### _**iOS Sample**_: Drop Database
 
 ```objective-c
 
@@ -65,7 +63,7 @@ Database class provides API to drop complete database from an application.
 ```
 
 
-#### _**Windows  Sample**_: Drop Database
+###### _**Windows  Sample**_: Drop Database
 
 ```c#
 
