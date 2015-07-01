@@ -293,7 +293,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```
 
-- **Windows Sample: Select Manually
+- **Windows Sample: Select Manually**
 
 ```objective-c
 
