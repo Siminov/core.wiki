@@ -14,25 +14,6 @@ Database class provides API to drop complete database from an application.
 
 ```
 
-#### iOS - Drop Database API
-
-```objective-c
-
-    + (void)dropDatabase:(SICDatabaseDesriptor* const)databaseDescriptor;
-
-```
-
-#### Windows - Drop Database API
-
-```c#
-
-    public class DatabaseHepler 
-    {
-		static void DropDatabase(DatabaseDesriptor);
-    }
-
-```
-
 #### _**Android Sample**_: Drop Database
 
 ```java
@@ -47,6 +28,16 @@ Database class provides API to drop complete database from an application.
  
 ```
 
+
+#### iOS - Drop Database API
+
+```objective-c
+
+    + (void)dropDatabase:(SICDatabaseDesriptor* const)databaseDescriptor;
+
+```
+
+
 #### _**iOS Sample**_: Drop Database
 
 ```objective-c
@@ -59,6 +50,18 @@ Database class provides API to drop complete database from an application.
 		//Log It.
     }
  
+```
+
+
+#### Windows - Drop Database API
+
+```c#
+
+    public class DatabaseHepler 
+    {
+		static void DropDatabase(DatabaseDesriptor);
+    }
+
 ```
 
 
