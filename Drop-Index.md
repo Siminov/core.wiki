@@ -8,7 +8,7 @@
 
 ```
 
-#### Android Sample: Drop Index
+###### Android Sample: Drop Index
 
 ```java
 
@@ -30,7 +30,7 @@
 
 ```
 
-#### iOS Sample: Drop Table
+###### iOS Sample: Drop Table
 
 ```objective-c
 
@@ -52,7 +52,7 @@
 
 ```
 
-#### Windows Sample: Drop Index
+###### Windows Sample: Drop Index
 
 ```c#
 
