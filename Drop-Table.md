@@ -9,7 +9,7 @@ Database class provides following API to drop a table.
 
 ```
 
-#### Android Sample: Drop Table
+###### Android Sample: Drop Table
 
 ```java
 
@@ -29,7 +29,7 @@ Database class provides following API to drop a table.
 
 ```
 
-#### iOS Sample: Drop Table
+###### iOS Sample: Drop Table
 
 ```objective-c
 
@@ -41,7 +41,7 @@ Database class provides following API to drop a table.
 
 ```
 
-#### Windows API: Drop Table
+###### Windows API: Drop Table
 
 ```c#
 
