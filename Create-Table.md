@@ -58,7 +58,7 @@ Database class also provides API to create table programmatically:
 
 ```
 
-- Windows Sample: Create Table
+#### Windows Sample: Create Table
 
 ```c#
 	
