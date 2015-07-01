@@ -261,20 +261,48 @@ Database class provides following API's to fetch tuples from table.
 
 ## 2. Select Manually API
 
+###### Android API: Select Manually
+
 ```java
-	public Object[] select(String query) throws DatabaseException;
+
+    public Object[] select(String query) throws DatabaseException;
+
 ```
 
 
-### Example: Select liquor where type equal to RUM.
+- **Android Sample: Select Manually**
 
 ```java
+
        String query = "SELECT * FROM LIQUOR";
 	
 	Liquor[] liquors = null;
 	try {
 		liquors = new Liquor().select(query);
 	} catch(DatabaseException de) {
+		//Log it.
+	}
+
+```
+
+###### iOS API: Select Manually
+
+```objective-c
+
+    - (NSArray *)select:(NSString *)query;
+
+```
+
+- **Windows Sample: Select Manually
+
+```objective-c
+
+    NSString *query = @"SELECT * FROM LIQUOR";
+	
+	NSArray *liquors = nil;
+	@try {
+		liquors = [[[Liquor alloc] init] select:query];
+	} @catch(SICDatabaseException *databaseException) {
 		//Log it.
 	}
 
