@@ -13,14 +13,64 @@ Database class also provides API to create table programmatically:
 
 ```
 
-- Example: Create table programmatically
+- Android Sample: Create Table
+
 ```java
 	
-	Liquor liquor = new Liquor();
+    Liquor liquor = new Liquor();
 	
-	try {
+    try {
 		liquor.createTable();
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		//Log It
-	}
+    }
+
+```
+
+#### iOS API: Create Table
+
+```objective-c
+
+    - (void)createTable;
+
+```
+
+#### iOS Sample: Create Table
+
+```objective-c
+	
+    Liquor *liquor = [[Liquor alloc] init];
+	
+    @try {
+		[liquor createTable];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It
+    }
+
+```
+
+
+#### Windows API: Create Table
+
+```c#
+
+    public void CreateTable();
+
+```
+
+- Windows Sample: Create Table
+
+```c#
+	
+    Liquor liquor = new Liquor();
+	
+    try 
+    {
+		liquor.CreateTable();
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It
+    }
+
 ```
