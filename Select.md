@@ -78,15 +78,187 @@ Database class provides following API's to fetch tuples from table.
 
 ```
 
-***
-### Example:  Select Liquor Where Type Equal To Rum.
+- Android Sample: Select
 
 ```java
 
-LiquorBrand[] liquorBrands = new LiquorBrand().select()
+     LiquorBrand[] liquorBrands = new LiquorBrand().select()
 				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
 				.execute();
 ```
+
+
+###### iOS API: Select
+
+```objective-c
+
+    - (id<SICISelect>)select;
+
+```
+
+- _**SICISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+
+
+```objective-c
+
+    @protocol SICISelect <NSObject>
+
+    - (id<SICISelect>)distinct;
+
+    - (id<SICISelectClause>)where:(NSString *)column;
+
+    - (id<ISelect>)whereClause:(NSString *)whereClause;
+
+    - (id<SICISelectClause>)and:(NSString *)column;
+
+    - (id<SICISelectClause>)or:(NSString *)column;
+
+    - (id<SICISelect>)orderBy:(NSArray *)columns;
+
+    - (id<SICISelect>)ascendingOrderBy:(NSArray *)columns;
+
+    - (id<SICISelect>)descendingOrderBy:(NSArray *)columns;
+
+    - (id<SICISelect>)limit:(int)limit;
+
+    - (id<SICISelect>)groupBy:(NSArray *)columns;
+
+    - (id<SICISelectClause>)having:(NSString *)column;
+
+    - (id<SICISelect>)havingClause:(NSString *)havingClause;
+
+    - (id<SICISelect>)columns:(NSArray *)column;
+
+    - (id)execute;
+
+    @end
+
+```
+
+- _**SICISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+
+
+```objective-c
+
+    @protocol SICISelectClause <NSObject>
+
+    - (id<SICISelect>)equalTo:(id)value;
+
+    - (id<SICISelect>)notEqualTo:(id)value;
+
+    - (id<SICISelect>)greaterThan:(id)value;
+
+    - (id<SICISelect>)greaterThanEqual:(id)value;
+
+    - (id<SICISelect>)lessThan:(id)value;
+ 
+    - (id<SICISelect>)lessThanEqual:(id)value;
+
+    - (id<SICISelect>)between:(id)start end:(id)end;
+
+    - (id<SICISelect>)like:(id)like;
+
+    - (id<SICISelect>)in:(id)values;
+ 
+    @end
+
+```
+
+- iOS Sample: Select
+
+```objective-c
+
+    NSArray *liquorBrands = [[[[[[LiquorBrand alloc] init] select]
+				where:[LiquorBrand LIQUOR_TYPE]] equalTo:liquorType]
+				execute];
+```
+
+###### Windows API: Select
+
+```c#
+
+    public ISelect Select() throws DatabaseException;
+
+```
+
+- _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+
+```c#
+
+    public interface ISelect 
+    {
+
+	ISelect Distinct();
+	
+	ISelectClause Where(String column);
+	
+	ISelect whereClause(String whereClause);
+	
+	ISelectClause And(String column);
+	
+	ISelectClause Or(String column);
+	
+	ISelect OrderBy(String[] columns);
+	
+	ISelect AscendingOrderBy(String[] columns);
+	
+	ISelect DescendingOrderBy(String[] columns);
+
+	ISelect Limit(int limit);
+	
+	ISelect GroupBy(String[] columns);
+	
+	ISelectClause Having(String column);
+	
+	ISelect HavingClause(String havingClause);
+	
+	ISelect Columns(String...columns);
+	
+	Object[] Execute();
+	
+    }
+
+```
+
+
+- _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+
+```c#
+
+    public interface ISelectClause 
+    {
+
+	ISelect EqualTo(String value);
+
+	ISelect NotEqualTo(String value);
+	
+	ISelect GreaterThan(String value);
+	
+	ISelect GreaterThanEqual(String value);
+	
+	ISelect LessThan(String value);
+	
+	ISelect LessThanEqual(String value);
+	
+	ISelect Between(String start, String end);
+	
+	ISelect Like(String like);
+	
+	ISelect In(String...values);
+	
+    }
+
+```
+
+- Windows Sample: Select
+
+```c#
+
+    LiquorBrand[] liquorBrands = new LiquorBrand().Select()
+				.Where(LiquorBrand.LIQUOR_TYPE).EqualTo(liquorType)
+				.Execute();
+```
+
 ## 2. Select Manually API
 
 ```java
