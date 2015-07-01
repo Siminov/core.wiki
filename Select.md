@@ -78,7 +78,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```
 
-- Android Sample: Select
+- **Android Sample: Select**
 
 ```java
 
@@ -164,7 +164,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```
 
-- iOS Sample: Select
+- **iOS Sample: Select**
 
 ```objective-c
 
@@ -250,7 +250,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```
 
-- Windows Sample: Select
+- **Windows Sample: Select**
 
 ```c#
 
