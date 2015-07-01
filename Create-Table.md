@@ -13,7 +13,7 @@ Database class also provides API to create table programmatically:
 
 ```
 
-- Android Sample: Create Table
+#### Android Sample: Create Table
 
 ```java
 	
