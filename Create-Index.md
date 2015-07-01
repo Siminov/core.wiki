@@ -38,7 +38,7 @@ Define index structure using DatabaseMappingDescriptor.si.xml file
 
 ```
 
-#### Windows Sample:DatabaseDescriptor.si.xml
+#### Windows Sample: DatabaseDescriptor.si.xml
 
 ```xml
 
