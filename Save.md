@@ -8,7 +8,7 @@
 
 ```
 
-#### Android Sample: Save
+###### Android Sample: Save
 
 ```java
 
@@ -35,7 +35,7 @@
 
 ```
 
-## iOS Sample: Save
+###### iOS Sample: Save
 
 ```objective-c
 
@@ -63,7 +63,7 @@
 
 ```
 
-#### Windows Sample: Save
+###### Windows Sample: Save
 
 ```c#
 
