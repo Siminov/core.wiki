@@ -54,7 +54,7 @@
 
 ```
 
-###### Windows API: Update
+#### Windows API: Update
 
 ```c#
 
@@ -62,7 +62,7 @@
 
 ```
 
-## Windows Sample: Update
+###### Windows Sample: Update
 
 ```c#
 
