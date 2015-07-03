@@ -1,175 +1,260 @@
+## Count
+
 Exposes API's to get count of the number of times that X is not NULL in a group. The count(*) function (with no arguments) returns the total number of rows in the group.
 
+#### Android API: Count
 
 ```java
-	public ICount count() throws DatabaseException;
+	
+    public ICount count() throws DatabaseException;
+
 ```
 
-## ICount 
+- _Android: ICount_ 
 
 ```java
-public interface ICount {
 
-	/**
-	 * Used to specify DISTINCT condition.
-	 * @return ICount Interface.
-	 */
+    public interface ICount {
+
 	public ICount distinct();
 	
-	/**
-	 * Column name of which condition will be specified.
-	 * @param column Name of column.
-	 * @return ICountClause Interface.
-	 */
 	public ICountClause where(String column);
 	
-	/**
-	 * Used to provide manually created Where clause, instead of using API's.
-	 * @param whereClause Manually created where clause.
-	 * @return ICount Interface.
-	 */
 	public ICount whereClause(String whereClause);
 	
-	/**
-	 * Used to specify AND condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return ICountClause Interface.
-	 */
 	public ICountClause and(String column);
 	
-	/**
-	 * Used to specify OR condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return ICountClause Interface.
-	 */
 	public ICountClause or(String column);
 
-	/**
-	 * Used to specify GROUP BY statement in conjunction with the aggregate functions to group the result-set by one or more columns.
-	 * @param columns Name of columns.
-	 * @return ICount Interface.
-	 */
 	public ICount groupBy(String...columns);
 	
-	/**
-	 * Used to specify HAVING clause to SQL because the WHERE keyword could not be used with aggregate functions.
-	 * @param column Name of column on which condition need to be applied.
-	 * @return ICountClause Interface.
-	 */
 	public ICountClause having(String column);
 
-	/**
-	 * Used to provide manually created Where clause, instead of using API's.
-	 * @param havingClause Where clause.
-	 * @return ICount Interface.
-	 */
 	public ICount havingClause(String havingClause);
 	
-	/**
-	 * Used to provide name of column for which count will be calculated.
-	 * @param column Name of column.
-	 * @return ICount Interface.
-	 */
 	public ICount column(String column);
 	
-	/**
-	 * Used to get count, this method should be called in last to calculate count.
-	 * @return Return count.
-	 * @throws DatabaseException Throws exception if any error occur while calculating count. 
-	 */
 	public Object execute() throws DatabaseException;
 	
-}
+    }
 
 ```
 
-## ICountClause
+- _Android: ICountClause_
 
 ```java
-public interface ICountClause {
 
-	/**
-	 * Used to specify EQUAL TO (=) condition.
-	 * @param value Value for which EQUAL TO (=) condition will be applied.
-	 * @return ICount Interface.
-	 */
+    public interface ICountClause {
+
 	public ICount equalTo(String value);
 
-	/**
-	 * Used to specify NOT EQUAL TO (!=) condition.
-	 * @param value Value for which NOT EQUAL TO (=) condition will be applied.
-	 * @return ICount Interface.
-	 */
 	public ICount notEqualTo(String value);
 	
-	/**
-	 * Used to specify GREATER THAN (>) condition.
-	 * @param value Value for while GREATER THAN (>) condition will be specified.
-	 * @return ICount Interface.
-	 */
 	public ICount greaterThan(String value);
 	
-	/**
-	 * Used to specify GREATER THAN EQUAL (>=) condition.
-	 * @param value Value for which GREATER THAN EQUAL (>=) condition will be specified.
-	 * @return ICount Interface.
-	 */
 	public ICount greaterThanEqual(String value);
 	
-	/**
-	 * Used to specify LESS THAN (<) condition.
-	 * @param value Value for which LESS THAN (<) condition will be specified.
-	 * @return ICount Interface.
-	 */
 	public ICount lessThan(String value);
 	
-	/**
-	 * Used to specify LESS THAN EQUAL (<=) condition.
-	 * @param value Value for which LESS THAN EQUAL (<=) condition will be specified.
-	 * @return ICount Interface.
-	 */
 	public ICount lessThanEqual(String value);
 	
-	/**
-	 * Used to specify BETWEEN condition.
-	 * @param start Start Range.
-	 * @param end End Range.
-	 * @return ICount Interface.
-	 */
 	public ICount between(String start, String end);
 	
-	/**
-	 * Used to specify LIKE condition.
-	 * @param like LIKE condition.
-	 * @return ICount Interface.
-	 */
 	public ICount like(String like);
 	
-	/**
-	 * Used to specify IN condition.
-	 * @param values Values for IN condition.
-	 * @return ICount Interface.
-	 */
 	public ICount in(String...values);
 
-}
+    }
 
 ```
 
-***
-
-### Example: Get count of liquors type equal to RUM.
+###### Android Sample: Get Count
 
 ```java
-	int count = 0;
+
+    int count = 0;
 	
-	try {
+    try {
 		count = new Liquor().count().
 					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
 					.execute();
 		
-	} catch(DatabaseException de) {
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
 	
 ```
+
+
+#### iOS API: Count
+
+```objective-c
+
+    - (id<SICICount>)count;
+
+```
+
+- _iOS: ICount_
+
+```objective-c
+
+    @protocol SICICount <NSObject>
+
+    - (id<SICICount>)distinct;
+
+    - (id<SICICountClause>)where:(NSString *)column;
+
+    - (id<SICICount>)whereClause:(NSString *)whereClause;
+ 
+    - (id<SICICountClause>)and:(NSString *)column;
+
+    - (id<SICICountClause>)or:(NSString *)column;
+
+    - (id<SICICount>)groupBy:(NSArray *)columns;
+
+    - (id<SICICountClause>)having:(NSString *)column;
+
+    - (id<SICICount>)havingClause:(NSString *)havingClause;
+ 
+    - (id<SICICount>)column:(NSString *)column;
+
+    - (id)execute;
+
+    @end
+
+```
+
+- _iOS: SICICountClause_
+
+```objective-c
+
+    @protocol SICICountClause <NSObject>
+
+    - (id<SICICount>)equalTo:(id)value;
+
+    - (id<SICICount>)notEqualTo:(id)value;
+
+    - (id<SICICount>)greaterThan:(id)value;
+
+    - (id<SICICount>)greaterThanEqual:(id)value;
+
+    - (id<SICICount>)lessThan:(id)value;
+
+    - (id<SICICount>)lessThanEqual:(id)value;
+
+    - (id<SICICount>)between:(id)start end:(id)end;
+
+    - (id<SICICount>)like:(id)like;
+
+    - (id<SICICount>)in:(id)values;
+
+    @end
+
+```
+
+###### iOS Sample: Get Count
+
+```objective-c
+
+    int count = 0;
+	
+    @try {
+		count = [[[[[[Liquor alloc] init] count]
+					where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
+					execute];
+		
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+	
+```
+
+
+#### Windows API: Count
+
+```c#
+
+    public ICount Count();
+
+```
+
+- _Windows: ICount_ 
+
+```c#
+
+    public interface ICount 
+    {
+
+	ICount Distinct();
+	
+	ICountClause Where(String column);
+	
+	ICount WhereClause(String whereClause);
+	
+	ICountClause And(String column);
+	
+	ICountClause Or(String column);
+
+	ICount GroupBy(String[] columns);
+	
+	ICountClause Having(String column);
+
+	ICount HavingClause(String havingClause);
+	
+	ICount Column(String column);
+	
+	int execute();
+	
+    }
+
+```
+
+- _Windows: ICountClause_
+
+```c#
+
+    public interface ICountClause 
+    {
+
+	ICount EqualTo(String value);
+
+	ICount NotEqualTo(String value);
+	
+	ICount GreaterThan(String value);
+	
+	ICount GreaterThanEqual(String value);
+	
+	ICount LessThan(String value);
+	
+	ICount LessThanEqual(String value);
+	
+	ICount Between(String start, String end);
+	
+	public ICount Like(String like);
+	
+	public ICount In(String[] values);
+
+    }
+
+```
+
+###### Windows Sample: Get Count
+
+```c#
+
+    int count = 0;
+	
+    try 
+    {
+		count = new Liquor().Count().
+					.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
+					.Execute();
+		
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+	
+```
+
