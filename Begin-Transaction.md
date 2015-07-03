@@ -1,5 +1,10 @@
 ## Begin Transaction
 
+Begins a transaction in EXCLUSIVE mode.
+
+Transactions can be nested. When the outer transaction is ended all of the work done in that transaction and all of the nested transactions will be committed or rolled back. The changes will be rolled back if any transaction is ended without being marked as clean(by calling _commitTransaction_). Otherwise they will be committed.
+
+
 #### Android API: Begin Transaction
 
 ```java
@@ -7,11 +12,6 @@
     public static final void beginTransaction(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
 
 ```
-
-Begins a transaction in EXCLUSIVE mode.
-
-Transactions can be nested. When the outer transaction is ended all of the work done in that transaction and all of the nested transactions will be committed or rolled back. The changes will be rolled back if any transaction is ended without being marked as clean(by calling _commitTransaction_). Otherwise they will be committed.
-
 
 ###### Android Sample: Begin Transaction
 
@@ -48,11 +48,6 @@ Transactions can be nested. When the outer transaction is ended all of the work 
 
 ```
 
-Begins a transaction in EXCLUSIVE mode.
-
-Transactions can be nested. When the outer transaction is ended all of the work done in that transaction and all of the nested transactions will be committed or rolled back. The changes will be rolled back if any transaction is ended without being marked as clean(by calling _commitTransaction_). Otherwise they will be committed.
-
-
 ###### iOS Sample: Begin Transaction
 
 ```objective-c
@@ -87,10 +82,6 @@ Transactions can be nested. When the outer transaction is ended all of the work 
 	public static void BeginTransaction(DatabaseDescriptor databaseDescriptor);
 
 ```
-
-Begins a transaction in EXCLUSIVE mode.
-
-Transactions can be nested. When the outer transaction is ended all of the work done in that transaction and all of the nested transactions will be committed or rolled back. The changes will be rolled back if any transaction is ended without being marked as clean(by calling _commitTransaction_). Otherwise they will be committed.
 
 
 ###### Windows Sample: Begin Transaction
