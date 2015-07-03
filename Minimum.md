@@ -1,167 +1,254 @@
+## Minimum
+
 Exposes API's to returns the minimum non-NULL value of all values in the group. The minimum value is the first non-NULL value that would appear in an ORDER BY of the column. Aggregate min() returns NULL if and only if there are no non-NULL values in the group.
 
+#### Android API: Minimum
+
 ```java
-	public IMin min() throws DatabaseException;
+
+    public IMin min() throws DatabaseException;
+
 ```
 
-## IMin
+- _Android: IMin Interface_
 
 ```java
-public interface IMin {
 
-	/**
-	 * Column name of which condition will be specified.
-	 * @param column Name of column.
-	 * @return IMinClause Interface.
-	 */
+    public interface IMin {
+
 	public IMinClause where(String column);
 	
-	/**
-	 * Used to provide manually created Where clause, instead of using API's.
-	 * @param whereClause Manually created where clause.
-	 * @return IMin Interface.
-	 */
 	public IMin whereClause(String whereClause);
 	
-	/**
-	 * Used to specify AND condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return IMinClause Interface.
-	 */
 	public IMinClause and(String column);
 	
-	/**
-	 * Used to specify OR condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return IMinClause Interface.
-	 */
 	public IMinClause or(String column);
 
-	/**
-	 * Used to specify GROUP BY statement in conjunction with the aggregate functions to group the result-set by one or more columns.
-	 * @param columns Name of columns.
-	 * @return IMin Interface.
-	 */
 	public IMin groupBy(String...columns);
 	
-	/**
-	 * Used to specify HAVING clause to SQL because the WHERE keyword could not be used with aggregate functions.
-	 * @param column Name of column on which condition need to be applied.
-	 * @return IMinClause Interface.
-	 */
 	public IMinClause having(String column);
 
-	/**
-	 * Used to provide manually created Where clause, instead of using API's.
-	 * @param havingClause Where clause.
-	 * @return IMin Interface.
-	 */
 	public IMin havingClause(String havingClause);
 	
-	/**
-	 * Used to provide name of column for which max will be calculated.
-	 * @param column Name of column.
-	 * @return IMin Interface.
-	 */
 	public IMin column(String column);
 	
-	/**
-	 * Used to get minimum, this method should be called in last to calculate minimum.
-	 * @return Return minimum.
-	 * @throws DatabaseException Throws exception if any error occur while calculating minimum. 
-	 */
 	public Object execute() throws DatabaseException;
 
-}
+    }
+
 ```
 
-## IMinClause
+- _Android: IMinClause Interface_
 
 ```java
-public interface IMinClause {
 
-	/**
-	 * Used to specify EQUAL TO (=) condition.
-	 * @param value Value for which EQUAL TO (=) condition will be applied.
-	 * @return IMax Interface.
-	 */
+    public interface IMinClause {
+
 	public IMin equalTo(String value);
 
-	/**
-	 * Used to specify NOT EQUAL TO (!=) condition.
-	 * @param value Value for which NOT EQUAL TO (=) condition will be applied.
-	 * @return IMax Interface.
-	 */
 	public IMin notEqualTo(String value);
 	
-	/**
-	 * Used to specify GREATER THAN (>) condition.
-	 * @param value Value for while GREATER THAN (>) condition will be specified.
-	 * @return IMax Interface.
-	 */
 	public IMin greaterThan(String value);
 	
-	/**
-	 * Used to specify GREATER THAN EQUAL (>=) condition.
-	 * @param value Value for which GREATER THAN EQUAL (>=) condition will be specified.
-	 * @return IMax Interface.
-	 */
 	public IMin greaterThanEqual(String value);
 	
-	/**
-	 * Used to specify LESS THAN (<) condition.
-	 * @param value Value for which LESS THAN (<) condition will be specified.
-	 * @return IMax Interface.
-	 */
 	public IMin lessThan(String value);
 	
-	/**
-	 * Used to specify LESS THAN EQUAL (<=) condition.
-	 * @param value Value for which LESS THAN EQUAL (<=) condition will be specified.
-	 * @return IMax Interface.
-	 */
 	public IMin lessThanEqual(String value);
 	
-	/**
-	 * Used to specify BETWEEN condition.
-	 * @param start Start Range.
-	 * @param end End Range.
-	 * @return IMax Interface.
-	 */
 	public IMin between(String start, String end);
 	
-	/**
-	 * Used to specify LIKE condition.
-	 * @param like LIKE condition.
-	 * @return IMax Interface.
-	 */
 	public IMin like(String like);
 	
-	/**
-	 * Used to specify IN condition.
-	 * @param values Values for IN condition.
-	 * @return IMax Interface.
-	 */
 	public IMin in(String...values);
 	
-}
+    }
+
 ```
 
-***
-
-### Example: 
+###### Android Sample: Get Minimum 
 
 ```java
-	int minimum = 0;
+
+    int minimum = 0;
 	
-	try {
+    try {
 		minimum = new Liquor().min()
 					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
 					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
 					.execute();
 		
-	} catch(DatabaseException de) {
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
+	
+```
+
+#### iOS API: Minimum
+
+```objective-c
+
+    - (id<SICIMin>)min;
+
+```
+
+- _iOS: SICIMin Interface_
+
+```objective-c
+
+    @protocol SICIMin <NSObject>
+
+    - (id<SICIMinClause>)where:(NSString *)column;
+
+    - (id<SICIMin>)whereClause:(NSString *)whereClause;
+
+    - (id<SICIMinClause>)and:(NSString *)column;
+
+    - (id<SICIMinClause>)or:(NSString *)column;
+
+    - (id<SICIMin>)groupBy:(NSArray *)columns;
+
+    - (id<SICIMinClause>)having:(NSString *)column;
+
+    - (id<SICIMin>)havingClause:(NSString *)havingClause;
+
+    - (id<SICIMin>)column:(NSString *)column;
+
+    - (id)execute;
+
+    @end
+
+```
+
+- _iOS: SICIMinClause Interface_
+
+```objective-c
+
+    @protocol SICIMinClause <NSObject>
+
+    - (id<SICIMin>)equalTo:(id)value;
+
+    - (id<SICIMin>)notEqual:(id)value;
+
+    - (id<SICIMin>)greaterThan:(id)value;
+   
+    - (id<SICIMin>)greaterThanEqual:(id)value;
+
+    - (id<SICIMin>)lessThan:(id)value;
+
+    - (id<SICIMin>)lessThanEqual:(id)value;
+
+    - (id<SICIMin>)between:(id)start end:(id)end;
+
+    - (id<SICIMin>)like:(id)like;
+
+    - (id<SICIMin>)in:(id)values;
+
+    @end
+
+```
+
+###### iOS Sample: Minimum 
+
+```objective-c
+
+    double minimum = 0;
+	
+    @try {
+		minimum = [[[[[[[Liquor alloc] init] min]
+					column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]]
+					where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
+					execute];
+		
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+	
+```
+
+#### Windows API: Minimum
+
+```c#
+
+    public IMin Min();
+
+```
+
+- _Windows: IMin Interface_
+
+```c#
+
+    public interface IMin 
+    {
+ 
+	IMinClause Where(String column);
+	
+	IMin WhereClause(String whereClause);
+	
+	IMinClause And(String column);
+	
+	IMinClause Or(String column);
+
+	IMin GroupBy(String[] columns);
+	
+	IMinClause Having(String column);
+
+	IMin HavingClause(String havingClause);
+	
+	IMin Column(String column);
+	
+	double Execute();
+
+    }
+
+```
+
+- _Windows: IMinClause Interface_
+
+```c#
+
+    public interface IMinClause 
+    {
+
+	IMin EqualTo(String value);
+
+	IMin NotEqualTo(String value);
+	
+	IMin GreaterThan(String value);
+	
+	IMin GreaterThanEqual(String value);
+	
+	IMin LessThan(String value);
+	
+	IMin LessThanEqual(String value);
+	
+	IMin Between(String start, String end);
+	
+	IMin Like(String like);
+	
+	IMin In(String[] values);
+	
+    }
+
+```
+
+###### Windows Sample: Minimum 
+
+```java
+    double minimum = 0;
+	
+    try 
+    {
+		minimum = new Liquor().Min()
+					.Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
+					.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
+					.Execute();
+		
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
 	
 ```
