@@ -67,7 +67,7 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 
 ```
 
-- _Android Sample: Get Average_ 
+###### Android Sample: Get Average
 
 ```java
 
