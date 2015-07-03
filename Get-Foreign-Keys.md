@@ -29,7 +29,7 @@
 
 ```
 
-- _iOS Sample: Get Column Names_
+- _iOS Sample: Get Foreign Keys_
 
 ```objective-c
 
@@ -50,7 +50,7 @@
 
 ```
 
-- _Windows Sample: Get Column Names_
+- _Windows Sample: Get Foreign Keys_
 
 ```c#
 
