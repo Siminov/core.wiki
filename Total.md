@@ -1,167 +1,256 @@
+## Total
+
 Exposes API's to return total of all non-NULL values in the group. The non-standard total() function is provided as a convenient way to work around this design problem in the SQL language. The result of total() is always a floating point value.
 
+#### Android API: Total
 
 ```java
-	public ITotal total() throws DatabaseException;
+
+    public ITotal total() throws DatabaseException;
+
 ```
 
-## ITotal
+- _Android: ITotal Interface_
 
 ```java
-public interface ITotal {
 
-	/**
-	 * Column name of which condition will be specified.
-	 * @param column Name of column.
-	 * @return ITotalClause Interface.
-	 */
+    public interface ITotal {
+
 	public ITotalClause where(String column);
 	
-	/**
-	 * Used to provide manually created Where clause, instead of using API's.
-	 * @param whereClause Manually created where clause.
-	 * @return ITotal Interface.
-	 */
 	public ITotal whereClause(String whereClause);
 	
-	/**
-	 * Used to specify AND condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return ITotalClause Interface.
-	 */
 	public ITotalClause and(String column);
 	
-	/**
-	 * Used to specify OR condition between where clause.
-	 * @param column Name of column on which condition need to be specified.
-	 * @return ITotalClause Interface.
-	 */
 	public ITotalClause or(String column);
 
-	/**
-	 * Used to specify GROUP BY statement in conjunction with the aggregate functions to group the result-set by one or more columns.
-	 * @param columns Name of columns.
-	 * @return ITotal Interface.
-	 */
 	public ITotal groupBy(String...columns);
 	
-	/**
-	 * Used to specify HAVING clause to SQL because the WHERE keyword could not be used with aggregate functions.
-	 * @param column Name of column on which condition need to be applied.
-	 * @return ITotalClause Interface.
-	 */
 	public ITotalClause having(String column);
 
-	/**
-	 * Used to provide manually created Where clause, instead of using API's.
-	 * @param havingClause Where clause.
-	 * @return ITotal Interface.
-	 */
 	public ITotal havingClause(String havingClause);
 	
-	/**
-	 * Used to provide name of column for which total will be calculated.
-	 * @param column Name of column.
-	 * @return ITotal Interface.
-	 */
 	public ITotal column(String column);
 	
-	/**
-	 * Used to get total, this method should be called in last to calculate total.
-	 * @return Return total.
-	 * @throws DatabaseException Throws exception if any error occur while calculating total. 
-	 */
 	public Object execute() throws DatabaseException;
 	
-}
+    }
+
 ```
 
-## ITotalClause
+- _Android: ITotalClause Interface_
 
 ```java
-public interface ITotalClause {
 
-	/**
-	 * Used to specify EQUAL TO (=) condition.
-	 * @param value Value for which EQUAL TO (=) condition will be applied.
-	 * @return ITotal Interface.
-	 */
+    public interface ITotalClause {
+
 	public ITotal equalTo(String value);
 
-	/**
-	 * Used to specify NOT EQUAL TO (!=) condition.
-	 * @param value Value for which NOT EQUAL TO (=) condition will be applied.
-	 * @return ITotal Interface.
-	 */
 	public ITotal notEqualTo(String value);
 	
-	/**
-	 * Used to specify GREATER THAN (>) condition.
-	 * @param value Value for while GREATER THAN (>) condition will be specified.
-	 * @return ITotal Interface.
-	 */
 	public ITotal greaterThan(String value);
 	
-	/**
-	 * Used to specify GREATER THAN EQUAL (>=) condition.
-	 * @param value Value for which GREATER THAN EQUAL (>=) condition will be specified.
-	 * @return ITotal Interface.
-	 */
 	public ITotal greaterThanEqual(String value);
 	
-	/**
-	 * Used to specify LESS THAN (<) condition.
-	 * @param value Value for which LESS THAN (<) condition will be specified.
-	 * @return ITotal Interface.
-	 */
 	public ITotal lessThan(String value);
 	
-	/**
-	 * Used to specify LESS THAN EQUAL (<=) condition.
-	 * @param value Value for which LESS THAN EQUAL (<=) condition will be specified.
-	 * @return ITotal Interface.
-	 */
 	public ITotal lessThanEqual(String value);
 	
-	/**
-	 * Used to specify BETWEEN condition.
-	 * @param start Start Range.
-	 * @param end End Range.
-	 * @return ITotal Interface.
-	 */
 	public ITotal between(String start, String end);
 	
-	/**
-	 * Used to specify LIKE condition.
-	 * @param like LIKE condition.
-	 * @return ITotal Interface.
-	 */
 	public ITotal like(String like);
 	
-	/**
-	 * Used to specify IN condition.
-	 * @param values Values for IN condition.
-	 * @return ITotal Interface.
-	 */
 	public ITotal in(String...values);
 	
-}
+    }
+
 ```
 
-***
-
-### Example: 
+###### Android Sample: Get Total 
 
 ```java
-	int total = 0;
+
+    int total = 0;
 	
-	try {
+    try {
 		total = new Liquor().total()
 					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
 					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
 					.execute();
 		
-	} catch(DatabaseException de) {
+    } catch(DatabaseException de) {
 		//Log it.
-	}
+    }
+
+```
+
+#### iOS API: Total
+
+
+```objective-c
+
+    - (id<SICITotal>)total;
+
+```
+
+- _iOS: SICITotal Interface_
+
+```objective-c
+
+    @protocol SICITotal <NSObject>
+
+    - (id<SICITotalClause>)where:(NSString *)column;
+
+    - (id<SICITotal>)whereClause:(NSString *)whereClause;
+
+    - (id<SICITotalClause>)and:(NSString *)column;
+  
+    - (id<SICITotalClause>)or:(NSString *)column;
+
+    - (id<SICITotal>)groupBy:(NSArray *)columns;
+
+    - (id<SICITotalClause>)having:(NSString *)column;
+
+    - (id<SICITotal>)havingClause:(NSString *)havingClause;
+
+    - (id<SICITotal>)column:(NSString *)column;
+
+    - (id)execute;
+
+    @end
+
+```
+
+- _iOS: SICITotalClause Interface
+
+```objective-c
+
+    @protocol SICITotalClause <NSObject>
+
+    - (id<SICITotal>)equalTo:(id)value;
+
+    - (id<SICITotal>)notEqualTo:(id)value;
+
+    - (id<SICITotal>)greaterThan:(id)value;
+ 
+    - (id<SICITotal>)greaterThanEqual:(id)value;
+
+    - (id<SICITotal>)lessThan:(id)value;
+
+    - (id<SICITotal>)lessThanEqual:(id)value;
+
+    - (id<SICITotal>)between:(id)start end:(id)end;
+
+    - (id<SICITotal>)like:(id)like;
+
+    - (id<SICITotal>)in:(id)values;
+
+   @end
+
+```
+
+
+###### iOS Sample: Get Total 
+
+```objective-c
+
+    double total = 0;
+	
+    @try {
+		total = [[[[[[[Liquor alloc] init] total]
+					column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]]
+					where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
+					execute];
+		
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+#### Windows API: Total
+
+```c#
+
+    public ITotal Total();
+
+```
+
+- _Windows: ITotal Interface_
+
+```c#
+
+    public interface ITotal 
+    {
+
+	ITotalClause Where(String column);
+	
+	ITotal WhereClause(String whereClause);
+	
+	ITotalClause And(String column);
+	
+	ITotalClause Or(String column);
+
+	ITotal GroupBy(String[] columns);
+	
+	ITotalClause Having(String column);
+
+	ITotal HavingClause(String havingClause);
+	
+	ITotal Column(String column);
+	
+	double Execute();
+	
+    }
+
+```
+
+- _Windows: ITotalClause Interface_
+
+```c#
+
+    public interface ITotalClause 
+    {
+
+	ITotal EqualTo(String value);
+
+	ITotal NotEqualTo(String value);
+	
+	ITotal GreaterThan(String value);
+	
+	ITotal GreaterThanEqual(String value);
+	
+	ITotal LessThan(String value);
+	
+	ITotal LessThanEqual(String value);
+	
+	ITotal Between(String start, String end);
+	
+	ITotal Like(String like);
+	
+	ITotal In(String[] values);
+	
+    }
+
+```
+
+###### Windows Sample: Get Total 
+
+```java
+
+    double total = 0;
+	
+    try 
+    {
+		total = new Liquor().Total()
+					.Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
+					.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
+					.Execute();
+		
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
 ```
