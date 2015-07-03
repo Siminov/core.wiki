@@ -7,7 +7,8 @@ One-To-One relationship is in which each row in one database table is linked to 
 ## One To One Syntax
 
 ```xml
-<database-mapping-descriptor>
+
+    <database-mapping-descriptor>
 
 	<entity table_name="name-of-table" class_name="full-class-path-of-model-class">
 
@@ -21,6 +22,6 @@ One-To-One relationship is in which each row in one database table is linked to 
 
 	</entity>
 
-</database-mapping-descriptor>		
+    </database-mapping-descriptor>		
 
 ```
