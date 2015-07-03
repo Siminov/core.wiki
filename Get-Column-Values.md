@@ -1,5 +1,7 @@
 ## Get Column Values
 
+#### Android API: Get Column Values
+
 ```java
 
     public final Map<String, Object> getColumnValues() throws DatabaseException;
