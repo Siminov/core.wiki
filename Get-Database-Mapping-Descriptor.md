@@ -6,7 +6,7 @@
 
 ```
 
-- Android Sample: Get Database Mapping Descriptor
+- _Android Sample: Get Database Mapping Descriptor_
 
 ```java
 
@@ -27,7 +27,7 @@
 
 ```
 
-- iOS Sample: Get Database Mapping Descriptor
+- _iOS Sample: Get Database Mapping Descriptor_
 
 ```objective-c
 
@@ -48,7 +48,7 @@
 
 ```
 
-- Windows Sample: Get Database Mapping Descriptor
+- _Windows Sample: Get Database Mapping Descriptor_
 
 ```c#
 
