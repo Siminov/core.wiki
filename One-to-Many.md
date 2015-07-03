@@ -8,7 +8,8 @@ One-To-Many relationship is in which each row in the related to table can be rel
 #### One To Many Syntax:
 
 ```xml
-<database-mapping-descriptor>
+
+    <database-mapping-descriptor>
 
 	<entity table_name="name-of-table" class_name="mapped_model_class_name">
 
@@ -22,6 +23,6 @@ One-To-Many relationship is in which each row in the related to table can be rel
 
 	</entity>
 
-</database-mapping-descriptor>		
+    </database-mapping-descriptor>		
 
 ```
