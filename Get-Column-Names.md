@@ -29,7 +29,7 @@
 
 ```
 
-- iOS Sample: Get Column Names_
+- _iOS Sample: Get Column Names_
 
 ```objective-c
 
