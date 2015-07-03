@@ -9,7 +9,7 @@
 
 ```
 
-- Android Sample: Get Database Descriptor
+- _Android Sample: Get Database Descriptor_
 
 ```java
 
@@ -29,7 +29,7 @@
 
 ```
 
-- iOS Sample: Get Database Descriptor
+- _iOS Sample: Get Database Descriptor_
 
 ```objective-c
 
@@ -49,7 +49,7 @@
 
 ```
 
-- Windows Sample: Get Database Descriptor
+- _Windows Sample: Get Database Descriptor_
 
 ```c#
 
