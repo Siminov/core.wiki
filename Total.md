@@ -145,7 +145,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 
     - (id<SICITotal>)in:(id)values;
 
-   @end
+    @end
 
 ```
 
