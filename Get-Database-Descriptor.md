@@ -21,7 +21,7 @@
 
 ```
 
-## iOS API: Get Database Descriptor
+#### iOS API: Get Database Descriptor
 
 ```objective-c
 
