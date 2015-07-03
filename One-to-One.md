@@ -1,13 +1,15 @@
+## One to One
+
 One-To-One relationship is in which each row in one database table is linked to 1 and 1 other row in another table.
 
-<b>Example</b>: Relationship between Table A and Table B, each row in Table A is linked to another row in Table B. The number of rows in Table A must equal the number of rows in Table B.
+**Example**: Relationship between Table A and Table B, each row in Table A is linked to another row in Table B. The number of rows in Table A must equal the number of rows in Table B.
 
 ## One To One Syntax
 
 ```xml
 <database-mapping-descriptor>
 
-	<entity table_name="name-of-table" class_name="full-class-path-of-pojo-class">
+	<entity table_name="name-of-table" class_name="full-class-path-of-model-class">
 
 		<relationships>
 			
