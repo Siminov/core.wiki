@@ -6,17 +6,17 @@ Exposes methods to deal with actual database object. It has methods to open, cre
 
     public interface IDatabase {
 
-	public void openOrCreate(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
+        public void openOrCreate(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
 
-	public void close(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
+        public void close(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
 
-	public void executeQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query) throws DatabaseException;
+        public void executeQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query) throws DatabaseException;
 
-	public void executeBindQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query, final Iterator<Object> columnValues) throws DatabaseException;
+        public void executeBindQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query, final Iterator<Object> columnValues) throws DatabaseException;
 
-	public Iterator<Map<String, Object>> executeFetchQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query) throws DatabaseException;
+        public Iterator<Map<String, Object>> executeFetchQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query) throws DatabaseException;
 
-	public void executeMethod(final String methodName, final Object parameters) throws DatabaseException;
+        public void executeMethod(final String methodName, final Object parameters) throws DatabaseException;
 
     }
 
@@ -51,17 +51,17 @@ Exposes methods to deal with actual database object. It has methods to open, cre
     public interface IDatabase 
     {
 
-	void OpenOrCreate(DatabaseDescriptor databaseDescriptor);
+        void OpenOrCreate(DatabaseDescriptor databaseDescriptor);
 
-	void Close(DatabaseDescriptor databaseDescriptor);
+        void Close(DatabaseDescriptor databaseDescriptor);
 
-	void ExecuteQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
+        void ExecuteQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
 
-	void ExecuteBindQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query, IEnumerator<Object> columnValues);
+        void ExecuteBindQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query, IEnumerator<Object> columnValues);
 
-	IEnumerator<IDictionary<String, Object>> ExecuteFetchQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
+        IEnumerator<IDictionary<String, Object>> ExecuteFetchQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
 
-	void ExecuteMethod(String methodName, Object parameters);
+        void ExecuteMethod(String methodName, Object parameters);
 
     }
 
@@ -79,14 +79,14 @@ _Android Sample: Open Or Create_
     IDatabase database = null;
 		
     try {
-		database = Database.createDatabase(databaseDescriptor);
+        database = Database.createDatabase(databaseDescriptor);
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
 
 
     try {
-		database.openOrCreate(databasePath + databaseDescriptor.getDatabaseName());			
+        database.openOrCreate(databasePath + databaseDescriptor.getDatabaseName());			
     } catch(DatabaseException databaseException) {
 		// Log It.
     }
@@ -101,14 +101,14 @@ _iOS Sample: Open Or Create_
     SICIDatabase *database = nil;
 		
     @try {
-		database = [SICDatabase createDatabase:databaseDescriptor];
+        database = [SICDatabase createDatabase:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
 
 
     @try {
-		[database openOrCreate:databasePath + [databaseDescriptor getDatabaseName]];			
+        [database openOrCreate:databasePath + [databaseDescriptor getDatabaseName]];			
     } @catch(SICDatabaseException *databaseException) {
 		// Log It.
     }
@@ -125,7 +125,7 @@ _Windows Sample: Open Or Create_
 		
     try 
     {
-		database = Database.CreateDatabase(databaseDescriptor);
+        database = Database.CreateDatabase(databaseDescriptor);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -135,7 +135,7 @@ _Windows Sample: Open Or Create_
 
     try 
     {
-		database.OpenOrCreate(databasePath + databaseDescriptor.GetDatabaseName());			
+        database.OpenOrCreate(databasePath + databaseDescriptor.GetDatabaseName());			
     } 
     catch(DatabaseException databaseException) 
     {
@@ -156,14 +156,14 @@ _Android Sample: Close_
     IDatabase database = null;
 		
     try {
-		database = Database.createDatabase(databaseDescriptor);
+        database = Database.createDatabase(databaseDescriptor);
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
 
 
     try {
-		database.close();
+        database.close();
     } catch(DatabaseException databaseException) {
 		// Log It.
     }
@@ -178,14 +178,14 @@ _iOS Sample: Close_
     SICIDatabase *database = nil;
 		
     @try {
-		database = [SICDatabase createDatabase:databaseDescriptor];
+        database = [SICDatabase createDatabase:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
 
 
     @try {
-		[database close];
+        [database close];
     } @catch(SICDatabaseException *databaseException) {
 		// Log It.
     }
@@ -202,7 +202,7 @@ _Windows Sample: Close_
 		
     try 
     {
-		database = Database.CreateDatabase(databaseDescriptor);
+        database = Database.CreateDatabase(databaseDescriptor);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -212,7 +212,7 @@ _Windows Sample: Close_
 
     try 
     {
-		database.Close();
+        database.Close();
     } 
     catch(DatabaseException databaseException) 
     {
@@ -235,14 +235,14 @@ _Android Sample: Execute Query_
     IDatabase database = null;
 		
     try {
-		database = Database.createDatabase(databaseDescriptor);
+        database = Database.createDatabase(databaseDescriptor);
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
 
 
     try {
-		database.executeQuery(Query);
+        database.executeQuery(Query);
     } catch(DatabaseException databaseException) {
 		// Log It.
     }
@@ -257,14 +257,14 @@ _iOS Sample: Execute Query_
     SICIDatabase *database = null;
 		
     @try {
-		database = [SICDatabase createDatabase:databaseDescriptor];
+        database = [SICDatabase createDatabase:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
 
 
     @try {
-		[database executeQuery:Query];
+        [database executeQuery:Query];
     } @catch(SICDatabaseException *databaseException) {
 		// Log It.
     }
@@ -280,7 +280,7 @@ _Windows Sample: Execute Query_
 		
     try 
     {
-		database = Database.CreateDatabase(databaseDescriptor);
+        database = Database.CreateDatabase(databaseDescriptor);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -290,7 +290,7 @@ _Windows Sample: Execute Query_
 
     try 
     {
-		database.ExecuteQuery(Query);
+        database.ExecuteQuery(Query);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -311,13 +311,13 @@ _Android Sample: Execute Bind Query_
     IDatabase database = null;
 		
     try {
-		database = Database.createDatabase(databaseDescriptor);
+        database = Database.createDatabase(databaseDescriptor);
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
 
     try {
-		database.executeBindQuery(Query, Column Values);
+        database.executeBindQuery(Query, Column Values);
     } catch(DatabaseException databaseException) {
 		// Log It.
     }
@@ -333,13 +333,13 @@ _iOS Sample: Execute Bind Query_
     SICIDatabase *database = null;
 		
     @try {
-		database = [SICDatabase createDatabase:databaseDescriptor];
+        database = [SICDatabase createDatabase:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
 
     @try {
-		[database executeBindQuery:Query values:Column-Values];
+        [database executeBindQuery:Query values:Column-Values];
     } @catch(SICDatabaseException *databaseException) {
 		// Log It.
     }
@@ -355,7 +355,7 @@ _Windows Sample: Execute Bind Query_
 		
     try 
     {
-		database = Database.CreateDatabase(databaseDescriptor);
+        database = Database.CreateDatabase(databaseDescriptor);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -364,7 +364,7 @@ _Windows Sample: Execute Bind Query_
 
     try 
     {
-		database.ExecuteBindQuery(Query, Column Values);
+        database.ExecuteBindQuery(Query, Column Values);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -386,13 +386,13 @@ _Android Sample: Execute Fetch Query_
     IDatabase database = null;
 		
     try {
-		database = Database.createDatabase(databaseDescriptor);
+        database = Database.createDatabase(databaseDescriptor);
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
 
     try {
-		database.executeFetchQuery(Query);
+        database.executeFetchQuery(Query);
     } catch(DatabaseException databaseException) {
 		// Log It.
     }
@@ -407,13 +407,13 @@ _iOS Sample: Execute Fetch Query_
     SICIDatabase *database = null;
 		
     @try {
-		database = [SICDatabase createDatabase:databaseDescriptor];
+        database = [SICDatabase createDatabase:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
 
     @try {
-		[database executeFetchQuery:Query];
+        [database executeFetchQuery:Query];
     } @catch(SICDatabaseException *databaseException) {
 		// Log It.
     }
@@ -429,7 +429,7 @@ _Windows Sample: Execute Fetch Query_
 		
     try 
     {
-		database = Database.CreateDatabase(databaseDescriptor);
+        database = Database.CreateDatabase(databaseDescriptor);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -438,7 +438,7 @@ _Windows Sample: Execute Fetch Query_
 
     try 
     {
-		database.ExecuteFetchQuery(Query);
+        database.ExecuteFetchQuery(Query);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -460,14 +460,14 @@ _Android Sample: Execute Method_
     IDatabase database = null;
 		
     try {
-		database = Database.createDatabase(databaseDescriptor);
+        database = Database.createDatabase(databaseDescriptor);
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
 
 
     try {
-		database.executeMethod(Method Name, Parameters);
+        database.executeMethod(Method Name, Parameters);
     } catch(DatabaseException databaseException) {
 		// Log It.
     }
@@ -482,14 +482,14 @@ _iOS Sample: Execute Method_
     SICIDatabase *database = null;
 		
     @try {
-		database = [SICDatabase createDatabase:databaseDescriptor];
+        database = [SICDatabase createDatabase:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
 
 
     @try {
-		[database executeMethod:Method Name parameters:Parameters;
+        [database executeMethod:Method Name parameters:Parameters;
     } @catch(SICDatabaseException *databaseException) {
 		// Log It.
     }
@@ -505,7 +505,7 @@ _Windows API: Execute Method_
 		
     try 
     {
-		database = Database.CreateDatabase(databaseDescriptor);
+        database = Database.CreateDatabase(databaseDescriptor);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -513,9 +513,11 @@ _Windows API: Execute Method_
     }
 
 
-    try {
-		database.ExecuteMethod(Method Name, Parameters);
-    } catch(DatabaseException databaseException) {
+    try 
+    {
+        database.ExecuteMethod(Method Name, Parameters);
+    } catch(DatabaseException databaseException) 
+    {
 		// Log It.
     }
 
