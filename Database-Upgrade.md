@@ -18,20 +18,20 @@ Siminov provides easy way to upgrade application database. It only support addin
 
 ```xml
 
-    <!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
+              <!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
 
     <database-descriptor>
 
-	<property name="database_name">SIMINOV-CORE-SAMPLE</property>
-	<property name="description">Siminov Core Sample Database Config</property>
-	<property name="version">1</property>
-	<property name="transaction_safe">true</property>
-	<property name="external_storage">false</property>
+        <property name="database_name">SIMINOV-CORE-SAMPLE</property>
+        <property name="description">Siminov Core Sample Database Config</property>
+        <property name="version">1</property>
+        <property name="transaction_safe">true</property>
+        <property name="external_storage">false</property>
 		
-	<database-mapping-descriptors>
-		<database-mapping-descriptor path="Liquor-Mappings/Liquor.si.xml" />
-		<database-mapping-descriptor path="Liquor-Mappings/LiquorBrand.si.xml" />
-	</database-mapping-descriptors>
+        <database-mapping-descriptors>
+            <database-mapping-descriptor path="Liquor-Mappings/Liquor.si.xml" />
+            <database-mapping-descriptor path="Liquor-Mappings/LiquorBrand.si.xml" />
+        </database-mapping-descriptors>
 	
     </database-descriptor>
 
