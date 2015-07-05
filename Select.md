@@ -18,33 +18,33 @@ Database class provides following API's to fetch tuples from table.
 
     public interface ISelect {
 
-	public ISelect distinct();
+        public ISelect distinct();
 	
-	public ISelectClause where(String column);
+        public ISelectClause where(String column);
 	
-	public ISelect whereClause(String whereClause);
+        public ISelect whereClause(String whereClause);
 	
-	public ISelectClause and(String column);
+        public ISelectClause and(String column);
 	
-	public ISelectClause or(String column);
+        public ISelectClause or(String column);
 	
-	public ISelect orderBy(String...columns);
+        public ISelect orderBy(String...columns);
 	
-	public ISelect ascendingOrderBy(String...columns);
+        public ISelect ascendingOrderBy(String...columns);
 	
-	public ISelect descendingOrderBy(String...columns);
+        public ISelect descendingOrderBy(String...columns);
 
-	public ISelect limit(int limit);
+        public ISelect limit(int limit);
 	
-	public ISelect groupBy(String...columns);
+        public ISelect groupBy(String...columns);
 	
-	public ISelectClause having(String column);
+        public ISelectClause having(String column);
 	
-	public ISelect havingClause(String havingClause);
+        public ISelect havingClause(String havingClause);
 	
-	public ISelect columns(String...columns);
+        public ISelect columns(String...columns);
 	
-	public Object[] execute() throws DatabaseException;
+        public Object[] execute() throws DatabaseException;
 	
     }
 
@@ -56,23 +56,23 @@ Database class provides following API's to fetch tuples from table.
 
     public interface ISelectClause {
 
-	public ISelect equalTo(String value);
+        public ISelect equalTo(String value);
 
-	public ISelect notEqualTo(String value);
+        public ISelect notEqualTo(String value);
 	
-	public ISelect greaterThan(String value);
+        public ISelect greaterThan(String value);
+
+        public ISelect greaterThanEqual(String value);
 	
-	public ISelect greaterThanEqual(String value);
+        public ISelect lessThan(String value);
 	
-	public ISelect lessThan(String value);
+        public ISelect lessThanEqual(String value);
 	
-	public ISelect lessThanEqual(String value);
+        public ISelect between(String start, String end);
 	
-	public ISelect between(String start, String end);
+        public ISelect like(String like);
 	
-	public ISelect like(String like);
-	
-	public ISelect in(String...values);
+        public ISelect in(String...values);
 	
     }
 
@@ -82,9 +82,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```java
 
-     LiquorBrand[] liquorBrands = new LiquorBrand().select()
-				.where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType)
-				.execute();
+     LiquorBrand[] liquorBrands = new LiquorBrand().select().where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType).execute();
 ```
 
 
@@ -168,9 +166,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```objective-c
 
-    NSArray *liquorBrands = [[[[[[LiquorBrand alloc] init] select]
-				where:[LiquorBrand LIQUOR_TYPE]] equalTo:liquorType]
-				execute];
+    NSArray *liquorBrands = [[[[[[LiquorBrand alloc] init] select] where:[LiquorBrand LIQUOR_TYPE]] equalTo:liquorType] execute];
 ```
 
 ###### Windows API: Select
@@ -188,33 +184,33 @@ Database class provides following API's to fetch tuples from table.
     public interface ISelect 
     {
 
-	ISelect Distinct();
+        ISelect Distinct();
 	
-	ISelectClause Where(String column);
+        ISelectClause Where(String column);
 	
-	ISelect whereClause(String whereClause);
+        ISelect whereClause(String whereClause);
 	
-	ISelectClause And(String column);
+        ISelectClause And(String column);
 	
-	ISelectClause Or(String column);
+        ISelectClause Or(String column);
 	
-	ISelect OrderBy(String[] columns);
+        ISelect OrderBy(String[] columns);
 	
-	ISelect AscendingOrderBy(String[] columns);
+        ISelect AscendingOrderBy(String[] columns);
 	
-	ISelect DescendingOrderBy(String[] columns);
+        ISelect DescendingOrderBy(String[] columns);
 
-	ISelect Limit(int limit);
+        ISelect Limit(int limit);
 	
-	ISelect GroupBy(String[] columns);
+        ISelect GroupBy(String[] columns);
 	
-	ISelectClause Having(String column);
+        ISelectClause Having(String column);
 	
-	ISelect HavingClause(String havingClause);
+        ISelect HavingClause(String havingClause);
 	
-	ISelect Columns(String...columns);
+        ISelect Columns(String...columns);
 	
-	Object[] Execute();
+        Object[] Execute();
 	
     }
 
@@ -228,23 +224,23 @@ Database class provides following API's to fetch tuples from table.
     public interface ISelectClause 
     {
 
-	ISelect EqualTo(String value);
+        ISelect EqualTo(String value);
 
-	ISelect NotEqualTo(String value);
+        ISelect NotEqualTo(String value);
 	
-	ISelect GreaterThan(String value);
+        ISelect GreaterThan(String value);
 	
-	ISelect GreaterThanEqual(String value);
+        ISelect GreaterThanEqual(String value);
 	
-	ISelect LessThan(String value);
+        ISelect LessThan(String value);
 	
-	ISelect LessThanEqual(String value);
+        ISelect LessThanEqual(String value);
 	
-	ISelect Between(String start, String end);
+        ISelect Between(String start, String end);
 	
-	ISelect Like(String like);
+        ISelect Like(String like);
 	
-	ISelect In(String...values);
+        ISelect In(String...values);
 	
     }
 
@@ -254,9 +250,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```c#
 
-    LiquorBrand[] liquorBrands = new LiquorBrand().Select()
-				.Where(LiquorBrand.LIQUOR_TYPE).EqualTo(liquorType)
-				.Execute();
+    LiquorBrand[] liquorBrands = new LiquorBrand().Select().Where(LiquorBrand.LIQUOR_TYPE).EqualTo(liquorType).Execute();
 ```
 
 ## 2. Select Manually API
@@ -276,12 +270,12 @@ Database class provides following API's to fetch tuples from table.
 
        String query = "SELECT * FROM LIQUOR";
 	
-	Liquor[] liquors = null;
-	try {
-		liquors = new Liquor().select(query);
-	} catch(DatabaseException de) {
+       Liquor[] liquors = null;
+       try {
+           liquors = new Liquor().select(query);
+       } catch(DatabaseException de) {
 		//Log it.
-	}
+       }
 
 ```
 
@@ -299,11 +293,11 @@ Database class provides following API's to fetch tuples from table.
 
     NSString *query = @"SELECT * FROM LIQUOR";
 	
-	NSArray *liquors = nil;
-	@try {
-		liquors = [[[Liquor alloc] init] select:query];
-	} @catch(SICDatabaseException *databaseException) {
+    NSArray *liquors = nil;
+    @try {
+        liquors = [[[Liquor alloc] init] select:query];
+    } @catch(SICDatabaseException *databaseException) {
 		//Log it.
-	}
+    }
 
 ```
