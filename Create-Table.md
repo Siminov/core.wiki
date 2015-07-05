@@ -20,7 +20,7 @@ Database class also provides API to create table programmatically:
     Liquor liquor = new Liquor();
 	
     try {
-		liquor.createTable();
+        liquor.createTable();
     } catch(DatabaseException databaseException) {
 		//Log It
     }
@@ -42,7 +42,7 @@ Database class also provides API to create table programmatically:
     Liquor *liquor = [[Liquor alloc] init];
 	
     @try {
-		[liquor createTable];
+        [liquor createTable];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It
     }
@@ -66,7 +66,7 @@ Database class also provides API to create table programmatically:
 	
     try 
     {
-		liquor.CreateTable();
+        liquor.CreateTable();
     } 
     catch(DatabaseException databaseException) 
     {
