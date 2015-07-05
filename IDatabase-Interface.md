@@ -1,8 +1,8 @@
 ## Database Interface
 
-#### Android API: Database Interface
+Exposes methods to deal with actual database object. It has methods to open, create, close, and execute query's.
 
-**IDatabase Interface**: Exposes methods to deal with actual database object. It has methods to open, create, close, and execute query's.
+#### Android API: IDatabase Interface
 
 ```java
 
@@ -23,6 +23,52 @@
     }
 
 ```
+
+#### iOS API: SICDatabase Interface
+
+```objective-c
+
+    @protocol SICIDatabaseImpl <NSObject>
+
+    - (void)openOrCreate:(SICDatabaseDescriptor* const)databaseDescriptor;
+
+    - (void)close:(SICDatabaseDescriptor* const)databaseDescriptor;
+
+    - (void)executeQuery:(SICDatabaseDescriptor* const)databaseDescriptor databaseMappingDescriptor:(SICDatabaseMappingDescriptor* const)databaseMappingDescriptor query:(NSString* const)query;
+
+    - (void)executeBindQuery:(SICDatabaseDescriptor* const)databaseDescriptor databaseMappingDescriptor:(SICDatabaseMappingDescriptor* const)databaseMappingDescriptor query:(NSString* const)query columnValues:(NSEnumerator* const)columnValues;
+
+    - (NSEnumerator*)executeSelectQuery:(SICDatabaseDescriptor* const)databaseDescriptor databaseMappingDescriptor:(SICDatabaseMappingDescriptor* const)databaseMappingDescriptor query:(NSString* const)query;
+
+    -(void)executeMethod:(NSString* const)methodName parameter:(id const)parameter;
+ 
+    @end
+
+```
+
+#### Windows API: IDatabase Interface
+
+```c#
+
+    public interface IDatabase 
+    {
+
+	void OpenOrCreate(DatabaseDescriptor databaseDescriptor);
+
+	void Close(DatabaseDescriptor databaseDescriptor);
+
+	void ExecuteQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
+
+	void ExecuteBindQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query, IEnumerator<Object> columnValues);
+
+	IEnumerator<IDictionary<String, Object>> ExecuteFetchQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
+
+	void ExecuteMethod(String methodName, Object parameters);
+
+    }
+
+```
+
 
 ###### 1. Open Or Create - openOrCreate(Path)
 Open/Create the database through Database Descriptor. By default add **CREATE_IF_NECESSARY** flag so that if database does not exist it will create.
