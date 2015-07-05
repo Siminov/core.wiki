@@ -1,52 +1,58 @@
-Data Security plays important role when we talk about database. It protect your database from desctructive forces and the unwanted actions of unauthorized users.
+Data Security plays important role when we talk about database. It protect your database from destructive forces and the unwanted actions of unauthorized users.
 
 Android SQLite does not provide any protection against your database. There are many third party security implementation's which application developer can use in their application to protect their database.
 
 ## Introduction
 SQLCipher is an open source extension to SQLite that provides transparent 256-bit AES encryption of database le. SQLCipher has a small footprint and great performance so it's ideal for protecting embedded application databases and is well suited for mobile development.
 
-Siminov provide implementation for SQLCipher database encryption security. Its easy and secured to use it.
+Core provide implementation for SQLCipher database encryption security. Its easy and secured to use it.
 
 Below are steps to make your application totally secured.
 
-- Download SQLCipher from their website for android (http://sqlcipher.net/
+## Android Setup: SQLCipher
+
+- Download SQLCipher from their website for android [SQLCipher](http://sqlcipher.net/
 downloads/).
 
 - Configure SQLCipher in your application. Follow below steps:
-    - (a). Copy <b>sqlcipher.jar</b>, <b>guava-r09.jar</b>, <b>commons-codec.jar</b> in your application libs folder.
+    - (a). Copy **sqlcipher.jar**, **guava-r09.jar**, **commons-codec.jar** in your application libs folder.
+
 
 ***
+
 ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_1.png)
+
 ***
 
-    - (b). Copy dll file in your libs folder.
+    - (b). Copy jar file in your libs folder.
 
 ***
 ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_2.png)
 ***
 
-    - (c). Copy <b>icudt461.zip</b> in your application assets folder.
+    - (c). Copy **icudt461.zip** in your application assets folder.
 
 ***
 ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_3.png)
 ***
 
-- Download and copy <b>Siminov SQLCipher</b> jar in application libs folder.
+- Download and copy **Core SQLCipher** jar in application libs folder.
 
 ***
 ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sqlcipher_sample_application_add_siminov_sqlcipher_jar.png)
 ***
 
--  To configure SQLCipher with Siminov add type property as <b>sqlcipher</b> and <b>password</b> attribute in <b>DatabaseDescriptor.si.xml</b>.
+-  To configure SQLCipher with Core add type property as **sqlcipher** and **password** attribute in **DatabaseDescriptor.si.xml**.
 
 ***
 ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_sqlcipherdatabaseimpl_class_configure.png)
 ***
 
-> <b>Note</b>
-> - For any future reference you can download <b>SIMINOV-CORE-SQLCIPHER-SAMPLE</b> Application and can check how we have configured application with SQLCipher.
+> **Note**
+>
+> - For any future reference you can download **SIMINOV-CORE-SQLCIPHER-SAMPLE** Application and can check how we have configured application with SQLCipher.
 
-## Example: Siminov Core SQLCipher Sample Application Structure
+#### Android Example: Core SQLCipher Sample Application Structure
 
 ***
 ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup.png)
