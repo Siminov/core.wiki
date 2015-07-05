@@ -95,6 +95,58 @@ Open/Create the database through Database Descriptor. By default add **CREATE_IF
 
 ```
 
+** iOS Sample: Open Or Create**
+
+
+```objective-c
+    SICDatabaseDescriptor *databaseDescriptor = [[SICResourceManager getInstance] getDatabaseDescriptorBasedOnName:database-descriptor-name];
+    SICIDatabase *database = nil;
+		
+    @try {
+		database = [SICDatabase createDatabase:databaseDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It.
+    }
+
+
+    @try {
+		[database openOrCreate:databasePath + [databaseDescriptor getDatabaseName]];			
+    } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+
+** Windows Sample: Open Or Create**
+
+```c#
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+		database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+
+    try 
+    {
+		database.OpenOrCreate(databasePath + databaseDescriptor.GetDatabaseName());			
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		// Log It.
+    }
+
+```
+
+
 ###### 2. Close - close()
 Close the existing opened database through Database Descriptor.
 
@@ -120,12 +172,64 @@ Close the existing opened database through Database Descriptor.
 
 ```
 
+**iOS Sample: Close**
+
+```objective-c
+
+    SICDatabaseDescriptor *databaseDescriptor = [SICResourceManager getInstance] getDatabaseDescriptorBasedOnName:database-descriptor-name]];
+    SICIDatabase *database = nil;
+		
+    @try {
+		database = [SICDatabase createDatabase:databaseDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It.
+    }
+
+
+    @try {
+		[database close];
+    } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+**Windows Sample: Close**
+
+
+```c#
+	
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+		database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+
+    try 
+    {
+		database.Close();
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		// Log It.
+    }
+
+```
+
+
 ###### 3. Execute Query - executeQuery(Query)
 
 Execute a single SQL statement that is NOT a SELECT or any other SQL statement that returns data. It has no
 means to return any data (such as the number of affected rows). Instead, you're encouraged to use insert, update, delete, when possible.
 
-**Example**
+**Android Sample: Execute Query**
 
 ```java
 
@@ -147,11 +251,62 @@ means to return any data (such as the number of affected rows). Instead, you're
 
 ```
 
+**iOS Sample: Execute Query**
+
+```objective-c
+
+    SICDatabaseDescriptor *databaseDescriptor = [SICResourceManager getInstance] getDatabaseDescriptorBasedOnName:database-descriptor-name]];
+    SICIDatabase *database = null;
+		
+    @try {
+		database = [SICDatabase createDatabase:databaseDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It.
+    }
+
+
+    @try {
+		[database executeQuery:Query];
+    } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+**Windows Sample: Execute Query**
+
+
+```c#
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+		database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+
+    try 
+    {
+		database.ExecuteQuery(Query);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		// Log It.
+    }
+
+```
+
 ###### 4. Execute Bind Query - executeBindQuery(Query, Column Values)
 
 A pre-compiled statement that can be reused. The statement cannot return multiple rows, but 1x1 result sets are allowed.
 
-**Example**
+**Android Sample: Execute Bind Query**
 
 ```java
 
@@ -172,11 +327,62 @@ A pre-compiled statement that can be reused. The statement cannot return multipl
 
 ```
 
+**iOS Sample: Execute Bind Query**
+
+
+```objective-c
+
+    SICDatabaseDescriptor *databaseDescriptor = [SICResourceManager getInstance] getDatabaseDescriptorBasedOnName:database-descriptor-name]];
+    SICIDatabase *database = null;
+		
+    @try {
+		database = [SICDatabase createDatabase:databaseDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It.
+    }
+
+    @try {
+		[database executeBindQuery:Query values:Column-Values];
+    } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+**Windows Sample: Execute Bind Query**
+
+
+```c#
+	
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+		database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+    try 
+    {
+		database.ExecuteBindQuery(Query, Column Values);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		// Log It.
+    }
+
+```
+
+
 ###### 5. Execute Fetch Query - executeFetchQuery(Query)
 
 Query the given table, returning a Cursor over the result set.
 
-**Example**
+**Android Sample: Execute Fetch Query**
 
 ```java
 
@@ -197,10 +403,60 @@ Query the given table, returning a Cursor over the result set.
 
 ```
 
+**iOS Sample: Execute Fetch Query**
+
+```objective-c
+
+    SICDatabaseDescriptor *databaseDescriptor = [SICResourceManager getInstance] getDatabaseDescriptorBasedOnName:database-descriptor-name];
+    SICIDatabase *database = null;
+		
+    @try {
+		database = [SICDatabase createDatabase:databaseDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It.
+    }
+
+    @try {
+		[database executeFetchQuery:Query];
+    } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+**Windows Sample: Execute Fetch Query**
+
+```c#
+	
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+		database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+    try 
+    {
+		database.ExecuteFetchQuery(Query);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		// Log It.
+    }
+
+```
+
+
 ###### 6. Execute Method - executeMethod(Method Name, Parameters)
+
 Executes the method on database object.
 
-**Example**
+**Android Sample: Execute Method**
 
 ```java
 
@@ -221,3 +477,51 @@ Executes the method on database object.
     }
 
 ```
+
+**iOS Sample: Execute Method**
+
+```objective-c
+
+    SICDatabaseDescriptor *databaseDescriptor = [SICResourceManager getInstance] getDatabaseDescriptorBasedOnName:database-descriptor-name]];
+    SICIDatabase *database = null;
+		
+    @try {
+		database = [SICDatabase createDatabase:databaseDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log It.
+    }
+
+
+    @try {
+		[database executeMethod:Method Name parameters:Parameters;
+    } @catch(SICDatabaseException *databaseException) {
+		// Log It.
+    }
+
+```
+
+**Windows API: Execute Method**
+
+```c#
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.GetInstance().GetDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try 
+    {
+		database = Database.CreateDatabase(databaseDescriptor);
+    } 
+    catch(DatabaseException databaseException) 
+    {
+		//Log It.
+    }
+
+
+    try {
+		database.ExecuteMethod(Method Name, Parameters);
+    } catch(DatabaseException databaseException) {
+		// Log It.
+    }
+
+```
+
