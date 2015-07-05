@@ -22,11 +22,13 @@ This is run-time exception, which is thrown if any exception occur at time of in
 #### iOS API: Deployment Exception
 
 ```objective-c
+
     @interface SICDeploymentException : SICSiminovCriticalException
 
     - (id)initWithClassName:(NSString* const)className methodName:(NSString* const)methodName message:(NSString* const)message;
 
     @end
+
 ```
 
 
@@ -47,4 +49,5 @@ This is run-time exception, which is thrown if any exception occur at time of in
 	void SetMessage(String message) { }
  
     }
+
 ```
