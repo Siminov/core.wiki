@@ -6,13 +6,13 @@ This is a general exception, which is thrown through basic Siminov API, if any e
 
     public class SiminovException extends Exception {
 
-	public String getClassName() { }
-	public void setClassName(String className) { }
+        public String getClassName() { }
+        public void setClassName(String className) { }
 
-	public String getMethodName() { }
-	public void setMethodName(String methodName) { }
+        public String getMethodName() { }
+        public void setMethodName(String methodName) { }
 
-	public String getMessage() { }
+        public String getMessage() { }
         public void setMessage(String message) { }
 
     }
@@ -44,13 +44,13 @@ This is a general exception, which is thrown through basic Siminov API, if any e
     public class SiminovException : System.Exception, IException 
     {
 
-	String GetClassName() { }
-	void SetClassName(String className) { }
+        String GetClassName() { }
+        void SetClassName(String className) { }
 
-	String GetMethodName() { }
-	void SetMethodName(String methodName) { }
+        String GetMethodName() { }
+        void SetMethodName(String methodName) { }
 
-	String GetMessage() { }
+        String GetMessage() { }
         void SetMessage(String message) { }
 
     }
