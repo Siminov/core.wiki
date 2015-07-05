@@ -53,14 +53,14 @@ Application Descriptor is the one who connects application to Siminov Core Frame
         <!-- Database Descriptors -->
         <database-descriptors>
             <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
-	</database-descriptors>
+        </database-descriptors>
 
 	
         <!-- Event Handlers -->
         <event-handlers>
             <event-handler>siminov.core.sample.events.SiminovEventHandler</event-handler>
             <event-handler>siminov.core.sample.events.DatabaseEventHandler</event-handler>
-	</event-handlers>
+        </event-handlers>
 	
         <!-- Library Descriptors -->
         <library-descriptors>
@@ -92,7 +92,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
         <event-handlers>
             <event-handler>SiminovEventHandler</event-handler>
             <event-handler>DatabaseEventHandler</event-handler>
-	</event-handlers>
+        </event-handlers>
 	
         <!-- Library Descriptors -->
         <library-descriptors>
@@ -124,7 +124,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
         <event-handlers>
             <event-handler>Siminov.Core.Sample.Events.SiminovEventHandler</event-handler>
             <event-handler>Siminov.Core.Sample.Events.DatabaseEventHandler</event-handler>
-	</event-handlers>
+        </event-handlers>
 	
         <!-- Library Descriptors -->
         <library-descriptors>
