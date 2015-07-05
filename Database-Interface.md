@@ -1,5 +1,3 @@
-## Database Interface
-
 Exposes methods to deal with actual database object. It has methods to open, create, close, and execute query's.
 
 #### Android API: IDatabase Interface
