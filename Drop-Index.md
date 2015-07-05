@@ -15,7 +15,7 @@
     String indexName = "LIQUOR_INDEX_BASED_ON_LINK";
 	
     try {
-		new Liquor().dropIndex(indexName);
+        new Liquor().dropIndex(indexName);
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
@@ -37,7 +37,7 @@
     NSString *indexName = @"LIQUOR_INDEX_BASED_ON_LINK";
 	
     @try {
-		[[[Liquor alloc] init] dropIndex:indexName];
+        [[[Liquor alloc] init] dropIndex:indexName];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
@@ -60,7 +60,7 @@
 	
     try 
     {
-		new Liquor().DropIndex(indexName);
+        new Liquor().DropIndex(indexName);
     } 
     catch(DatabaseException databaseException) 
     {
