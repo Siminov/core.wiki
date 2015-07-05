@@ -22,17 +22,13 @@ downloads/).
 
     ***
     - (b). Copy jar file in your libs folder.
-   
-
-***
-![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_2.png)
-***
-
+    ***
+    ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_2.png)
+    ***
     - (c). Copy **icudt461.zip** in your application assets folder.
-
-***
-![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_3.png)
-***
+    ***
+    ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_3.png)
+    ***
 
 - Download and copy **Core SQLCipher** jar in application libs folder.
 
