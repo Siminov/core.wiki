@@ -30,13 +30,13 @@
 - [Initializing] (https://github.com/Siminov/android-core/wiki/Initializing-Siminov)
 
 ### 3.2 Handling Database
-- [Handling Multiple Schema's] (https://github.com/Siminov/android-core/wiki/Handling-Multiple-Schema's)
+- [Handling Multiple Schema's] (https://github.com/Siminov/android-core/wiki/Handling-Multiple-Schema)
 
 
 ## 4. Event Notifiers
 
-- [Siminov Events] (https://github.com/Siminov/android-core/wiki/ISiminov-Event)
-- [Database Events] (https://github.com/Siminov/android-core/wiki/IDatabase-Event)
+- [Siminov Events] (https://github.com/Siminov/android-core/wiki/Siminov-Event)
+- [Database Events] (https://github.com/Siminov/android-core/wiki/Database-Event)
 
 
 ## 5. Database API's
@@ -103,9 +103,9 @@
 
 ## 7. Database Layer
 
-- [Database Interface] (https://github.com/Siminov/android-core/wiki/IDatabase-Interface)
-- [Data Type Handler Interface] (https://github.com/Siminov/android-core/wiki/IDataTypeHandler-Interface)
-- [Query Builder Interface] (https://github.com/Siminov/android-core/wiki/IQueryBuilder-Interface)
+- [Database Interface] (https://github.com/Siminov/android-core/wiki/Database-Interface)
+- [Data Type Handler Interface] (https://github.com/Siminov/android-core/wiki/Data-Type-Handler-Interface)
+- [Query Builder Interface] (https://github.com/Siminov/android-core/wiki/Query-Builder-Interface)
 
 ## 7. Handling Libraries
 
