@@ -6,17 +6,17 @@ Core provides this event handler which automatically gets triggered when action 
 
     public interface IDatabaseEvents {
 
-	public void onDatabaseCreated(final DatabaseDescriptor databaseDescriptor);
+        public void onDatabaseCreated(final DatabaseDescriptor databaseDescriptor);
 	
-	public void onDatabaseDropped(final DatabaseDescriptor databaseDescriptor);
+        public void onDatabaseDropped(final DatabaseDescriptor databaseDescriptor);
 	
-	public void onTableCreated(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMapping);
+        public void onTableCreated(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMapping);
 	
-	public void onTableDropped(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMapping);
+        public void onTableDropped(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMapping);
 	
-	public void onIndexCreated(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMapping, Index index);
+        public void onIndexCreated(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMapping, Index index);
 	
-	public void onIndexDropped(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMapping, Index index);
+        public void onIndexDropped(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMapping, Index index);
 	
     }
 
@@ -51,17 +51,17 @@ Core provides this event handler which automatically gets triggered when action 
     public interface IDatabaseEvents 
     {
 
-	void OnDatabaseCreated(DatabaseDescriptor databaseDescriptor);
+        void OnDatabaseCreated(DatabaseDescriptor databaseDescriptor);
 	
-	void OnDatabaseDropped(DatabaseDescriptor databaseDescriptor);
+        void OnDatabaseDropped(DatabaseDescriptor databaseDescriptor);
 	
-	void OnTableCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
+        void OnTableCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
 	
-	void OnTableDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
+        void OnTableDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping);
 	
-	void OnIndexCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping, Index index);
+        void OnIndexCreated(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping, Index index);
 	
-	void OnIndexDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping, Index index);
+        void OnIndexDropped(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMapping, Index index);
 	
     }
 
