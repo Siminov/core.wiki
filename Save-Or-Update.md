@@ -24,7 +24,7 @@
     beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
   
     try {
-		beer.saveOrUpdate();
+        beer.saveOrUpdate();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -55,7 +55,7 @@
     [beer setAlcholContent:@"beer_alchol_content"];
   
     @try {
-		[beer saveOrUpdate];
+        [beer saveOrUpdate];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -87,7 +87,7 @@
   
     try 
     {
-		beer.SaveOrUpdate();
+        beer.SaveOrUpdate();
     } 
     catch(DatabaseException de) 
     {
