@@ -10,17 +10,17 @@ Many-To-Many relationship is in which one or more rows in the table can be relat
 
     <database-mapping-descriptor>
 
-	<entity table_name="name-of-table" class_name="mapped_model_class_name">
+        <entity table_name="name-of-table" class_name="mapped_model_class_name">
 
-		<relationships>
+            <relationships>
 			
-			<many-to-many refer="name-of-variable" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
-				<property name="load">true/false</property>
-			</many-to-many>		
+                <many-to-many refer="name-of-variable" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+                    <property name="load">true/false</property>
+                </many-to-many>		
 		    		
-		</relationships>		
-
-	</entity>
+            </relationships>		
+ 
+        </entity>
 
     </database-mapping-descriptor>		
 ```
