@@ -16,25 +16,25 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 
     public interface ICount {
 
-	public ICount distinct();
+        public ICount distinct();
 	
-	public ICountClause where(String column);
+        public ICountClause where(String column);
 	
-	public ICount whereClause(String whereClause);
+        public ICount whereClause(String whereClause);
 	
-	public ICountClause and(String column);
+        public ICountClause and(String column);
 	
-	public ICountClause or(String column);
+        public ICountClause or(String column);
 
-	public ICount groupBy(String...columns);
+        public ICount groupBy(String...columns);
 	
-	public ICountClause having(String column);
+        public ICountClause having(String column);
 
-	public ICount havingClause(String havingClause);
+        public ICount havingClause(String havingClause);
+
+        public ICount column(String column);
 	
-	public ICount column(String column);
-	
-	public Object execute() throws DatabaseException;
+        public Object execute() throws DatabaseException;
 	
     }
 
@@ -46,23 +46,23 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 
     public interface ICountClause {
 
-	public ICount equalTo(String value);
+        public ICount equalTo(String value);
 
-	public ICount notEqualTo(String value);
+        public ICount notEqualTo(String value);
 	
-	public ICount greaterThan(String value);
+        public ICount greaterThan(String value);
 	
-	public ICount greaterThanEqual(String value);
+        public ICount greaterThanEqual(String value);
 	
-	public ICount lessThan(String value);
+        public ICount lessThan(String value);
 	
-	public ICount lessThanEqual(String value);
+        public ICount lessThanEqual(String value);
 	
-	public ICount between(String start, String end);
+        public ICount between(String start, String end);
 	
-	public ICount like(String like);
+        public ICount like(String like);
 	
-	public ICount in(String...values);
+        public ICount in(String...values);
 
     }
 
@@ -75,10 +75,7 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
     int count = 0;
 	
     try {
-		count = new Liquor().count().
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
+        count = new Liquor().count().where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -159,10 +156,7 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
     int count = 0;
 	
     @try {
-		count = [[[[[[Liquor alloc] init] count]
-					where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
-					execute];
-		
+        count = [[[[[[Liquor alloc] init] count] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -185,25 +179,25 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
     public interface ICount 
     {
 
-	ICount Distinct();
+        ICount Distinct();
 	
-	ICountClause Where(String column);
+        ICountClause Where(String column);
 	
-	ICount WhereClause(String whereClause);
+        ICount WhereClause(String whereClause);
 	
-	ICountClause And(String column);
+        ICountClause And(String column);
 	
-	ICountClause Or(String column);
+        ICountClause Or(String column);
 
-	ICount GroupBy(String[] columns);
+        ICount GroupBy(String[] columns);
 	
-	ICountClause Having(String column);
+        ICountClause Having(String column);
 
-	ICount HavingClause(String havingClause);
+        ICount HavingClause(String havingClause);
 	
-	ICount Column(String column);
+        ICount Column(String column);
 	
-	int execute();
+        int execute();
 	
     }
 
@@ -216,23 +210,23 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
     public interface ICountClause 
     {
 
-	ICount EqualTo(String value);
+        ICount EqualTo(String value);
 
-	ICount NotEqualTo(String value);
+        ICount NotEqualTo(String value);
 	
-	ICount GreaterThan(String value);
+        ICount GreaterThan(String value);
 	
-	ICount GreaterThanEqual(String value);
+        ICount GreaterThanEqual(String value);
 	
-	ICount LessThan(String value);
+        ICount LessThan(String value);
 	
-	ICount LessThanEqual(String value);
+        ICount LessThanEqual(String value);
 	
-	ICount Between(String start, String end);
+        ICount Between(String start, String end);
 	
-	public ICount Like(String like);
+        public ICount Like(String like);
 	
-	public ICount In(String[] values);
+        public ICount In(String[] values);
 
     }
 
@@ -246,10 +240,7 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 	
     try 
     {
-		count = new Liquor().Count().
-					.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
-					.Execute();
-		
+        count = new Liquor().Count().Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
     } 
     catch(DatabaseException de) 
     {
