@@ -8,7 +8,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">int</property>
+        <property name="type">int</property>
     </attribute>
 
 ```
@@ -18,7 +18,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">java.lang.Integer</property>
+        <property name="type">java.lang.Integer</property>
     </attribute>
 
 ```
@@ -28,7 +28,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">long</property>
+        <property name="type">long</property>
     </attribute>
 
 ```
@@ -38,7 +38,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">java.lang.Long</property>
+        <property name="type">java.lang.Long</property>
     </attribute>
 
 ```
@@ -49,7 +49,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">float</property>
+        <property name="type">float</property>
     </attribute>
 
 ```
@@ -59,7 +59,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">java.lang.Float</property>
+        <property name="type">java.lang.Float</property>
     </attribute>
 
 ```
@@ -69,7 +69,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">boolean</property>
+        <property name="type">boolean</property>
     </attribute>
 
 ```
@@ -79,7 +79,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">java.lang.Boolean</property>
+        <property name="type">java.lang.Boolean</property>
     </attribute>
 
 ```
@@ -89,7 +89,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">char</property>
+        <property name="type">char</property>
     </attribute>
 
 ```
@@ -100,7 +100,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">java.lang.Character</property>
+        <property name="type">java.lang.Character</property>
     </attribute>
 
 ```
@@ -110,7 +110,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">java.lang.String</property>
+        <property name="type">java.lang.String</property>
     </attribute>
 
 ```
@@ -120,7 +120,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">byte</property>
+        <property name="type">byte</property>
     </attribute>
 
 ```
@@ -130,7 +130,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">java.lang.Byte</property>
+        <property name="type">java.lang.Byte</property>
     </attribute>
 
 ```
@@ -140,7 +140,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">void</property>
+        <property name="type">void</property>
     </attribute>
 
 ```
@@ -150,7 +150,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">java.lang.Void</property>
+        <property name="type">java.lang.Void</property>
     </attribute>
 
 ```
@@ -160,7 +160,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">short</property>
+        <property name="type">short</property>
     </attribute>
 
 ```
@@ -170,7 +170,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">java.lang.Sort</property>
+        <property name="type">java.lang.Sort</property>
     </attribute>
 
 ```
@@ -182,7 +182,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">int</property>
+        <property name="type">int</property>
     </attribute>
 
 ```
@@ -192,7 +192,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">long</property>
+        <property name="type">long</property>
     </attribute>
 
 ```
@@ -202,7 +202,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">float</property>
+        <property name="type">float</property>
     </attribute>
 
 ```
@@ -212,7 +212,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">bool</property>
+        <property name="type">bool</property>
     </attribute>
 
 ```
@@ -222,7 +222,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">char</property>
+        <property name="type">char</property>
     </attribute>
 
 ```
@@ -232,7 +232,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">NSString</property>
+        <property name="type">NSString</property>
     </attribute>
 
 ```
@@ -242,7 +242,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">byte</property>
+        <property name="type">byte</property>
     </attribute>
 
 ```
@@ -252,7 +252,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">void</property>
+        <property name="type">void</property>
     </attribute>
 
 ```
@@ -262,7 +262,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">short</property>
+        <property name="type">short</property>
     </attribute>
 
 ```
@@ -275,7 +275,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">int</property>
+        <property name="type">int</property>
     </attribute>
 
 ```
@@ -285,7 +285,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">long</property>
+         <property name="type">long</property>
     </attribute>
 
 ```
@@ -295,7 +295,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">float</property>
+        <property name="type">float</property>
     </attribute>
 
 ```
@@ -305,7 +305,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">bool</property>
+        <property name="type">bool</property>
     </attribute>
 
 ```
@@ -315,7 +315,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">char</property>
+        <property name="type">char</property>
     </attribute>
 
 ```
@@ -325,7 +325,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">System.String</property>
+        <property name="type">System.String</property>
     </attribute>
 
 ```
@@ -335,7 +335,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
      <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">byte</property>
+         <property name="type">byte</property>
      </attribute>
 
 ```
@@ -345,7 +345,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">void</property>
+        <property name="type">void</property>
     </attribute>
 
 ```
@@ -355,7 +355,7 @@ Based on model variable type Core decides the data type of column.
 ```xml
 
     <attribute variable_name="name-of-variable" column_name="name-of-column">
-		<property name="type">short</property>
+        <property name="type">short</property>
     </attribute>
 
 ```
