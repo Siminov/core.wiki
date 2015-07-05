@@ -14,7 +14,7 @@
 ```java
 
     try {
-		DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();
+        DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
@@ -34,7 +34,7 @@
 ```objective-c
 
     @try {
-		SICDatabaseDescriptor *databaseDescriptor = [[[Liquor alloc] init] getDatabaseDescriptor];
+        SICDatabaseDescriptor *databaseDescriptor = [[[Liquor alloc] init] getDatabaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
@@ -55,7 +55,7 @@
 
     try 
     {
-		DatabaseDescriptor databaseDescriptor = new Liquor().GetDatabaseDescriptor();
+        DatabaseDescriptor databaseDescriptor = new Liquor().GetDatabaseDescriptor();
     } 
     catch(DatabaseException databaseException) 
     {
