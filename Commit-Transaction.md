@@ -24,15 +24,15 @@ Marks the current transaction as successful. Finally it will End a transaction.
     DatabaseDescriptor databaseDescriptor = beer.getDatabaseDescriptor();
   
     try {
-		Database.beginTransaction(databaseDescriptor);
+        Database.beginTransaction(databaseDescriptor);
   		
-		beer.save();
+        beer.save();
   
-		Database.commitTransaction(databaseDescriptor);
+        Database.commitTransaction(databaseDescriptor);
     } catch(DatabaseException de) {
 		//Log it.
     } finally {
-		Database.endTransaction(databaseDescriptor);
+        Database.endTransaction(databaseDescriptor);
     }
 
 ```
@@ -59,15 +59,15 @@ Marks the current transaction as successful. Finally it will End a transaction.
     SICDatabaseDescriptor databaseDescriptor = [beer getDatabaseDescriptor];
   
     @try {
-		[SICDatabase beginTransaction:databaseDescriptor];
+        [SICDatabase beginTransaction:databaseDescriptor];
   		
-		[beer save];
+        [beer save];
   
-		[SICDatabase commitTransaction:databaseDescriptor];
+        [SICDatabase commitTransaction:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     } @finally {
-		[SICDatabase endTransaction:databaseDescriptor];
+        [SICDatabase endTransaction:databaseDescriptor];
     }
 
 ```
@@ -95,11 +95,11 @@ Marks the current transaction as successful. Finally it will End a transaction.
   
     try 
     {
-		Database.BeginTransaction(databaseDescriptor);
+        Database.BeginTransaction(databaseDescriptor);
   		
-		beer.Save();
+        beer.Save();
   
-		Database.CommitTransaction(databaseDescriptor);
+        Database.CommitTransaction(databaseDescriptor);
     } 
     catch(DatabaseException de) 
     {
@@ -107,7 +107,7 @@ Marks the current transaction as successful. Finally it will End a transaction.
     } 
     finally 
     {
-		Database.EndTransaction(databaseDescriptor);
+        Database.EndTransaction(databaseDescriptor);
     }
 
 ```
