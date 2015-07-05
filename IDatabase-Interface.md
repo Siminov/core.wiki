@@ -95,7 +95,7 @@ _Android Sample: Open Or Create_
 
 ```
 
-**iOS Sample: Open Or Create**
+_iOS Sample: Open Or Create_
 
 
 ```objective-c
@@ -118,7 +118,7 @@ _Android Sample: Open Or Create_
 ```
 
 
-**Windows Sample: Open Or Create**
+_Windows Sample: Open Or Create_
 
 ```c#
 
@@ -147,10 +147,10 @@ _Android Sample: Open Or Create_
 ```
 
 
-###### 2. Close - close()
+##### 2. Close - close()
 Close the existing opened database through Database Descriptor.
 
-**Android Sample: Close**
+_Android Sample: Close_
 
 ```java
 
@@ -172,7 +172,7 @@ Close the existing opened database through Database Descriptor.
 
 ```
 
-**iOS Sample: Close**
+_iOS Sample: Close_
 
 ```objective-c
 
@@ -194,7 +194,7 @@ Close the existing opened database through Database Descriptor.
 
 ```
 
-**Windows Sample: Close**
+_Windows Sample: Close_
 
 
 ```c#
@@ -224,12 +224,12 @@ Close the existing opened database through Database Descriptor.
 ```
 
 
-###### 3. Execute Query - executeQuery(Query)
+##### 3. Execute Query - executeQuery(Query)
 
 Execute a single SQL statement that is NOT a SELECT or any other SQL statement that returns data. It has no
 means to return any data (such as the number of affected rows). Instead, you're encouraged to use insert, update, delete, when possible.
 
-**Android Sample: Execute Query**
+_Android Sample: Execute Query_
 
 ```java
 
@@ -251,7 +251,7 @@ means to return any data (such as the number of affected rows). Instead, you're
 
 ```
 
-**iOS Sample: Execute Query**
+_iOS Sample: Execute Query_
 
 ```objective-c
 
@@ -273,8 +273,7 @@ means to return any data (such as the number of affected rows). Instead, you're
 
 ```
 
-**Windows Sample: Execute Query**
-
+_Windows Sample: Execute Query_
 
 ```c#
 
@@ -302,11 +301,11 @@ means to return any data (such as the number of affected rows). Instead, you're
 
 ```
 
-###### 4. Execute Bind Query - executeBindQuery(Query, Column Values)
+##### 4. Execute Bind Query - executeBindQuery(Query, Column Values)
 
 A pre-compiled statement that can be reused. The statement cannot return multiple rows, but 1x1 result sets are allowed.
 
-**Android Sample: Execute Bind Query**
+_Android Sample: Execute Bind Query_
 
 ```java
 
@@ -327,7 +326,7 @@ A pre-compiled statement that can be reused. The statement cannot return multipl
 
 ```
 
-**iOS Sample: Execute Bind Query**
+_iOS Sample: Execute Bind Query_
 
 
 ```objective-c
@@ -349,8 +348,7 @@ A pre-compiled statement that can be reused. The statement cannot return multipl
 
 ```
 
-**Windows Sample: Execute Bind Query**
-
+_Windows Sample: Execute Bind Query_
 
 ```c#
 	
@@ -378,11 +376,11 @@ A pre-compiled statement that can be reused. The statement cannot return multipl
 ```
 
 
-###### 5. Execute Fetch Query - executeFetchQuery(Query)
+##### 5. Execute Fetch Query - executeFetchQuery(Query)
 
 Query the given table, returning a Cursor over the result set.
 
-**Android Sample: Execute Fetch Query**
+_Android Sample: Execute Fetch Query_
 
 ```java
 
@@ -403,7 +401,7 @@ Query the given table, returning a Cursor over the result set.
 
 ```
 
-**iOS Sample: Execute Fetch Query**
+_iOS Sample: Execute Fetch Query_
 
 ```objective-c
 
@@ -424,7 +422,7 @@ Query the given table, returning a Cursor over the result set.
 
 ```
 
-**Windows Sample: Execute Fetch Query**
+_Windows Sample: Execute Fetch Query_
 
 ```c#
 	
@@ -452,11 +450,11 @@ Query the given table, returning a Cursor over the result set.
 ```
 
 
-###### 6. Execute Method - executeMethod(Method Name, Parameters)
+##### 6. Execute Method - executeMethod(Method Name, Parameters)
 
 Executes the method on database object.
 
-**Android Sample: Execute Method**
+_Android Sample: Execute Method_
 
 ```java
 
@@ -478,7 +476,7 @@ Executes the method on database object.
 
 ```
 
-**iOS Sample: Execute Method**
+_iOS Sample: Execute Method_
 
 ```objective-c
 
@@ -500,7 +498,7 @@ Executes the method on database object.
 
 ```
 
-**Windows API: Execute Method**
+_Windows API: Execute Method_
 
 ```c#
 
