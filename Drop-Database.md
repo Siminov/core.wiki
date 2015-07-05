@@ -7,7 +7,7 @@ Database class provides API to drop complete database from an application.
 ```java
 
     public class DatabaseHepler {
-		public static void dropDatabase(DatabaseDesriptor) throws DatabaseException;
+        public static void dropDatabase(DatabaseDesriptor) throws DatabaseException;
     }
 
 ```
@@ -19,7 +19,7 @@ Database class provides API to drop complete database from an application.
     DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();
 	
     try {
-		DatabaseHelper.dropDatabase(databaseDescriptor);
+        DatabaseHelper.dropDatabase(databaseDescriptor);
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
@@ -43,7 +43,7 @@ Database class provides API to drop complete database from an application.
     SICDatabaseDescriptor *databaseDescriptor = [[[Liquor alloc] init] getDatabaseDescriptor];
 	
     @try {
-		[SICDatabaseHelper dropDatabase:databaseDescriptor];
+        [SICDatabaseHelper dropDatabase:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
@@ -57,7 +57,7 @@ Database class provides API to drop complete database from an application.
 
     public class DatabaseHepler 
     {
-		static void DropDatabase(DatabaseDesriptor);
+        static void DropDatabase(DatabaseDesriptor);
     }
 
 ```
@@ -71,7 +71,7 @@ Database class provides API to drop complete database from an application.
 	
     try 
     {
-		DatabaseHelper.DropDatabase(databaseDescriptor);
+        DatabaseHelper.DropDatabase(databaseDescriptor);
     } 
     catch(DatabaseException databaseException) 
     {
