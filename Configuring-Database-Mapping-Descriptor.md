@@ -95,49 +95,49 @@ Database Mapping Descriptor is one which does ORM, it maps your model class to r
 
 ```xml
 
-        <!-- Android Sample: DatabaseMappingDescriptor.si.xml -->
+                   <!-- Android Sample: DatabaseMappingDescriptor.si.xml -->
 
     <database-mapping-descriptor>
 
-	<entity table_name="LIQUOR" class_name="siminov.core.sample.model.Liquor">
+        <entity table_name="LIQUOR" class_name="siminov.core.sample.model.Liquor">
 		
-		<attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
-			<property name="type">java.lang.String</property>
-			<property name="primary_key">true</property>
-			<property name="not_null">true</property>
-			<property name="unique">true</property>
-		</attribute>		
+            <attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
+                <property name="type">java.lang.String</property>
+                <property name="primary_key">true</property>
+                <property name="not_null">true</property>
+                <property name="unique">true</property>
+            </attribute>		
 
-		<attribute variable_name="description" column_name="DESCRIPTION">
-			<property name="type">java.lang.String</property>
-		</attribute>
+            <attribute variable_name="description" column_name="DESCRIPTION">
+                <property name="type">java.lang.String</property>
+            </attribute>
 
-		<attribute variable_name="history" column_name="HISTORY">
-			<property name="type">java.lang.String</property>
-		</attribute>
+            <attribute variable_name="history" column_name="HISTORY">
+                <property name="type">java.lang.String</property>
+            </attribute>
 
-		<attribute variable_name="link" column_name="LINK">
-			<property name="type">java.lang.String</property>
-			<property name="default">www.wikipedia.org</property>
-		</attribute>
+            <attribute variable_name="link" column_name="LINK">
+                <property name="type">java.lang.String</property>
+                <property name="default">www.wikipedia.org</property>
+            </attribute>
 
-		<attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
-			<property name="type">java.lang.String</property>
-		</attribute>
+            <attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
+                <property name="type">java.lang.String</property>
+            </attribute>
 
-		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-			<attribute>HISTORY</attribute>
-		</index>
+            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+                <attribute>HISTORY</attribute>
+            </index>
 
-		<relationships>
+            <relationships>
 
-		    <one-to-many refer="liquorBrands" refer_to="siminov.core.sample.model.LiquorBrand" on_update="cascade" on_delete="cascade">
-				<property name="load">true</property>
-			</one-to-many>		
+                <one-to-many refer="liquorBrands" refer_to="siminov.core.sample.model.LiquorBrand" on_update="cascade" on_delete="cascade">
+                    <property name="load">true</property>
+                </one-to-many>		
 		    
-		</relationships>
+            </relationships>
 											
-	</entity>
+        </entity>
 
     </database-mapping-descriptor>		
 			
@@ -146,49 +146,49 @@ Database Mapping Descriptor is one which does ORM, it maps your model class to r
 
 ```xml
 
-        <!-- iOS Sample: DatabaseMappingDescriptor.si.xml -->
+                <!-- iOS Sample: DatabaseMappingDescriptor.si.xml -->
 
     <database-mapping-descriptor>
 
-	<entity table_name="LIQUOR" class_name="Liquor">
+        <entity table_name="LIQUOR" class_name="Liquor">
 		
-		<attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
-			<property name="type">NSString</property>
-			<property name="primary_key">true</property>
-			<property name="not_null">true</property>
-			<property name="unique">true</property>
-		</attribute>		
+            <attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
+                <property name="type">NSString</property>
+                <property name="primary_key">true</property>
+                <property name="not_null">true</property>
+                <property name="unique">true</property>
+            </attribute>		
 
-		<attribute variable_name="description" column_name="DESCRIPTION">
-			<property name="type">NSString</property>
-		</attribute>
+            <attribute variable_name="description" column_name="DESCRIPTION">
+                <property name="type">NSString</property>
+            </attribute>
 
-		<attribute variable_name="history" column_name="HISTORY">
-			<property name="type">NSString</property>
-		</attribute>
+            <attribute variable_name="history" column_name="HISTORY">
+                <property name="type">NSString</property>
+            </attribute>
 
-		<attribute variable_name="link" column_name="LINK">
-			<property name="type">NSString</property>
-			<property name="default">www.wikipedia.org</property>
-		</attribute>
+            <attribute variable_name="link" column_name="LINK">
+                <property name="type">NSString</property>
+                <property name="default">www.wikipedia.org</property>
+            </attribute>
 
-		<attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
-			<property name="type">NSString</property>
-		</attribute>
+            <attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
+                <property name="type">NSString</property>
+            </attribute>
 
-		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-			<attribute>HISTORY</attribute>
-		</index>
+            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+                <attribute>HISTORY</attribute>
+            </index>
 
-		<relationships>
+            <relationships>
 
-		    <one-to-many refer="liquorBrands" refer_to="LiquorBrand" on_update="cascade" on_delete="cascade">
-				<property name="load">true</property>
-			</one-to-many>		
+                <one-to-many refer="liquorBrands" refer_to="LiquorBrand" on_update="cascade" on_delete="cascade">
+                    <property name="load">true</property>
+                </one-to-many>		
 		    
-		</relationships>
+            </relationships>
 											
-	</entity>
+        </entity>
 
     </database-mapping-descriptor>		
 			
@@ -197,49 +197,49 @@ Database Mapping Descriptor is one which does ORM, it maps your model class to r
 
 ```xml
 
-        <!-- Windows Sample: DatabaseMappingDescriptor.si.xml -->
+                   <!-- Windows Sample: DatabaseMappingDescriptor.si.xml -->
 
     <database-mapping-descriptor>
 
-	<entity table_name="LIQUOR" class_name="Siminov.Core.Sample.Model.Liquor">
+        <entity table_name="LIQUOR" class_name="Siminov.Core.Sample.Model.Liquor">
 		
-		<attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
-			<property name="type">System.String</property>
-			<property name="primary_key">true</property>
-			<property name="not_null">true</property>
-			<property name="unique">true</property>
-		</attribute>		
+            <attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
+                <property name="type">System.String</property>
+                <property name="primary_key">true</property>
+                <property name="not_null">true</property>
+                <property name="unique">true</property>
+            </attribute>		
 
-		<attribute variable_name="description" column_name="DESCRIPTION">
-			<property name="type">System.String</property>
-		</attribute>
+            <attribute variable_name="description" column_name="DESCRIPTION">
+                <property name="type">System.String</property>
+            </attribute>
 
-		<attribute variable_name="history" column_name="HISTORY">
-			<property name="type">System.String</property>
-		</attribute>
+            <attribute variable_name="history" column_name="HISTORY">
+                <property name="type">System.String</property>
+            </attribute>
 
-		<attribute variable_name="link" column_name="LINK">
-			<property name="type">System.String</property>
-			<property name="default">www.wikipedia.org</property>
-		</attribute>
+            <attribute variable_name="link" column_name="LINK">
+                <property name="type">System.String</property>
+                <property name="default">www.wikipedia.org</property>
+            </attribute>
 
-		<attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
-			<property name="type">System.String</property>
-		</attribute>
+            <attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
+                <property name="type">System.String</property>
+            </attribute>
 
-		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-			<attribute>HISTORY</attribute>
-		</index>
+            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+                <attribute>HISTORY</attribute>
+            </index>
 
-		<relationships>
+            <relationships>
 
-		    <one-to-many refer="liquorBrands" refer_to="Siminov.Core.Sample.Model.LiquorBrand" on_update="cascade" on_delete="cascade">
-				<property name="load">true</property>
-			</one-to-many>		
+                <one-to-many refer="liquorBrands" refer_to="Siminov.Core.Sample.Model.LiquorBrand" on_update="cascade" on_delete="cascade">
+                    <property name="load">true</property>
+                </one-to-many>		
 		    
-		</relationships>
+            </relationships>
 											
-	</entity>
+        </entity>
 
     </database-mapping-descriptor>		
 			
