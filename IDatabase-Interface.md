@@ -70,7 +70,7 @@ Exposes methods to deal with actual database object. It has methods to open, cre
 ```
 
 
-###### 1. Open Or Create - openOrCreate(Path)
+##### 1. Open Or Create - openOrCreate(Path)
 Open/Create the database through Database Descriptor. By default add **CREATE_IF_NECESSARY** flag so that if database does not exist it will create.
 
 **Android Sample: Open Or Create**
