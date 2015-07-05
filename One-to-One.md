@@ -10,17 +10,17 @@ One-To-One relationship is in which each row in one database table is linked to 
 
     <database-mapping-descriptor>
 
-	<entity table_name="name-of-table" class_name="full-class-path-of-model-class">
+        <entity table_name="name-of-table" class_name="full-class-path-of-model-class">
 
-		<relationships>
+            <relationships>
 			
-			<one-to-one refer="name-of-variable" refer_to="full-class-path-of-refer-variable" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
-				<property name="load">true/false</property>
-			</one-to-one>		
+                <one-to-one refer="name-of-variable" refer_to="full-class-path-of-refer-variable" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+                    <property name="load">true/false</property>
+                </one-to-one>		
 		    		
-		</relationships>		
+            </relationships>		
 
-	</entity>
+        </entity>
 
     </database-mapping-descriptor>		
 
