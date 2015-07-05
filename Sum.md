@@ -16,23 +16,23 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 
     public interface ISum {
 
-	public ISumClause where(String column);
+        public ISumClause where(String column);
 	
-	public ISum whereClause(String whereClause);
+        public ISum whereClause(String whereClause);
 	
-	public ISumClause and(String column);
+        public ISumClause and(String column);
 	
-	public ISumClause or(String column);
+        public ISumClause or(String column);
 
-	public ISum groupBy(String...columns);
+        public ISum groupBy(String...columns);
 	
-	public ISumClause having(String column);
+        public ISumClause having(String column);
 
-	public ISum havingClause(String havingClause);
+        public ISum havingClause(String havingClause);
 	
-	public ISum column(String column);
+        public ISum column(String column);
 	
-	public Object execute() throws DatabaseException;
+        public Object execute() throws DatabaseException;
 
     }
 
@@ -44,23 +44,23 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 
     public interface ISumClause {
 
-	public ISum equalTo(String value);
+        public ISum equalTo(String value);
 
-	public ISum notEqualTo(String value);
+        public ISum notEqualTo(String value);
 	
-	public ISum greaterThan(String value);
+        public ISum greaterThan(String value);
 	
-	public ISum greaterThanEqual(String value);
+        public ISum greaterThanEqual(String value);
 	
-	public ISum lessThan(String value);
+        public ISum lessThan(String value);
 	
-	public ISum lessThanEqual(String value);
+        public ISum lessThanEqual(String value);
 	
-	public ISum between(String start, String end);
+        public ISum between(String start, String end);
 	
-	public ISum like(String like);
+        public ISum like(String like);
 	
-	public ISum in(String...values);
+        public ISum in(String...values);
 
     }
 
@@ -74,11 +74,7 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
     int sum = 0;
 	
     try {
-		sum = new Liquor().sum()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-
+        sum = new Liquor().sum().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -157,11 +153,7 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
     double sum = 0;
 	
     @try {
-		sum = [[[[[[[Liquor alloc] init] sum]
-					column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]]
-					where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
-					execute];
-
+        sum = [[[[[[[Liquor alloc] init] sum] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -183,23 +175,23 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
     public interface ISum 
     {
 
-	ISumClause Where(String column);
+        ISumClause Where(String column);
 	
-	ISum WhereClause(String whereClause);
+        ISum WhereClause(String whereClause);
 	
-	ISumClause And(String column);
+        ISumClause And(String column);
 	
-	ISumClause Or(String column);
+        ISumClause Or(String column);
 
-	ISum GroupBy(String[] columns);
+        ISum GroupBy(String[] columns);
 	
-	ISumClause Having(String column);
+        ISumClause Having(String column);
 
-	ISum HavingClause(String havingClause);
+        ISum HavingClause(String havingClause);
 	
-	ISum Column(String column);
+        ISum Column(String column);
 	
-	double Execute();
+        double Execute();
 
     }
 
@@ -212,23 +204,23 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
     public interface ISumClause 
     {
 
-	ISum EqualTo(String value);
+        ISum EqualTo(String value);
 
-	ISum NotEqualTo(String value);
+        ISum NotEqualTo(String value);
 	
-	ISum GreaterThan(String value);
+        ISum GreaterThan(String value);
 	
-	ISum GreaterThanEqual(String value);
+        ISum GreaterThanEqual(String value);
 	
-	ISum LessThan(String value);
+        ISum LessThan(String value);
 	
-	ISum LessThanEqual(String value);
+        ISum LessThanEqual(String value);
 	
-	ISum Between(String start, String end);
+        ISum Between(String start, String end);
 	
-	ISum Like(String like);
+        ISum Like(String like);
 	
-	ISum In(String[] values);
+        ISum In(String[] values);
 
     }
 
@@ -242,11 +234,7 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 	
     try 
     {
-		sum = new Liquor().Sum()
-					.Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
-					.Execute();
-
+        sum = new Liquor().Sum().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
     } 
     catch(DatabaseException de) 
     {
