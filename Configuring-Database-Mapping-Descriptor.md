@@ -2,7 +2,7 @@ Database Mapping Descriptor is one which does ORM, it maps your model class to r
 
 ```xml
 
-      <!-- Design Of DatabaseMappingDescriptor.si.xml -->
+                   <!-- Design Of DatabaseMappingDescriptor.si.xml -->
 
     <database-mapping-descriptor>
 
