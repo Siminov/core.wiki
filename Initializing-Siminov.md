@@ -11,19 +11,19 @@ There are two ways to initialize Core on Android.
 
     public class ApplicationSiminov extends Application {
 
-	public void onCreate() { 
-		super.onCreate();
+        public void onCreate() { 
+            super.onCreate();
 
-		initializeSiminov();
-	}
+            initializeSiminov();
+        }
 	
-	private void initializeSiminov() {
+        private void initializeSiminov() {
 		
-                IInitializer initializer = siminov.core.Siminov.initialize();
-                initializer.addParameter(this);
+            IInitializer initializer = siminov.core.Siminov.initialize();
+            initializer.addParameter(this);
 
-                initializer.start();
-	}
+            initializer.start();
+        }
     }
 
 ```
@@ -39,16 +39,16 @@ There are two ways to initialize Core on Android.
 
     public class HomeActivity extends Activity {
 	
-	public void onCreate(Bundle savedInstanceState) {
-		initializeSiminov();
-	}
+        public void onCreate(Bundle savedInstanceState) {
+            initializeSiminov();
+        }
 
-	private void initializeSiminov() {
-                IInitializer initializer = siminov.core.Siminov.initialize();
-                initializer.addParameter(getApplicationContext());
+        private void initializeSiminov() {
+            IInitializer initializer = siminov.core.Siminov.initialize();
+            initializer.addParameter(getApplicationContext());
 
-                initializer.start();
-	}
+            initializer.start();
+        }
     }
 
 ```
@@ -127,9 +127,9 @@ _siminov.core.Siminov.initialize()_ API returns IInitializer interface implement
 
     public interface IInitializer {
 
-	public void addParameter(Object object);
+        public void addParameter(Object object);
 	
-	public void start();
+        public void start();
 	
     }
 
@@ -162,9 +162,9 @@ _Siminov.Core.Siminov.Initialize()_ API returns IInitializer interface implement
     public interface IInitializer 
     {
 
-	void AddParameter(Object object);
+        void AddParameter(Object object);
 	
-	void Start();
+        void Start();
 	
     }
 
@@ -193,47 +193,47 @@ Any resource created by siminov framework is places in resource layer of siminov
     public final class ResourceManager {
         public static ResourceManager getInstance();
 	
-	public Context getApplicationContext();
+        public Context getApplicationContext();
 	
-	public void setApplicationContext(final Context context);
+        public void setApplicationContext(final Context context);
 	
-	public ApplicationDescriptor getApplicationDescriptor();
+        public ApplicationDescriptor getApplicationDescriptor();
 	
-	public void setApplicationDescriptor(final ApplicationDescriptor applicationDescriptor);
+        public void setApplicationDescriptor(final ApplicationDescriptor applicationDescriptor);
 	
-	public Iterator<String> getDatabaseDescriptorPaths();
+        public Iterator<String> getDatabaseDescriptorPaths();
 	
-	public DatabaseDescriptor getDatabaseDescriptorBasedOnPath(final String databaseDescriptorPath);
+        public DatabaseDescriptor getDatabaseDescriptorBasedOnPath(final String databaseDescriptorPath);
 	
-	public DatabaseDescriptor getDatabaseDescriptorBasedOnName(final String databaseDescriptorName);
+        public DatabaseDescriptor getDatabaseDescriptorBasedOnName(final String databaseDescriptorName);
 	
-	public Iterator<DatabaseDescriptor> getDatabaseDescriptors();
+        public Iterator<DatabaseDescriptor> getDatabaseDescriptors();
 	
-	public DatabaseDescriptor getDatabaseDescriptorBasedOnClassName(final String className);
+        public DatabaseDescriptor getDatabaseDescriptorBasedOnClassName(final String className);
 	
-	public String getDatabaseDescriptorNameBasedOnClassName(final String className);
+        public String getDatabaseDescriptorNameBasedOnClassName(final String className);
 	
-	public DatabaseDescriptor getDatabaseDescriptorBasedOnTableName(final String tableName);
+        public DatabaseDescriptor getDatabaseDescriptorBasedOnTableName(final String tableName);
 	
-	public String getDatabaseDescriptorNameBasedOnTableName(final String tableName);
+        public String getDatabaseDescriptorNameBasedOnTableName(final String tableName);
 	
-	public DatabaseMappingDescriptor getDatabaseMappingDescriptorBasedOnClassName(final String className);
+        public DatabaseMappingDescriptor getDatabaseMappingDescriptorBasedOnClassName(final String className);
 	
-	public DatabaseMappingDescriptor getDatabaseMappingDescriptorBasedOnTableName(final String tableName);
+        public DatabaseMappingDescriptor getDatabaseMappingDescriptorBasedOnTableName(final String tableName);
 	
-	public Iterator<DatabaseMappingDescriptor> getDatabaseMappingDescriptors();
+        public Iterator<DatabaseMappingDescriptor> getDatabaseMappingDescriptors();
 	
-	public DatabaseMappingDescriptor requiredDatabaseMappingDescriptorBasedOnClassName(final String className);
+        public DatabaseMappingDescriptor requiredDatabaseMappingDescriptorBasedOnClassName(final String className);
 	
-	public DatabaseBundle getDatabaseBundle(final String databaseName);
+        public DatabaseBundle getDatabaseBundle(final String databaseName);
 	
-	public Iterator<DatabaseBundle> getDatabaseBundles();
+        public Iterator<DatabaseBundle> getDatabaseBundles();
 	
-	public void removeDatabaseBundle(final String databaseDescriptorName);
+        public void removeDatabaseBundle(final String databaseDescriptorName);
 	
-	public ISiminovEvents getSiminovEventHandler();
+        public ISiminovEvents getSiminovEventHandler();
 	
-	public IDatabaseEvents getDatabaseEventHandler();
+        public IDatabaseEvents getDatabaseEventHandler();
     }
 ```
 
@@ -297,43 +297,43 @@ Any resource created by siminov framework is places in resource layer of siminov
 
         static ResourceManager GetInstance();
 	
-	ApplicationDescriptor GetApplicationDescriptor();
+        ApplicationDescriptor GetApplicationDescriptor();
 	
-	void SetApplicationDescriptor(ApplicationDescriptor applicationDescriptor);
+        void SetApplicationDescriptor(ApplicationDescriptor applicationDescriptor);
 	
-	IEnumerator<String> GetDatabaseDescriptorPaths();
+        IEnumerator<String> GetDatabaseDescriptorPaths();
 	
-	DatabaseDescriptor GetDatabaseDescriptorBasedOnPath(String databaseDescriptorPath);
+        DatabaseDescriptor GetDatabaseDescriptorBasedOnPath(String databaseDescriptorPath);
 	
-	DatabaseDescriptor GetDatabaseDescriptorBasedOnName(String databaseDescriptorName);
+        DatabaseDescriptor GetDatabaseDescriptorBasedOnName(String databaseDescriptorName);
 	
-	IEnumerator<DatabaseDescriptor> GetDatabaseDescriptors();
+        IEnumerator<DatabaseDescriptor> GetDatabaseDescriptors();
 	
-	DatabaseDescriptor GetDatabaseDescriptorBasedOnClassName(String className);
+        DatabaseDescriptor GetDatabaseDescriptorBasedOnClassName(String className);
 	
-	String GetDatabaseDescriptorNameBasedOnClassName(String className);
+        String GetDatabaseDescriptorNameBasedOnClassName(String className);
 	
-	DatabaseDescriptor GetDatabaseDescriptorBasedOnTableName(String tableName);
+        DatabaseDescriptor GetDatabaseDescriptorBasedOnTableName(String tableName);
 	
-	String GetDatabaseDescriptorNameBasedOnTableName(String tableName);
+        String GetDatabaseDescriptorNameBasedOnTableName(String tableName);
 	
-	DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnClassName(String className);
+        DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnClassName(String className);
 	
-	DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnTableName(String tableName);
+        DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnTableName(String tableName);
 	
-	IEnumerator<DatabaseMappingDescriptor> GetDatabaseMappingDescriptors();
+        IEnumerator<DatabaseMappingDescriptor> GetDatabaseMappingDescriptors();
 	
-	DatabaseMappingDescriptor RequiredDatabaseMappingDescriptorBasedOnClassName(String className);
+        DatabaseMappingDescriptor RequiredDatabaseMappingDescriptorBasedOnClassName(String className);
 	
-	DatabaseBundle GetDatabaseBundle(String databaseName);
+        DatabaseBundle GetDatabaseBundle(String databaseName);
 	
-	IEnumerator<DatabaseBundle> GetDatabaseBundles();
+        IEnumerator<DatabaseBundle> GetDatabaseBundles();
 	
-	void RemoveDatabaseBundle(String databaseDescriptorName);
+        void RemoveDatabaseBundle(String databaseDescriptorName);
 	
-	ISiminovEvents GetSiminovEventHandler();
+        ISiminovEvents GetSiminovEventHandler();
 	
-	IDatabaseEvents GetDatabaseEventHandler();
+        IDatabaseEvents GetDatabaseEventHandler();
     }
 
 ```
