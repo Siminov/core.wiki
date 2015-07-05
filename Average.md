@@ -17,23 +17,23 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 
     public interface IAverage {
 
-	public IAverageClause where(String column);
+        public IAverageClause where(String column);
 	
-	public IAverage whereClause(String whereClause);
+        public IAverage whereClause(String whereClause);
 	
-	public IAverageClause and(String column);
+        public IAverageClause and(String column);
 	
-	public IAverageClause or(String column);
+        public IAverageClause or(String column);
 
-	public IAverage groupBy(String...columns);
+        public IAverage groupBy(String...columns);
 
-	public IAverageClause having(String column);
+        public IAverageClause having(String column);
 
-	public IAverage havingClause(String havingClause);
+        public IAverage havingClause(String havingClause);
 	
-	public IAverage column(String column);
+        public IAverage column(String column);
 	
-	public Object execute() throws DatabaseException;
+        public Object execute() throws DatabaseException;
 
     }
 
@@ -45,23 +45,23 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 
     public interface IAverageClause {
 
-	public IAverage equalTo(String value);
+        public IAverage equalTo(String value);
 
-	public IAverage notEqualTo(String value);
+        public IAverage notEqualTo(String value);
 	
-	public IAverage greaterThan(String value);
+        public IAverage greaterThan(String value);
 	
-	public IAverage greaterThanEqual(String value);
+        public IAverage greaterThanEqual(String value);
 	
-	public IAverage lessThan(String value);
+        public IAverage lessThan(String value);
 	
-	public IAverage lessThanEqual(String value);
+        public IAverage lessThanEqual(String value);
 	
-	public IAverage between(String start, String end);
+        public IAverage between(String start, String end);
 	
-	public IAverage like(String like);
-	
-	public IAverage in(String...values);
+        public IAverage like(String like);
+
+        public IAverage in(String...values);
 
     }
 
@@ -74,11 +74,7 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
     int average = 0;
 	
     try {
-		average = new Liquor().avg()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-
+        average = new Liquor().avg().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -156,11 +152,7 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
     double average = 0;
 	
     @try {
-		average = [[[[[[[Liquor alloc] init] avg]
-					column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]]
-					where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
-					execute];
-
+        average = [[[[[[[Liquor alloc] init] avg] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -182,23 +174,23 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
     public interface IAverage 
     {
 
-	IAverageClause Where(String column);
-	
-	IAverage WhereClause(String whereClause);
-	
-	IAverageClause And(String column);
-	
-	IAverageClause Or(String column);
+        IAverageClause Where(String column);
 
-	IAverage GroupBy(String[] columns);
-
-	IAverageClause Having(String column);
-
-	IAverage HavingClause(String havingClause);
+        IAverage WhereClause(String whereClause);
 	
-	IAverage Column(String column);
+        IAverageClause And(String column);
 	
-	double Execute();
+        IAverageClause Or(String column);
+
+        IAverage GroupBy(String[] columns);
+
+        IAverageClause Having(String column);
+
+        IAverage HavingClause(String havingClause);
+	
+        IAverage Column(String column);
+	
+        double Execute();
 
     }
 
@@ -211,23 +203,23 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
     public interface IAverageClause 
     {
 
-	IAverage EqualTo(String value);
+        IAverage EqualTo(String value);
 
-	IAverage NotEqualTo(String value);
+        IAverage NotEqualTo(String value);
 	
-	IAverage GreaterThan(String value);
+        IAverage GreaterThan(String value);
 	
-	IAverage GreaterThanEqual(String value);
+        IAverage GreaterThanEqual(String value);
 	
-	IAverage LessThan(String value);
+        IAverage LessThan(String value);
 	
-	IAverage LessThanEqual(String value);
+        IAverage LessThanEqual(String value);
 	
-	IAverage Between(String start, String end);
+        IAverage Between(String start, String end);
 	
-	IAverage Like(String like);
+        IAverage Like(String like);
 	
-	IAverage In(String[] values);
+        IAverage In(String[] values);
  
     }
 
@@ -241,11 +233,7 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 
     try 
     {
-		average = new Liquor().Avg()
-					.Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
-					.Execute();
-
+        average = new Liquor().Avg().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
     } 
     catch(DatabaseException de) 
     {
