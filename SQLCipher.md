@@ -2,7 +2,7 @@ Data Security plays important role when we talk about database. It protect your 
 
 Android SQLite does not provide any protection against your database. There are many third party security implementation's which application developer can use in their application to protect their database.
 
-## Introduction
+#### Introduction
 SQLCipher is an open source extension to SQLite that provides transparent 256-bit AES encryption of database le. SQLCipher has a small footprint and great performance so it's ideal for protecting embedded application databases and is well suited for mobile development.
 
 Core provide implementation for SQLCipher database encryption security. Its easy and secured to use it.
