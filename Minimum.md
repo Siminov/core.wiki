@@ -16,23 +16,23 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 
     public interface IMin {
 
-	public IMinClause where(String column);
+        public IMinClause where(String column);
 	
-	public IMin whereClause(String whereClause);
+        public IMin whereClause(String whereClause);
 	
-	public IMinClause and(String column);
+        public IMinClause and(String column);
 	
-	public IMinClause or(String column);
+        public IMinClause or(String column);
 
-	public IMin groupBy(String...columns);
+        public IMin groupBy(String...columns);
 	
-	public IMinClause having(String column);
+        public IMinClause having(String column);
 
-	public IMin havingClause(String havingClause);
+        public IMin havingClause(String havingClause);
 	
-	public IMin column(String column);
+        public IMin column(String column);
 	
-	public Object execute() throws DatabaseException;
+        public Object execute() throws DatabaseException;
 
     }
 
@@ -44,23 +44,23 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 
     public interface IMinClause {
 
-	public IMin equalTo(String value);
+        public IMin equalTo(String value);
 
-	public IMin notEqualTo(String value);
+        public IMin notEqualTo(String value);
 	
-	public IMin greaterThan(String value);
+        public IMin greaterThan(String value);
 	
-	public IMin greaterThanEqual(String value);
+        public IMin greaterThanEqual(String value);
 	
-	public IMin lessThan(String value);
+        public IMin lessThan(String value);
 	
-	public IMin lessThanEqual(String value);
+        public IMin lessThanEqual(String value);
 	
-	public IMin between(String start, String end);
+        public IMin between(String start, String end);
 	
-	public IMin like(String like);
+        public IMin like(String like);
 	
-	public IMin in(String...values);
+        public IMin in(String...values);
 	
     }
 
@@ -73,11 +73,7 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
     int minimum = 0;
 	
     try {
-		minimum = new Liquor().min()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
+        minimum = new Liquor().min().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -155,11 +151,7 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
     double minimum = 0;
 	
     @try {
-		minimum = [[[[[[[Liquor alloc] init] min]
-					column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]]
-					where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
-					execute];
-		
+        minimum = [[[[[[[Liquor alloc] init] min] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -182,23 +174,23 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
     public interface IMin 
     {
  
-	IMinClause Where(String column);
+        IMinClause Where(String column);
 	
-	IMin WhereClause(String whereClause);
+        IMin WhereClause(String whereClause);
 	
-	IMinClause And(String column);
+        IMinClause And(String column);
 	
-	IMinClause Or(String column);
+        IMinClause Or(String column);
 
-	IMin GroupBy(String[] columns);
+        IMin GroupBy(String[] columns);
 	
-	IMinClause Having(String column);
+        IMinClause Having(String column);
 
-	IMin HavingClause(String havingClause);
+        IMin HavingClause(String havingClause);
 	
-	IMin Column(String column);
+        IMin Column(String column);
 	
-	double Execute();
+        double Execute();
 
     }
 
@@ -211,23 +203,23 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
     public interface IMinClause 
     {
 
-	IMin EqualTo(String value);
+        IMin EqualTo(String value);
 
-	IMin NotEqualTo(String value);
+        IMin NotEqualTo(String value);
 	
-	IMin GreaterThan(String value);
+        IMin GreaterThan(String value);
 	
-	IMin GreaterThanEqual(String value);
+        IMin GreaterThanEqual(String value);
 	
-	IMin LessThan(String value);
+        IMin LessThan(String value);
 	
-	IMin LessThanEqual(String value);
+        IMin LessThanEqual(String value);
 	
-	IMin Between(String start, String end);
+        IMin Between(String start, String end);
 	
-	IMin Like(String like);
+        IMin Like(String like);
 	
-	IMin In(String[] values);
+        IMin In(String[] values);
 	
     }
 
@@ -240,11 +232,7 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 	
     try 
     {
-		minimum = new Liquor().Min()
-					.Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
-					.Execute();
-		
+        minimum = new Liquor().Min().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
     } 
     catch(DatabaseException de) 
     {
