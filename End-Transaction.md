@@ -25,15 +25,15 @@ End the current transaction.
     DatabaseDescriptor databaseDescriptor = beer.getDatabaseDescriptor();
   
     try {
-		Database.beginTransaction(databaseDescriptor);
+        Database.beginTransaction(databaseDescriptor);
   		
-		beer.save();
+        beer.save();
   
-		Database.commitTransaction(databaseDescriptor);
+        Database.commitTransaction(databaseDescriptor);
     } catch(DatabaseException de) {
 		//Log it.
     } finally {
-		Database.endTransaction(databaseDescriptor);
+        Database.endTransaction(databaseDescriptor);
     }
 
 ```
@@ -60,15 +60,15 @@ End the current transaction.
     SICDatabaseDescriptor databaseDescriptor = [beer getDatabaseDescriptor];
   
     @try {
-		[SICDatabase beginTransaction:databaseDescriptor];
+        [SICDatabase beginTransaction:databaseDescriptor];
   		
-		[beer save];
+        [beer save];
   
-		[SICDatabase commitTransaction:databaseDescriptor];
+        [SICDatabase commitTransaction:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     } @finally {
-		[SICDatabase endTransaction:databaseDescriptor];
+        [SICDatabase endTransaction:databaseDescriptor];
     }
 
 ```
@@ -96,11 +96,11 @@ End the current transaction.
   
     try 
     {
-		Database.BeginTransaction(databaseDescriptor);
+        Database.BeginTransaction(databaseDescriptor);
   		
-		beer.Save();
+        beer.Save();
   
-		Database.CommitTransaction(databaseDescriptor);
+        Database.CommitTransaction(databaseDescriptor);
     } 
     catch(DatabaseException de) 
     {
@@ -108,7 +108,7 @@ End the current transaction.
     } 
     finally 
     {
-		Database.EndTransaction(databaseDescriptor);
+        Database.EndTransaction(databaseDescriptor);
     }
 
 ```
