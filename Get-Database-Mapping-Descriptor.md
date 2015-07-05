@@ -12,7 +12,7 @@
 
     DatabaseMappingDescriptor databaseMappingDescriptor = null;
     try {
-		databaseMappingDescriptor = new Liquor().getDatabaseMappingDescriptor();
+        databaseMappingDescriptor = new Liquor().getDatabaseMappingDescriptor();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -33,7 +33,7 @@
 
     SICDatabaseMappingDescriptor *databaseMappingDescriptor = nil;
     @try {
-		databaseMappingDescriptor = [[[Liquor alloc] init] getDatabaseMappingDescriptor];
+        databaseMappingDescriptor = [[[Liquor alloc] init] getDatabaseMappingDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -55,7 +55,7 @@
     DatabaseMappingDescriptor databaseMappingDescriptor = null;
     try 
     {
-		databaseMappingDescriptor = new Liquor().GetDatabaseMappingDescriptor();
+        databaseMappingDescriptor = new Liquor().GetDatabaseMappingDescriptor();
     } 
     catch(DatabaseException de) 
     {
