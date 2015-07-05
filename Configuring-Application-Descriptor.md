@@ -42,30 +42,30 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ```xml
 
-              <!-- Android Sample: ApplicationDescriptor.si.xml -->
+             <!-- Android Sample: ApplicationDescriptor.si.xml -->
     <siminov>
 
-	<property name="name">SIMINOV CORE SAMPLE</property>	
-	<property name="description">Siminov Core Sample Application</property>
-	<property name="version">1.0</property>
+        <property name="name">SIMINOV CORE SAMPLE</property>	
+        <property name="description">Siminov Core Sample Application</property>
+        <property name="version">1.0</property>
 
 	
-	<!-- Database Descriptors -->
-	<database-descriptors>
-		<database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+        <!-- Database Descriptors -->
+        <database-descriptors>
+            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
 	</database-descriptors>
 
 	
-	<!-- Event Handlers -->
-	<event-handlers>
-	    <event-handler>siminov.core.sample.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.core.sample.events.DatabaseEventHandler</event-handler>
+        <!-- Event Handlers -->
+        <event-handlers>
+            <event-handler>siminov.core.sample.events.SiminovEventHandler</event-handler>
+            <event-handler>siminov.core.sample.events.DatabaseEventHandler</event-handler>
 	</event-handlers>
 	
-	<!-- Library Descriptors -->
-	<library-descriptors>
-	 	<library-descriptor>siminov.core.library.sample.resources</library-descriptor>   
-	</library-descriptors>
+        <!-- Library Descriptors -->
+        <library-descriptors>
+            <library-descriptor>siminov.core.library.sample.resources</library-descriptor>   
+        </library-descriptors>
 			
     </siminov>
 
@@ -77,27 +77,27 @@ Application Descriptor is the one who connects application to Siminov Core Frame
               <!-- iOS Sample: ApplicationDescriptor.si.xml -->
     <siminov>
 
-	<property name="name">SIMINOV CORE SAMPLE</property>	
-	<property name="description">Siminov Core Sample Application</property>
-	<property name="version">1.0</property>
+        <property name="name">SIMINOV CORE SAMPLE</property>	
+        <property name="description">Siminov Core Sample Application</property>
+        <property name="version">1.0</property>
 
 	
-	<!-- Database Descriptors -->
-	<database-descriptors>
-		<database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
-	</database-descriptors>
+        <!-- Database Descriptors -->
+        <database-descriptors>
+             <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+        </database-descriptors>
 
 	
-	<!-- Event Handlers -->
-	<event-handlers>
-	    <event-handler>SiminovEventHandler</event-handler>
-	    <event-handler>DatabaseEventHandler</event-handler>
+        <!-- Event Handlers -->
+        <event-handlers>
+            <event-handler>SiminovEventHandler</event-handler>
+            <event-handler>DatabaseEventHandler</event-handler>
 	</event-handlers>
 	
-	<!-- Library Descriptors -->
-	<library-descriptors>
-	 	<library-descriptor>Siminov.Core.Library.Sample.Resources</library-descriptor>   
-	</library-descriptors>
+        <!-- Library Descriptors -->
+        <library-descriptors>
+            <library-descriptor>Siminov.Core.Library.Sample.Resources</library-descriptor>   
+        </library-descriptors>
 			
     </siminov>
 
@@ -109,27 +109,27 @@ Application Descriptor is the one who connects application to Siminov Core Frame
               <!-- Windows Sample: ApplicationDescriptor.si.xml -->
     <siminov>
 
-	<property name="name">SIMINOV CORE SAMPLE</property>	
-	<property name="description">Siminov Core Sample Application</property>
-	<property name="version">1.0</property>
+        <property name="name">SIMINOV CORE SAMPLE</property>	
+        <property name="description">Siminov Core Sample Application</property>
+        <property name="version">1.0</property>
 
 	
-	<!-- Database Descriptors -->
-	<database-descriptors>
-		<database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
-	</database-descriptors>
+        <!-- Database Descriptors -->
+        <database-descriptors>
+            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+        </database-descriptors>
 
 	
-	<!-- Event Handlers -->
-	<event-handlers>
-	    <event-handler>Siminov.Core.Sample.Events.SiminovEventHandler</event-handler>
-	    <event-handler>Siminov.Core.Sample.Events.DatabaseEventHandler</event-handler>
+        <!-- Event Handlers -->
+        <event-handlers>
+            <event-handler>Siminov.Core.Sample.Events.SiminovEventHandler</event-handler>
+            <event-handler>Siminov.Core.Sample.Events.DatabaseEventHandler</event-handler>
 	</event-handlers>
 	
-	<!-- Library Descriptors -->
-	<library-descriptors>
-	 	<library-descriptor>Siminov.Core.Library.Sample.Resources</library-descriptor>   
-	</library-descriptors>
+        <!-- Library Descriptors -->
+        <library-descriptors>
+            <library-descriptor>Siminov.Core.Library.Sample.Resources</library-descriptor>   
+        </library-descriptors>
 			
     </siminov>
 
