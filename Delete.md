@@ -16,15 +16,15 @@ Database class provides following API's to delete tuples from table.
 
     public interface IDelete {
 
-	public IDeleteClause where(String column);
+        public IDeleteClause where(String column);
 	
-	public IDelete whereClause(String whereClause); 
+        public IDelete whereClause(String whereClause); 
 
-	public IDeleteClause and(String column);
+        public IDeleteClause and(String column);
 	
-	public IDeleteClause or(String column);
+        public IDeleteClause or(String column);
 
-	public Object execute() throws DatabaseException;
+        public Object execute() throws DatabaseException;
 
     }
 
@@ -36,23 +36,23 @@ Database class provides following API's to delete tuples from table.
 
     public interface IDeleteClause {
 
-	public IDelete equalTo(String value);
+        public IDelete equalTo(String value);
 
-	public IDelete notEqualTo(String value);
+        public IDelete notEqualTo(String value);
 	
-	public IDelete greaterThan(String value);
+        public IDelete greaterThan(String value);
 	
-	public IDelete greaterThanEqual(String value);
+        public IDelete greaterThanEqual(String value);
 	
-	public IDelete lessThan(String value);
+        public IDelete lessThan(String value);
 	
-	public IDelete lessThanEqual(String value);
+        public IDelete lessThanEqual(String value);
 	
-	public IDelete between(String start, String end);
+        public IDelete between(String start, String end);
 	
-	public IDelete like(String like);
+        public IDelete like(String like);
 	
-	public IDelete in(String...values);
+        public IDelete in(String...values);
 
     }
 
@@ -148,15 +148,15 @@ Database class provides following API's to delete tuples from table.
     public interface IDelete 
     {
 
-	IDeleteClause Where(String column);
+        IDeleteClause Where(String column);
 	
-	IDelete WhereClause(String whereClause); 
+        IDelete WhereClause(String whereClause); 
 
-	IDeleteClause And(String column);
+        IDeleteClause And(String column);
 	
-	IDeleteClause Or(String column);
+        IDeleteClause Or(String column);
 
-	void Execute();
+        void Execute();
 
     }
 ```
@@ -168,23 +168,23 @@ Database class provides following API's to delete tuples from table.
     public interface IDeleteClause 
     {
 
-	IDelete EqualTo(String value);
+        IDelete EqualTo(String value);
 
-	IDelete NotEqualTo(String value);
+        IDelete NotEqualTo(String value);
 	
-	IDelete GreaterThan(String value);
+        IDelete GreaterThan(String value);
 	
-	IDelete GreaterThanEqual(String value);
+        IDelete GreaterThanEqual(String value);
 	
-	IDelete LessThan(String value);
+        IDelete LessThan(String value);
 	
-	IDelete LessThanEqual(String value);
+        IDelete LessThanEqual(String value);
 	
-	IDelete Between(String start, String end);
+        IDelete Between(String start, String end);
 	
-	IDelete Like(String like);
+        IDelete Like(String like);
 	
-	IDelete In(String[] values);
+        IDelete In(String[] values);
 
     }
 
