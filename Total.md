@@ -16,23 +16,23 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 
     public interface ITotal {
 
-	public ITotalClause where(String column);
+        public ITotalClause where(String column);
 	
-	public ITotal whereClause(String whereClause);
+        public ITotal whereClause(String whereClause);
 	
-	public ITotalClause and(String column);
+        public ITotalClause and(String column);
 	
-	public ITotalClause or(String column);
+        public ITotalClause or(String column);
 
-	public ITotal groupBy(String...columns);
+        public ITotal groupBy(String...columns);
 	
-	public ITotalClause having(String column);
+        public ITotalClause having(String column);
 
-	public ITotal havingClause(String havingClause);
+        public ITotal havingClause(String havingClause);
 	
-	public ITotal column(String column);
+        public ITotal column(String column);
 	
-	public Object execute() throws DatabaseException;
+        public Object execute() throws DatabaseException;
 	
     }
 
@@ -44,23 +44,23 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 
     public interface ITotalClause {
 
-	public ITotal equalTo(String value);
+        public ITotal equalTo(String value);
 
-	public ITotal notEqualTo(String value);
+        public ITotal notEqualTo(String value);
 	
-	public ITotal greaterThan(String value);
+        public ITotal greaterThan(String value);
 	
-	public ITotal greaterThanEqual(String value);
+        public ITotal greaterThanEqual(String value);
 	
-	public ITotal lessThan(String value);
+        public ITotal lessThan(String value);
 	
-	public ITotal lessThanEqual(String value);
+        public ITotal lessThanEqual(String value);
 	
-	public ITotal between(String start, String end);
+        public ITotal between(String start, String end);
 	
-	public ITotal like(String like);
+        public ITotal like(String like);
 	
-	public ITotal in(String...values);
+        public ITotal in(String...values);
 	
     }
 
@@ -73,11 +73,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
     int total = 0;
 	
     try {
-		total = new Liquor().total()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
+        total = new Liquor().total().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -157,11 +153,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
     double total = 0;
 	
     @try {
-		total = [[[[[[[Liquor alloc] init] total]
-					column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]]
-					where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
-					execute];
-		
+        total = [[[[[[[Liquor alloc] init] total] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -183,23 +175,23 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
     public interface ITotal 
     {
 
-	ITotalClause Where(String column);
+        ITotalClause Where(String column);
 	
-	ITotal WhereClause(String whereClause);
+        ITotal WhereClause(String whereClause);
 	
-	ITotalClause And(String column);
+        ITotalClause And(String column);
 	
-	ITotalClause Or(String column);
+        ITotalClause Or(String column);
 
-	ITotal GroupBy(String[] columns);
+        ITotal GroupBy(String[] columns);
 	
-	ITotalClause Having(String column);
+        ITotalClause Having(String column);
 
-	ITotal HavingClause(String havingClause);
+        ITotal HavingClause(String havingClause);
 	
-	ITotal Column(String column);
+        ITotal Column(String column);
 	
-	double Execute();
+        double Execute();
 	
     }
 
@@ -212,23 +204,23 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
     public interface ITotalClause 
     {
 
-	ITotal EqualTo(String value);
+        ITotal EqualTo(String value);
 
-	ITotal NotEqualTo(String value);
+        ITotal NotEqualTo(String value);
 	
-	ITotal GreaterThan(String value);
+        ITotal GreaterThan(String value);
 	
-	ITotal GreaterThanEqual(String value);
+        ITotal GreaterThanEqual(String value);
 	
-	ITotal LessThan(String value);
+        ITotal LessThan(String value);
 	
-	ITotal LessThanEqual(String value);
+        ITotal LessThanEqual(String value);
 	
-	ITotal Between(String start, String end);
+        ITotal Between(String start, String end);
 	
-	ITotal Like(String like);
+        ITotal Like(String like);
 	
-	ITotal In(String[] values);
+        ITotal In(String[] values);
 	
     }
 
@@ -242,11 +234,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 	
     try 
     {
-		total = new Liquor().Total()
-					.Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
-					.Execute();
-		
+        total = new Liquor().Total().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
     } 
     catch(DatabaseException de) 
     {
