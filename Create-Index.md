@@ -8,13 +8,13 @@ Define index structure using DatabaseMappingDescriptor.si.xml file
 
     <database-mapping-descriptor>
 
-	<entity table_name="LIQUOR" class_name="siminov.core.sample.model.Liquor">
+        <entity table_name="LIQUOR" class_name="siminov.core.sample.model.Liquor">
 
-		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-			<column>HISTORY</column>
-		</index>
+            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+                <column>HISTORY</column>
+            </index>
 									
-	</entity>
+        </entity>
 
     </database-mapping-descriptor>			
 
@@ -26,13 +26,13 @@ Define index structure using DatabaseMappingDescriptor.si.xml file
 
     <database-mapping-descriptor>
 
-	<entity table_name="LIQUOR" class_name="Liquor">
+        <entity table_name="LIQUOR" class_name="Liquor">
 
-		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-			<column>HISTORY</column>
-		</index>
+            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+                <column>HISTORY</column>
+            </index>
 									
-	</entity>
+        </entity>
 
     </database-mapping-descriptor>			
 
@@ -44,13 +44,13 @@ Define index structure using DatabaseMappingDescriptor.si.xml file
 
     <database-mapping-descriptor>
 
-	<entity table_name="LIQUOR" class_name="Siminov.Core.Sample.Model.Liquor">
+        <entity table_name="LIQUOR" class_name="Siminov.Core.Sample.Model.Liquor">
 
-		<index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-			<column>HISTORY</column>
-		</index>
+            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
+                <column>HISTORY</column>
+            </index>
 									
-	</entity>
+        </entity>
 
     </database-mapping-descriptor>			
 
