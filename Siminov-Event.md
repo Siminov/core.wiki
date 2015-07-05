@@ -6,11 +6,11 @@ Core provides event handler which automatically gets triggered when any action h
 
     public interface ISiminovEvents {
 
-	public void onFirstTimeSiminovInitialized();
+        public void onFirstTimeSiminovInitialized();
 
-	public void onSiminovInitialized();
+        public void onSiminovInitialized();
 
-	public void onSiminovStopped();
+        public void onSiminovStopped();
     }
 ```
 
@@ -37,11 +37,11 @@ Core provides event handler which automatically gets triggered when any action h
     public interface ISiminovEvents 
     {
 
-	void OnFirstTimeSiminovInitialized();
+        void OnFirstTimeSiminovInitialized();
 
-	void OnSiminovInitialized();
+        void OnSiminovInitialized();
 
-	void OnSiminovStopped();
+        void OnSiminovStopped();
     }
 
 ```
@@ -58,7 +58,7 @@ time, Since it is to be done only once, therefore we will use this API:
 ```java
 
     public void onFirstTimeSiminovInitialized() {
-	new DatabaseUtils().prepareData();
+        new DatabaseUtils().prepareData();
     }
 
 ```
@@ -68,7 +68,7 @@ time, Since it is to be done only once, therefore we will use this API:
 ```objective-c
 
     - (void)onFirstTimeSiminovInitialized {
-	[DatabaseUtils prepareData];
+        [DatabaseUtils prepareData];
     }
 
 ```
@@ -79,7 +79,7 @@ time, Since it is to be done only once, therefore we will use this API:
 
     public void OnFirstTimeSiminovInitialized() 
     {
-	new DatabaseUtils().PrepareData();
+        new DatabaseUtils().PrepareData();
     }
 
 ```
