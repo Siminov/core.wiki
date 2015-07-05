@@ -95,7 +95,7 @@ Open/Create the database through Database Descriptor. By default add **CREATE_IF
 
 ```
 
-** iOS Sample: Open Or Create**
+**iOS Sample: Open Or Create**
 
 
 ```objective-c
@@ -118,7 +118,7 @@ Open/Create the database through Database Descriptor. By default add **CREATE_IF
 ```
 
 
-** Windows Sample: Open Or Create**
+**Windows Sample: Open Or Create**
 
 ```c#
 
