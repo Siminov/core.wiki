@@ -15,17 +15,17 @@ Below are steps to make your application totally secured.
 downloads/).
 
 - Configure SQLCipher in your application. Follow below steps:
- - (a). Copy **sqlcipher.jar**, **guava-r09.jar**, **commons-codec.jar** in your application libs folder.
+- (a). Copy **sqlcipher.jar**, **guava-r09.jar**, **commons-codec.jar** in your application libs folder.
     ***
 
     ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_1.png)
 
     ***
- - (b). Copy jar file in your libs folder.
+- (b). Copy jar file in your libs folder.
     ***
     ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_2.png)
     ***
- - (c). Copy **icudt461.zip** in your application assets folder.
+- (c). Copy **icudt461.zip** in your application assets folder.
     ***
     ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup_3.png)
     ***
