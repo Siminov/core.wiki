@@ -14,7 +14,7 @@
 
     String[] columnNames = null;
     try {
-		columnNames = new Liquor().getColumnNames();
+        columnNames = new Liquor().getColumnNames();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -35,7 +35,7 @@
 
     NSArray *columnNames = nil;
     @try {
-		columnNames = [[[Liquor alloc] init] getColumnNames];
+        columnNames = [[[Liquor alloc] init] getColumnNames];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -58,7 +58,7 @@
     IEnumerator<String> columnNames = null;
     try 
     {
-		columnNames = new Liquor().GetColumnNames();
+        columnNames = new Liquor().GetColumnNames();
     } 
     catch(DatabaseException de) 
     {
