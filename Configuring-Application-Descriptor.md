@@ -5,38 +5,37 @@ Application Descriptor is the one who connects application to Siminov Core Frame
                    <!-- Application Descriptor Design -->
     <siminov>
     
-	<!-- General Application Description Properties -->
+        <!-- General Application Description Properties -->
 	
-		<!-- Mandatory Field -->
-	<property name="name">application_name</property>	
+	    <!-- Mandatory Field -->
+        <property name="name">application_name</property>	
 	
-		<!-- Optional Field -->
-	<property name="description">application_description</property>
+	    <!-- Optional Field -->
+        <property name="description">application_description</property>
 	
-		<!-- Mandatory Field (Default is 0.0) -->
-	<property name="version">application_version</property>
+	    <!-- Mandatory Field (Default is 0.0) -->
+        <property name="version">application_version</property>
 
 
-	<!-- Database Descriptors Used By Application (zero-to-many) -->	
-		<!-- Optional Field's -->
-	<database-descriptors>
-		<database-descriptor>database_descriptor_file_name</database-descriptor>
-	</database-descriptors>
+        <!-- Database Descriptors Used By Application (zero-to-many) -->	
+	    <!-- Optional Field's -->
+        <database-descriptors>
+	    <database-descriptor>database_descriptor_file_name</database-descriptor>
+        </database-descriptors>
 		
 
-	<!-- Library Descriptors Used By Application (zero-to-many) -->
-		<!-- Optional Field's -->
-	<library-descriptors>
-	 	<library-descriptor>library_descriptor_file_name</library-descriptor>   
-	</library-descriptors>
+        <!-- Library Descriptors Used By Application (zero-to-many) -->
+	    <!-- Optional Field's -->
+        <library-descriptors>
+	    <library-descriptor>library_descriptor_file_name</library-descriptor>   
+        </library-descriptors>
 	
-		
-	<!-- Event Handlers Implemented By Application (zero-to-many) -->
-	
-		<!-- Optional Field's -->
-	<event-handlers>
-		<event-handler>event_handler_name(ISiminovHandler/IDatabaseHandler/SICSiminovHandler/SICDatabaseHandler)</event-handler>
-	</event-handlers>
+
+        <!-- Event Handlers Implemented By Application (zero-to-many) -->
+	    <!-- Optional Field's -->
+        <event-handlers>
+	    <event-handler>event_handler_name(ISiminovHandler/IDatabaseHandler/SICSiminovHandler/SICDatabaseHandler)          </event-handler>
+        </event-handlers>
 
     </siminov>
 ```
