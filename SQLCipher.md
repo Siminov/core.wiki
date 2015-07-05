@@ -46,7 +46,7 @@ downloads/).
 >
 > - For any future reference you can download **SIMINOV-CORE-SQLCIPHER-SAMPLE** Application and can check how we have configured application with SQLCipher.
 
-#### Sample: Core SQLCipher Sample Application Structure
+##### Sample: Core SQLCipher Sample Application Structure
 
 ***
 ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup.png)
