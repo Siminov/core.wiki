@@ -17,25 +17,25 @@ Exposes API's to get group concat that returns a string which is the concatenati
     
     public interface IGroupConcat {
 
-	public IGroupConcat delimiter(String delimiter);
+        public IGroupConcat delimiter(String delimiter);
 	
-	public IGroupConcatClause where(String column);
+        public IGroupConcatClause where(String column);
 	
-	public IGroupConcat whereClause(String whereClause);
+        public IGroupConcat whereClause(String whereClause);
 	
-	public IGroupConcatClause and(String column);
+        public IGroupConcatClause and(String column);
 	
-	public IGroupConcatClause or(String column);
+        public IGroupConcatClause or(String column);
 
-	public IGroupConcat groupBy(String...columns);
+        public IGroupConcat groupBy(String...columns);
 	
-	public IGroupConcatClause having(String column);
+        public IGroupConcatClause having(String column);
 
-	public IGroupConcat havingClause(String havingClause);
+        public IGroupConcat havingClause(String havingClause);
 	
-	public IGroupConcat column(String column);
+        public IGroupConcat column(String column);
 	
-	public Object execute() throws DatabaseException;
+        public Object execute() throws DatabaseException;
 
     }
 
@@ -47,23 +47,23 @@ Exposes API's to get group concat that returns a string which is the concatenati
 
     public interface IGroupConcatClause {
 
-	public IGroupConcat equalTo(String value);
+        public IGroupConcat equalTo(String value);
 
-	public IGroupConcat notEqualTo(String value);
+        public IGroupConcat notEqualTo(String value);
 	
-	public IGroupConcat greaterThan(String value);
+        public IGroupConcat greaterThan(String value);
 	
-	public IGroupConcat greaterThanEqual(String value);
+        public IGroupConcat greaterThanEqual(String value);
 	
-	public IGroupConcat lessThan(String value);
+        public IGroupConcat lessThan(String value);
 	
-	public IGroupConcat lessThanEqual(String value);
+        public IGroupConcat lessThanEqual(String value);
 	
-	public IGroupConcat between(String start, String end);
+        public IGroupConcat between(String start, String end);
 	
-	public IGroupConcat like(String like);
+        public IGroupConcat like(String like);
 	
-	public IGroupConcat in(String...values);
+        public IGroupConcat in(String...values);
 
     }
 
@@ -76,11 +76,7 @@ Exposes API's to get group concat that returns a string which is the concatenati
     int groupConcat = 0;
 	
     try {
-		groupConcat = new Liquor().groupConcat()
-						.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-						.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-						.execute();
-						
+        groupConcat = new Liquor().groupConcat().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();				
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -160,11 +156,7 @@ Exposes API's to get group concat that returns a string which is the concatenati
     NSString *groupConcat = 0;
 	
     @try {
-		groupConcat = [[[[[[[Liquor alloc] init] groupConcat]
-						column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]]
-						where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
-						execute];
-						
+        groupConcat = [[[[[[[Liquor alloc] init] groupConcat] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -186,25 +178,25 @@ Exposes API's to get group concat that returns a string which is the concatenati
     public interface IGroupConcat 
     {
 
-	IGroupConcat Delimiter(String delimiter);
+        IGroupConcat Delimiter(String delimiter);
 	
-	IGroupConcatClause Where(String column);
+        IGroupConcatClause Where(String column);
 	
-	IGroupConcat WhereClause(String whereClause);
+        IGroupConcat WhereClause(String whereClause);
 	
-	IGroupConcatClause And(String column);
+        IGroupConcatClause And(String column);
 	
-	IGroupConcatClause Or(String column);
+        IGroupConcatClause Or(String column);
 
-	IGroupConcat GroupBy(String[] columns);
+        IGroupConcat GroupBy(String[] columns);
 	
-	IGroupConcatClause Having(String column);
+        IGroupConcatClause Having(String column);
 
-	IGroupConcat HavingClause(String havingClause);
+        IGroupConcat HavingClause(String havingClause);
 	
-	IGroupConcat Column(String column);
+        IGroupConcat Column(String column);
 	
-	String Execute();
+        String Execute();
 
     }
 
@@ -217,23 +209,23 @@ Exposes API's to get group concat that returns a string which is the concatenati
     public interface IGroupConcatClause 
     {
 
-	IGroupConcat EqualTo(String value);
+        IGroupConcat EqualTo(String value);
 
-	IGroupConcat NotEqualTo(String value);
+        IGroupConcat NotEqualTo(String value);
 	
-	IGroupConcat GreaterThan(String value);
+        IGroupConcat GreaterThan(String value);
 	
-	IGroupConcat GreaterThanEqual(String value);
+        IGroupConcat GreaterThanEqual(String value);
 	
-	IGroupConcat LessThan(String value);
+        IGroupConcat LessThan(String value);
 	
-	IGroupConcat LessThanEqual(String value);
+        IGroupConcat LessThanEqual(String value);
 	
-	IGroupConcat Between(String start, String end);
+        IGroupConcat Between(String start, String end);
 	
-	IGroupConcat Like(String like);
+        IGroupConcat Like(String like);
 	
-	IGroupConcat In(String[] values);
+        IGroupConcat In(String[] values);
 
     }
 
@@ -247,11 +239,7 @@ Exposes API's to get group concat that returns a string which is the concatenati
 	
     try 
     {
-		groupConcat = new Liquor().GroupConcat()
-						.Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-						.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
-						.Execute();
-						
+        groupConcat = new Liquor().GroupConcat().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();				
     } 
     catch(DatabaseException de) 
     {
