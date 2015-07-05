@@ -51,3 +51,27 @@ downloads/).
 ***
 ![] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_sqlcipher_application_setup.png)
 ***
+
+
+## iOS Setup: SQLCipher
+
+- Download the **sqlcipher-db-impl** library code using Git from [Builds](https://www.siminov.com/build.html).
+- Extract build folder inside the library.
+- Right click your iOS project in Xcode and choose ‘Add Files to App’. Select **include** folder from the build folder and check all options except **'Create groups'**. 
+- Expand Link Binary With Libraries, and add **libsqlcipher-db-impl.a** library.
+- Configure Build Settings
+- Select Build Settings in app’s main target. Enter **"$(SRCROOT)/include"** in Header Search Paths.
+- Set Build Active Architecture Only to ‘No’ for iOS app.
+- Add the '-ObjC' flag to the **Other Linker Flags** build setting.
+ 
+
+***
+![] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/sqlcipher_1.png "")
+***
+
+
+- To configure SQLCipher with Siminov add type property as sqlcipher and password attribute in DatabaseDescriptor.si.xml.
+
+*** 
+![] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/sqlcipher_2.png "")
+***
