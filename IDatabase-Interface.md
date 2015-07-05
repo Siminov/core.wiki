@@ -1,7 +1,12 @@
-<b>IDatabse Interface</b>: Exposes methods to deal with actual database object. It has methods to open, create, close, and execute query's.
+## Database Interface
+
+#### Android API: Database Interface
+
+**IDatabase Interface**: Exposes methods to deal with actual database object. It has methods to open, create, close, and execute query's.
 
 ```java
-public interface IDatabase {
+
+    public interface IDatabase {
 
 	public void openOrCreate(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
 
@@ -15,148 +20,158 @@ public interface IDatabase {
 
 	public void executeMethod(final String methodName, final Object parameters) throws DatabaseException;
 
-}
+    }
+
 ```
 
-## 1. Open Or Create - openOrCreate(Path)
-Open/Create the database through Database Descriptor. By default add <b>CREATE_IF_NECESSARY</b> 
-flag so that if database does not exist it will create.
+###### 1. Open Or Create - openOrCreate(Path)
+Open/Create the database through Database Descriptor. By default add **CREATE_IF_NECESSARY** flag so that if database does not exist it will create.
 
-<b>Example</b>
+**Android Sample: Open Or Create**
 
 ```java
-	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
-	IDatabase database = null;
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
 		
-	try {
+    try {
 		database = Database.createDatabase(databaseDescriptor);
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		//Log It.
-	}
+    }
 
 
-	try {
+    try {
 		database.openOrCreate(databasePath + databaseDescriptor.getDatabaseName());			
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		// Log It.
-	}
+    }
+
 ```
 
-## 2. Close - close()
+###### 2. Close - close()
 Close the existing opened database through Database Descriptor.
 
-<b>Example</b>: 
+**Android Sample: Close**
 
 ```java
-	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
-	IDatabase database = null;
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
 		
-	try {
+    try {
 		database = Database.createDatabase(databaseDescriptor);
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		//Log It.
-	}
+    }
 
 
-	try {
+    try {
 		database.close();
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		// Log It.
-	}
+    }
 
 ```
 
-## 3. Execute Query - executeQuery(Query)
+###### 3. Execute Query - executeQuery(Query)
 
 Execute a single SQL statement that is NOT a SELECT or any other SQL statement that returns data. It has no
 means to return any data (such as the number of affected rows). Instead, you're encouraged to use insert, update, delete, when possible.
 
-<b>Example</b>
+**Example**
 
 ```java
-	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
-	IDatabase database = null;
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
 		
-	try {
+    try {
 		database = Database.createDatabase(databaseDescriptor);
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		//Log It.
-	}
+    }
 
 
-	try {
+    try {
 		database.executeQuery(Query);
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		// Log It.
-	}
+    }
+
 ```
 
-## 4. Execute Bind Query - executeBindQuery(Query, Column Values)
+###### 4. Execute Bind Query - executeBindQuery(Query, Column Values)
 
 A pre-compiled statement that can be reused. The statement cannot return multiple rows, but 1x1 result sets are allowed.
 
-<b>Example</b>
+**Example**
 
 ```java
-	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
-	IDatabase database = null;
-		
-	try {
-		database = Database.createDatabase(databaseDescriptor);
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
 
-	try {
+    DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try {
+		database = Database.createDatabase(databaseDescriptor);
+    } catch(DatabaseException databaseException) {
+		//Log It.
+    }
+
+    try {
 		database.executeBindQuery(Query, Column Values);
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		// Log It.
-	}
+    }
+
 ```
 
-## 5. Execute Fetch Query - executeFetchQuery(Query)
+###### 5. Execute Fetch Query - executeFetchQuery(Query)
 
 Query the given table, returning a Cursor over the result set.
 
-<b>Example</b>
+**Example**
 
 ```java
-	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
-	IDatabase database = null;
-		
-	try {
-		database = Database.createDatabase(databaseDescriptor);
-	} catch(DatabaseException databaseException) {
-		//Log It.
-	}
 
-	try {
+    DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
+		
+    try {
+		database = Database.createDatabase(databaseDescriptor);
+    } catch(DatabaseException databaseException) {
+		//Log It.
+    }
+
+    try {
 		database.executeFetchQuery(Query);
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		// Log It.
-	}
+    }
 
 ```
 
-## 6. Execute Method - executeMethod(Method Name, Parameters)
+###### 6. Execute Method - executeMethod(Method Name, Parameters)
 Executes the method on database object.
 
-<b>Example</b>
+**Example**
 
 ```java
-	DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
-	IDatabase database = null;
+
+    DatabaseDescriptor databaseDescriptor = ResourceManager.getInstance().getDatabaseDescriptorBasedOnName(database-descriptor-name);
+    IDatabase database = null;
 		
-	try {
+    try {
 		database = Database.createDatabase(databaseDescriptor);
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		//Log It.
-	}
+    }
 
 
-	try {
+    try {
 		database.executeMethod(Method Name, Parameters);
-	} catch(DatabaseException databaseException) {
+    } catch(DatabaseException databaseException) {
 		// Log It.
-	}
+    }
+
 ```
