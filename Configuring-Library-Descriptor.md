@@ -2,27 +2,24 @@ Library Descriptor is the one who defines the properties of library.
 
 ```xml
 
-           <!-- Design Of LibraryDescriptor.si.xml -->
+               <!-- Design Of LibraryDescriptor.si.xml -->
 
     <library-descriptor>
 
-    <!-- General Properties Of Library -->
-    
-    <!-- Mandatory Field -->
-	<property name="name">name_of_library</property>
+        <!-- General Properties Of Library -->
+            <!-- Mandatory Field -->
+        <property name="name">name_of_library</property>
 	
-	<!-- Optional Field -->
-	<property name="description">description_of_library</property>
+            <!-- Optional Field -->
+        <property name="description">description_of_library</property>
 
 	
-	
-	<!-- Database Mappings Needed Under This Library Descriptor -->
-	
-	<!-- Optional Field -->
-		<!-- Database Mapping Descriptors -->
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>name_of_database_descriptor.full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
-	</database-mapping-descriptors>
+        <!-- Database Mappings Needed Under This Library Descriptor -->
+            <!-- Optional Field -->
+                <!-- Database Mapping Descriptors -->
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>name_of_database_descriptor.full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
+        </database-mapping-descriptors>
 	 
     </library-descriptor>
 
@@ -31,16 +28,16 @@ Library Descriptor is the one who defines the properties of library.
 
 ```xml
 
-           <!-- Android Sample: LibraryDescriptor.si.xml -->
+                   <!-- Android Sample: LibraryDescriptor.si.xml -->
 
     <library-descriptor>
 
-	<property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
-	<property name="description">Siminov Core Library Sample</property>
+        <property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
+        <property name="description">Siminov Core Library Sample</property>
 
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
-	</database-mapping-descriptors>
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
 	 
     </library-descriptor>
 
@@ -48,16 +45,16 @@ Library Descriptor is the one who defines the properties of library.
 
 ```xml
 
-           <!-- iOS Sample: LibraryDescriptor.si.xml -->
+                  <!-- iOS Sample: LibraryDescriptor.si.xml -->
 
     <library-descriptor>
 
-	<property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
-	<property name="description">Siminov Core Library Sample</property>
+        <property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
+        <property name="description">Siminov Core Library Sample</property>
 
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
-	</database-mapping-descriptors>
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
 	 
     </library-descriptor>
 
@@ -65,16 +62,16 @@ Library Descriptor is the one who defines the properties of library.
 
 ```xml
 
-           <!-- Windows Sample: LibraryDescriptor.si.xml -->
+                  <!-- Windows Sample: LibraryDescriptor.si.xml -->
 
     <library-descriptor>
 
-	<property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
-	<property name="description">Siminov Core Library Sample</property>
+        <property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
+        <property name="description">Siminov Core Library Sample</property>
 
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
-	</database-mapping-descriptors>
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
 	 
     </library-descriptor>
 
