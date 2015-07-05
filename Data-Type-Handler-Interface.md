@@ -6,7 +6,7 @@ Exposes convert API which is responsible to provide column data type based on mo
 
     public interface IDataTypeHandler {
 
-	public String convert(String dataType);
+        public String convert(String dataType);
 	
     }  
 
@@ -31,7 +31,7 @@ Exposes convert API which is responsible to provide column data type based on mo
     public interface IDataTypeHandler 
     {
 
-	String Convert(String dataType);
+        String Convert(String dataType);
 	
     }
 
