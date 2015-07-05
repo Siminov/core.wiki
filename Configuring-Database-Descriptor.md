@@ -2,78 +2,56 @@ Database Descriptor is the one who defines the schema of database.
 
 ```xml
 
-    <!-- Design Of DatabaseDescriptor.si.xml -->
+                       <!-- Design Of DatabaseDescriptor.si.xml -->
 
     <database-descriptor>
 
-    <!-- General Database Descriptor Properties -->
-    
-	    <!-- Mandatory Field -->
-	<property name="database_name">name_of_database_file</property>
+        <!-- General Database Descriptor Properties -->
+            <!-- Mandatory Field -->
+        <property name="database_name">name_of_database_file</property>
 
-		<!-- Optional Field (Default is sqlite)-->
-	<property name="type">type_of_database</property>
+            <!-- Optional Field (Default is sqlite)-->
+        <property name="type">type_of_database</property>
 
-		<!-- Mandatory Field -->
-	<property name="version">database_version</property>
+            <!-- Mandatory Field -->
+        <property name="version">database_version</property>
 			
-		<!-- Optional Field -->
-	<property name="description">database_description</property>
+            <!-- Optional Field -->
+        <property name="description">database_description</property>
 
-		<!-- Optional Field (Default is false) -->
-	<property name="transaction_safe">true/false</property>
+            <!-- Optional Field (Default is false) -->
+        <property name="transaction_safe">true/false</property>
 	
-		<!-- Optional Field (Default is false) -->
-	<property name="external_storage">true/false</property>
+	    <!-- Optional Field (Default is false) -->
+        <property name="external_storage">true/false</property>
 		
 
 
-	<!-- Database Mapping Descriptor Paths Needed Under This Database Descriptor -->
+        <!-- Database Mapping Descriptor Paths Needed Under This Database Descriptor -->
+            <!-- Optional Field -->
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
+         </database-mapping-descriptors>
 	
-		<!-- Optional Field -->
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
-	</database-mapping-descriptors>
-	
     </database-descriptor>
 
 ```
 
 ```xml
 
-    <!-- Android Sample: DatabaseDescriptor.si.xml -->
+                  <!-- Android Sample: DatabaseDescriptor.si.xml -->
 
     <database-descriptor>
 
-	<property name="database_name">SIMINOV-CORE-SAMPLE</property>
-	<property name="description">Siminov Core Sample Database Config</property>
-	<property name="version">1</property>
-	<property name="transaction_safe">true</property>
+        <property name="database_name">SIMINOV-CORE-SAMPLE</property>
+        <property name="description">Siminov Core Sample Database Config</property>
+        <property name="version">1</property>
+        <property name="transaction_safe">true</property>
 
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
-		<database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
-	</database-mapping-descriptors>
-
-    </database-descriptor>
-
-```
-
-```xml
-
-    <!-- iOS Sample: DatabaseDescriptor.si.xml -->
-
-    <database-descriptor>
-
-	<property name="database_name">SIMINOV-CORE-SAMPLE</property>
-	<property name="description">Siminov Core Sample Database Config</property>
-	<property name="version">1</property>
-	<property name="transaction_safe">true</property>
-
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
-		<database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
-	</database-mapping-descriptors>
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
+            <database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
 
     </database-descriptor>
 
@@ -81,19 +59,39 @@ Database Descriptor is the one who defines the schema of database.
 
 ```xml
 
-    <!-- Windows Sample: DatabaseDescriptor.si.xml -->
+                     <!-- iOS Sample: DatabaseDescriptor.si.xml -->
 
     <database-descriptor>
 
-	<property name="database_name">SIMINOV-CORE-SAMPLE</property>
-	<property name="description">Siminov Core Sample Database Config</property>
-	<property name="version">1</property>
-	<property name="transaction_safe">true</property>
+        <property name="database_name">SIMINOV-CORE-SAMPLE</property>
+        <property name="description">Siminov Core Sample Database Config</property>
+        <property name="version">1</property>
+        <property name="transaction_safe">true</property>
 
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
-		<database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
-	</database-mapping-descriptors>
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
+            <database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
+
+    </database-descriptor>
+
+```
+
+```xml
+
+                      <!-- Windows Sample: DatabaseDescriptor.si.xml -->
+
+    <database-descriptor>
+
+        <property name="database_name">SIMINOV-CORE-SAMPLE</property>
+        <property name="description">Siminov Core Sample Database Config</property>
+        <property name="version">1</property>
+        <property name="transaction_safe">true</property>
+
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
+            <database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
 
     </database-descriptor>
 
