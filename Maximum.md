@@ -17,23 +17,23 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 
     public interface IMax {
 
-	public IMaxClause where(String column);
+        public IMaxClause where(String column);
 	
-	public IMax whereClause(String whereClause);
+        public IMax whereClause(String whereClause);
 	
-	public IMaxClause and(String column);
+        public IMaxClause and(String column);
 	
-	public IMaxClause or(String column);
+        public IMaxClause or(String column);
 
-	public IMax groupBy(String...columns);
+        public IMax groupBy(String...columns);
 	
-	public IMaxClause having(String column);
+        public IMaxClause having(String column);
 
-	public IMax havingClause(String havingClause);
+        public IMax havingClause(String havingClause);
 	
-	public IMax column(String column);
+        public IMax column(String column);
 	
-	public Object execute() throws DatabaseException;
+        public Object execute() throws DatabaseException;
 	
     }
 
@@ -45,23 +45,23 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 
     public interface IMaxClause {
 
-	public IMax equalTo(String value);
+        public IMax equalTo(String value);
 
-	public IMax notEqualTo(String value);
+        public IMax notEqualTo(String value);
 	
-	public IMax greaterThan(String value);
+        public IMax greaterThan(String value);
 	
-	public IMax greaterThanEqual(String value);
+        public IMax greaterThanEqual(String value);
 	
-	public IMax lessThan(String value);
+        public IMax lessThan(String value);
 	
-	public IMax lessThanEqual(String value);
+        public IMax lessThanEqual(String value);
 	
-	public IMax between(String start, String end);
+        public IMax between(String start, String end);
 	
-	public IMax like(String like);
+        public IMax like(String like);
 	
-	public IMax in(String...values);
+        public IMax in(String...values);
 	
     }
 
@@ -74,11 +74,7 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
     int maximum = 0;
 	
     try {
-		maximum = new Liquor().max()
-					.column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.where(Liquor.LIQUOR_TYPE).equalTo("RUM")
-					.execute();
-		
+        maximum = new Liquor().max().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -156,11 +152,7 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
     double maximum = 0;
 	
     @try {
-		maximum = [[[[[[[Liquor alloc] init] max]
-					column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]]
-					where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"]
-					execute];
-		
+        maximum = [[[[[[[Liquor alloc] init] max] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -182,23 +174,23 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
     public interface IMax 
     {
 
-	IMaxClause Where(String column);
+        IMaxClause Where(String column);
 	
-	IMax WhereClause(String whereClause);
+        IMax WhereClause(String whereClause);
 	
-	IMaxClause And(String column);
+        IMaxClause And(String column);
 	
-	IMaxClause Or(String column);
+        IMaxClause Or(String column);
 
-	IMax GroupBy(String[] columns);
+        IMax GroupBy(String[] columns);
 	
-	IMaxClause Having(String column);
+        IMaxClause Having(String column);
 
-	IMax HavingClause(String havingClause);
+        IMax HavingClause(String havingClause);
 	
-	IMax Column(String column);
+        IMax Column(String column);
 	
-	double Execute();
+        double Execute();
 	 
     }
 
@@ -211,23 +203,23 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
     public interface IMaxClause 
     {
  
-	IMax EqualTo(String value);
+        IMax EqualTo(String value);
 
-	IMax NotEqualTo(String value);
+        IMax NotEqualTo(String value);
 	
-	IMax GreaterThan(String value);
+        IMax GreaterThan(String value);
 	
-	IMax GreaterThanEqual(String value);
+        IMax GreaterThanEqual(String value);
 	
-	IMax LessThan(String value);
+        IMax LessThan(String value);
 	
-	IMax LessThanEqual(String value);
+        IMax LessThanEqual(String value);
 	
-	IMax Between(String start, String end);
+        IMax Between(String start, String end);
 	
-	IMax Like(String like);
+        IMax Like(String like);
 	
-	IMax In(String[] values);
+        IMax In(String[] values);
 	
     }
 
@@ -241,11 +233,7 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 	
     try 
     {
-		maximum = new Liquor().Max()
-					.Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE)
-					.Where(Liquor.LIQUOR_TYPE).EqualTo("RUM")
-					.Execute();
-		
+        maximum = new Liquor().Max().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
     } 
     catch(DatabaseException de) 
     {
