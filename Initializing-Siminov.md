@@ -65,6 +65,23 @@ There are two ways to initialize Core on Android.
 > - Once Core is initialized it can not be re-initialized.
 
 
+#### Android:IInitializer Interface
+_siminov.core.Siminov.initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
+
+
+```java
+
+    public interface IInitializer {
+
+        public void addParameter(Object object);
+	
+        public void start();
+	
+    }
+
+```
+
+
 ## iOS Initialization
 
 #### - _**Initializing Core from AppDelegate**_
@@ -73,6 +90,23 @@ There are two ways to initialize Core on Android.
 
     id<SICIInitializer> initializer = [SICSiminov initializer];
     [initializer initialize];
+
+```
+
+
+## iOS:SICIInitializer Interface
+[SICSiminov initializer] API returns SICIInitializer interface through which we can pass parameters needed by Siminov Framework to work functionally.
+
+
+```objective-c
+
+    @protocol SICIInitializer <NSObject>
+
+    - (void)addParameter:(id)object;
+
+    - (void)initialize;
+
+    @end
 
 ```
 
@@ -107,51 +141,6 @@ There are two ways to initialize Core on Android.
 
 ```
 
-> **Note**
->
-> - Windows provides support in every application to create an application wide class. The base class for this is the _Windows.UI.Xaml.Application_ class.
-
-
-> **Note**
->
-> - Application should call _Siminov.Core.Siminov_ initialize only once in the life time of application.
->
-> - Once Core is initialized it can not be re-initialized.
-
-
-## Android:IInitializer Interface
-_siminov.core.Siminov.initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
-
-
-```java
-
-    public interface IInitializer {
-
-        public void addParameter(Object object);
-	
-        public void start();
-	
-    }
-
-```
-
-
-## iOS:SICIInitializer Interface
-[SICSiminov initializer] API returns SICIInitializer interface through which we can pass parameters needed by Siminov Framework to work functionally.
-
-
-```objective-c
-
-    @protocol SICIInitializer <NSObject>
-
-    - (void)addParameter:(id)object;
-
-    - (void)initialize;
-
-    @end
-
-```
-
 
 ## Windows:IInitializer Interface
 _Siminov.Core.Siminov.Initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
@@ -169,6 +158,18 @@ _Siminov.Core.Siminov.Initialize()_ API returns IInitializer interface implement
     }
 
 ```
+
+
+> **Note**
+>
+> - Windows provides support in every application to create an application wide class. The base class for this is the _Windows.UI.Xaml.Application_ class.
+
+
+> **Note**
+>
+> - Application should call _Siminov.Core.Siminov_ initialize only once in the life time of application.
+>
+> - Once Core is initialized it can not be re-initialized.
 
 
 ## Steps Performed While Initializing Core
