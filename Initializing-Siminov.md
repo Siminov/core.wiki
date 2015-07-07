@@ -94,7 +94,7 @@ _siminov.core.Siminov.initialize()_ API returns IInitializer interface implement
 ```
 
 
-## iOS:SICIInitializer Interface
+#### iOS:SICIInitializer Interface
 [SICSiminov initializer] API returns SICIInitializer interface through which we can pass parameters needed by Siminov Framework to work functionally.
 
 
@@ -142,7 +142,7 @@ _siminov.core.Siminov.initialize()_ API returns IInitializer interface implement
 ```
 
 
-## Windows:IInitializer Interface
+#### Windows:IInitializer Interface
 _Siminov.Core.Siminov.Initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
 
 
