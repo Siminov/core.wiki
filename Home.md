@@ -14,7 +14,7 @@
 
 ### 1.2 Setting Up Application
 
-- [Using Siminov Core Build] (https://github.com/Siminov/android-core/wiki/Using-Core-Build)
+- [Using Core Build] (https://github.com/Siminov/android-core/wiki/Using-Core-Build)
 
 ## 2. Building Application
 
@@ -24,9 +24,9 @@
 - [Configuring Library Descriptor] (https://github.com/Siminov/android-core/wiki/Configuring-Library-Descriptor)
 - [Configuring Database Mapping Descriptor] (https://github.com/Siminov/android-core/wiki/Configuring-Database-Mapping-Descriptor)
 
-## 3. Start With Framework
+## 3. Start With Core
 
-### 3.1 Initializing Framework
+### 3.1 Initializing Core
 - [Initializing] (https://github.com/Siminov/android-core/wiki/Initializing-Siminov)
 
 ### 3.2 Handling Database
@@ -95,7 +95,7 @@
 
 ## 6. Database Upgrade
 
-- [Siminov Database Version Handling] (https://github.com/Siminov/android-core/wiki/Database-Upgrade)
+- [Database Version Handling] (https://github.com/Siminov/android-core/wiki/Database-Upgrade)
 
 ## 6. Database Encryption
 
