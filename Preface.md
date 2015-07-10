@@ -8,6 +8,3 @@ Siminov may not be the best solution for data-centric applications that only use
 
 ### Get Involved
 Use Siminov and report any bugs or issues you find. See [Android](https://www.github.com/Siminov/android-core/issues), [iOS](https://www.github.com/Siminov/ios-core/issues), [Windows](https://www.github.com/Siminov/windows-core/issues) for details. Try your hand at fixing some bugs or implementing enhancements. Again, see [Android](https://www.github.com/Siminov/android-core/issues), [iOS](https://www.github.com/Siminov/ios-core/issues), [Windows](https://www.github.com/Siminov/windows-core/issues). Engage with the community using mailing lists, forums, IRC, or other ways listed at [Siminov](https://www.github.com/Siminov). Help improve or translate this documentation. Contact us on the developer mailing list if you have interest.Spread the word. Let the rest of your organization know about the benefits of Siminov.
-
-### Github Guide
-This guide is a comprehensive resource for contributing to Siminov for both new and experienced contributors. It is maintained by the same community that maintains Siminov. We welcome your contributions to Siminov!
