@@ -27,7 +27,7 @@
 ## 3. Start With Core
 
 ### 3.1 Initializing Core
-- [Initializing] (https://github.com/Siminov/android-core/wiki/Initializing-Siminov)
+- [Initializing] (https://github.com/Siminov/android-core/wiki/Initializing-Core)
 
 ### 3.2 Handling Database
 - [Handling Multiple Schema's] (https://github.com/Siminov/android-core/wiki/Handling-Multiple-Schema)
