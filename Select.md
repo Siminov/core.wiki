@@ -287,7 +287,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```
 
-- **Windows Sample: Select Manually**
+- **iOS Sample: Select Manually**
 
 ```objective-c
 
