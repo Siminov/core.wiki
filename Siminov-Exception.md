@@ -22,6 +22,7 @@ This is a general exception, which is thrown through basic Siminov API, if any e
 #### iOS API: Siminov Exception
 
 ```objective-c
+
     @interface SICSiminovException:NSException {
     }
 
