@@ -21,8 +21,8 @@
 - [Siminov Descriptors] (https://github.com/Siminov/android-core/wiki/Siminov-Descriptors)
 - [Configuring Application Descriptor] (https://github.com/Siminov/android-core/wiki/Configuring-Application-Descriptor)
 - [Configuring DatabaseDescriptor] (https://github.com/Siminov/android-core/wiki/Configuring-Database-Descriptor)
-- [Configuring Library Descriptor] (https://github.com/Siminov/android-core/wiki/Configuring-Library-Descriptor)
 - [Configuring Database Mapping Descriptor] (https://github.com/Siminov/android-core/wiki/Configuring-Database-Mapping-Descriptor)
+- [Configuring Library Descriptor] (https://github.com/Siminov/android-core/wiki/Configuring-Library-Descriptor)
 
 ## 3. Start With Core
 
