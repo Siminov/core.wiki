@@ -98,23 +98,23 @@
 
 - [Database Version Handling] (https://github.com/Siminov/android-core/wiki/Database-Upgrade)
 
-## 6. Database Encryption
+## 7. Database Encryption
 
 - [SQLCipher] (https://github.com/Siminov/android-core/wiki/SQLCipher)
 
-## 7. Database Layer
+## 8. Database Layer
 
 - [Database Interface] (https://github.com/Siminov/android-core/wiki/Database-Interface)
 - [Data Type Handler Interface] (https://github.com/Siminov/android-core/wiki/Data-Type-Handler-Interface)
 - [Query Builder Interface] (https://github.com/Siminov/android-core/wiki/Query-Builder-Interface)
 
-## 7. Handling Libraries
+## 9. Handling Libraries
 
 - [Setting Up A Library Project] (https://github.com/Siminov/android-core/wiki/Setting-Up-A-Library-Project)
 - [Referencing A Library Project] (https://github.com/Siminov/android-core/wiki/Referencing-A-Library-Project)
 - [Configure Application With Library] (https://github.com/Siminov/android-core/wiki/Configure-Application-With-Library)
 
-## 8. Exceptions
+## 10. Exceptions
 - [Siminov Exception] (https://github.com/Siminov/android-core/wiki/Siminov-Exception)
 - [Deployment Exception] (https://github.com/Siminov/android-core/wiki/Deployment-Exception)
 - [Database Exception] (https://github.com/Siminov/android-core/wiki/Database-Exception)
