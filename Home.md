@@ -1,3 +1,4 @@
+
 # Siminov Core (Object Relationship Mapping) - Wiki 
 
 > Siminov Core is a open source Object/Relational Mapping solution for all different environments - (Android - Java, iOS - Objective-C|Swift, Windows - C#, OS X - Objective-C|Swift). It maps data from an object model representation to a relational data table representation (and visa versa).
