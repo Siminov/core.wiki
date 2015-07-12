@@ -301,3 +301,28 @@ Database class provides following API's to fetch tuples from table.
     }
 
 ```
+
+
+###### Windows API: Select Manually
+
+```c#
+
+    public Object[] Select(String query) throws DatabaseException;
+
+```
+
+
+- **Windows Sample: Select Manually**
+
+```c#
+
+       String query = "SELECT * FROM LIQUOR";
+	
+       Liquor[] liquors = null;
+       try {
+           liquors = new Liquor().Select(query);
+       } catch(DatabaseException de) {
+		//Log it.
+       }
+
+```
