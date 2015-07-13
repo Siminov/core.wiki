@@ -227,7 +227,7 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 
 ###### Windows Sample: Get Maximum 
 
-```java
+```c#
 
     double maximum = 0;
 	
