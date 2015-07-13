@@ -1,5 +1,7 @@
 ## Get Database Mapping Descriptor
 
+#### Android API: Get Database Mapping Descriptor
+
 ```java
 
     public final DatabaseMappingDescriptor getDatabaseMappingDescriptor() throws DatabaseException;
