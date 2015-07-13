@@ -228,7 +228,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 
 ###### Windows Sample: Get Total 
 
-```java
+```c#
 
     double total = 0;
 	
