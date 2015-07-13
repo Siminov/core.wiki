@@ -227,7 +227,7 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 
 ###### Windows Sample: Minimum 
 
-```java
+```c#
     double minimum = 0;
 	
     try 
