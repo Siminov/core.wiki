@@ -1,26 +1,40 @@
-Database Mapping Descriptor is one which does ORM, it maps your model class to relation database table.
+Entity Descriptor is one which does ORM, it maps your model class to relation database table.
 
 ```xml
 
-                   <!-- Design Of DatabaseMappingDescriptor.si.xml -->
+                   <!-- Design Of EntityDescriptor.si.xml -->
 
-    <database-mapping-descriptor>
+    <entity-descriptor>
 
         <!-- General Properties Of Table And Class -->
     
-            <!-- TABLE_NAME: Mandatory Field -->
-            <!-- CLASS_NAME: Mandatory Field -->
-        <entity table_name="name_of_table" class_name="mapped_model_class_name">
-		
-            <!-- Column Properties Required Under This Table -->
-                <!-- Optional Field -->
-		
-                    <!-- VARIABLE_NAME: Mandatory Field -->
-                    <!-- COLUMN_NAME: Mandatory Field -->
-            <attribute column_name="column_name_of_table" variable_name="class_variable_name">
+            <!-- Mandatory Field -->
+                <!-- NAME OF TABLE -->
+        <property name="table_name">name_of_table</property>
+    
+            <!-- Mandatory Field -->
+                <!-- MAPPED CLASS NAME -->
+        <property name="class_name">mapped_class_name</property>
+    
+    
+            <!-- Optional Field -->
+        <attributes>
+        
+                <!-- Column Properties Required Under This Table -->
+	    
+                    <!-- Optional Field -->
+                <attribute>
 		    
                         <!-- Mandatory Field -->
-                    <property name="type">android_variable_data_type|ios_variable_data_type|windows|variable_data_type</property>
+                            <!-- COLUMN_NAME: Mandatory Field -->
+                    <property name="column_name">column_name_of_table</property>
+		    			
+                        <!-- Mandatory Field -->
+                            <!-- VARIABLE_NAME: Mandatory Field -->
+                    <property name="variable_name">class_variable_name</property>
+		    		    
+                        <!-- Mandatory Field -->
+                    <property name="type">java_variable_data_type</property>
 			
                         <!-- Optional Field (Default is false) -->
                     <property name="primary_key">true/false</property>
@@ -37,58 +51,67 @@ Database Mapping Descriptor is one which does ORM, it maps your model class to r
                         <!-- Optional Field -->
                     <property name="default">default_value_of_column (Eg: 0.1)</property>
 		
-             </attribute>		
+                </attribute>		
 
-             <!-- Index Properties -->
-                 <!-- Optional Field -->
-
-                     <!-- NAME: Mandatory Field -->
-                     <!-- UNIQUE: Optional Field (Default is false) -->
-             <index name="name_of_index" unique="true/false">
-                 <column>column_name_needs_to_add</column>
-             </index>
+            </attributes>
 		
-             <!-- Map Relationship Properties -->
-                  <!-- Optional Field's -->	
-             <relationships>
+		
+            <!-- Optional Field -->
+            <indexes>
+        
+                <!-- Index Properties -->
+                <index>
 		    
-                  <!-- REFER: Mandatory Field -->
-                      <!-- REFER_TO: Mandatory Field -->
-                  <one-to-one refer="class_variable_name" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
-					
-                          <!-- Optional Field (Default is false) -->
-                      <property name="load">true/false</property>
-                  </one-to-one>		
-			
-                  <!-- REFER: Mandatory Field -->
-                      <!-- REFER_TO: Mandatory Field -->
-                  <one-to-many refer="class_variable_name" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
-					
-                          <!-- Optional Field (Default is false) -->
-                      <property name="load">true/false</property>
-                  </one-to-many>		
+                        <!-- Mandatory Field -->
+                            <!-- NAME OF INDEX -->
+                    <property name="name">name_of_index</property>
+		    
+                        <!-- Mandatory Field -->
+                            <!-- UNIQUE: Optional Field (Default is false) -->
+                    <property name="unique">true/false</property>
+		    
+                        <!-- Optional Field -->
+                            <!-- Name of the column -->
+                    <property name="column">column_name_needs_to_add</property>
+		    
+                </index>
+        
+            </indexes>
+    
+		
+            <!-- Map Relationship Properties -->
+				
+                <!-- Optional Field's -->	
+            <relationships>
+		    
+                <relationship>
+	        
+                        <!-- Mandatory Field -->
+                            <!-- Type of Relationship -->
+                    <property name="type">one-to-one|one-to-many|many-to-one|many-to-many</property>
+	        
+                        <!-- Mandatory Field -->
+                            <!-- REFER -->
+                    <property name="refer">class_variable_name</property>
+	        
+                        <!-- Mandatory Field -->
+                            <!-- REFER TO -->
+                    <property name="refer_to">map_to_class_name</property>
+	            
+                         <!-- Optional Field -->
+                    <property name="on_update">cascade/restrict/no_action/set_null/set_default</property>    
+	            
+                         <!-- Optional Field -->    
+                    <property name="on_delete">cascade/restrict/no_action/set_null/set_default</property>    
+	            
+                         <!-- Optional Field (Default is false) -->
+                    <property name="load">true/false</property>	            
+	        
+                </relationship>
+	    
+            </relationships>
 
-                  <!-- REFER: Mandatory Field -->
-                      <!-- REFER_TO: Mandatory Field -->
-                  <many-to-one refer="class_variable_name" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
-					
-                           <!-- Optional Field (Default is false) -->
-                      <property name="load">true/false</property>
-                  </many-to-one>		
-
-                  <!-- REFER: Mandatory Field -->
-                      <!-- REFER_TO: Mandatory Field -->
-                  <many-to-many refer="class_variable_name" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
-					
-                           <!-- Optional Field (Default is false) -->
-                      <property name="load">true/false</property>
-                  </many-to-many>		
-									
-              </relationships>
-
-          </entity>
-
-    </database-mapping-descriptor>
+        </entity-descriptor>
 
 ```
 
@@ -97,151 +120,223 @@ Database Mapping Descriptor is one which does ORM, it maps your model class to r
 
                    <!-- Android Sample: DatabaseMappingDescriptor.si.xml -->
 
-    <database-mapping-descriptor>
+    <entity-descriptor>
 
-        <entity table_name="LIQUOR" class_name="siminov.core.sample.model.Liquor">
+        <property name="table_name">LIQUOR</property>
+        <property name="class_name">siminov.core.sample.model.Liquor</property>
+    
+        <attributes>
 		
-            <attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
-                <property name="type">java.lang.String</property>
+            <attribute>
+                <property name="variable_name">liquorType</property>
+                <property name="column_name">LIQUOR_TYPE</property>
+                <property name="type">string</property>
                 <property name="primary_key">true</property>
                 <property name="not_null">true</property>
                 <property name="unique">true</property>
             </attribute>		
 
-            <attribute variable_name="description" column_name="DESCRIPTION">
-                <property name="type">java.lang.String</property>
+            <attribute>
+                <property name="variable_name">description</property>
+                <property name="column_name">DESCRIPTION</property>
+                <property name="type">string</property>
             </attribute>
 
-            <attribute variable_name="history" column_name="HISTORY">
-                <property name="type">java.lang.String</property>
+            <attribute>
+                <property name="variable_name">history</property>
+                <property name="column_name">HISTORY</property>
+                <property name="type">string</property>
             </attribute>
 
-            <attribute variable_name="link" column_name="LINK">
-                <property name="type">java.lang.String</property>
+            <attribute>
+                <property name="variable_name">link</property>
+                <property name="column_name">LINK</property>
+                <property name="type">string</property>
                 <property name="default">www.wikipedia.org</property>
             </attribute>
 
-            <attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
-                <property name="type">java.lang.String</property>
+            <attribute>
+                <property name="variable_name">alcholContent</property>
+                <property name="column_name">ALCHOL_CONTENT</property>
+                <property name="type">string</property>
             </attribute>
 
-            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-                <attribute>HISTORY</attribute>
+        </attributes>
+		
+	
+        <indexes>
+            <index>
+                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="unique">true</property>
+                <property name="column">HISTORY</property>
             </index>
+        </indexes>
 
-            <relationships>
+        <relationships>
 
-                <one-to-many refer="liquorBrands" refer_to="siminov.core.sample.model.LiquorBrand" on_update="cascade" on_delete="cascade">
-                    <property name="load">true</property>
-                </one-to-many>		
-		    
-            </relationships>
+            <relationship>
+                <property name="type">one-to-many</property>
+                <property name="refer">liquorBrands</property>
+                <property name="refer_to">siminov.core.sample.model.LiquorBrand</property>
+                <property name="on_update">cascade</property>
+                <property name="on_delete">cascade</property>
+                <property name="load">true</property>
+            </relationship>		
+	    
+        </relationships>
 											
-        </entity>
-
-    </database-mapping-descriptor>		
+    </entity-descriptor>			
 			
 ```
 
 
 ```xml
 
-                <!-- iOS Sample: DatabaseMappingDescriptor.si.xml -->
+                <!-- iOS Sample: EntityDescriptor.si.xml -->
 
-    <database-mapping-descriptor>
 
-        <entity table_name="LIQUOR" class_name="Liquor">
+    <entity-descriptor>
+
+        <property name="table_name">LIQUOR</property>
+        <property name="class_name">Liquor</property>
+    
+        <attributes>
 		
-            <attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
-                <property name="type">NSString</property>
+            <attribute>
+                <property name="variable_name">liquorType</property>
+                <property name="column_name">LIQUOR_TYPE</property>
+                <property name="type">string</property>
                 <property name="primary_key">true</property>
                 <property name="not_null">true</property>
                 <property name="unique">true</property>
             </attribute>		
 
-            <attribute variable_name="description" column_name="DESCRIPTION">
-                <property name="type">NSString</property>
+            <attribute>
+                <property name="variable_name">description</property>
+                <property name="column_name">DESCRIPTION</property>
+                <property name="type">string</property>
             </attribute>
 
-            <attribute variable_name="history" column_name="HISTORY">
-                <property name="type">NSString</property>
+            <attribute>
+                <property name="variable_name">history</property>
+                <property name="column_name">HISTORY</property>
+                <property name="type">string</property>
             </attribute>
 
-            <attribute variable_name="link" column_name="LINK">
-                <property name="type">NSString</property>
+            <attribute>
+                <property name="variable_name">link</property>
+                <property name="column_name">LINK</property>
+                <property name="type">string</property>
                 <property name="default">www.wikipedia.org</property>
             </attribute>
 
-            <attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
-                <property name="type">NSString</property>
+            <attribute>
+                <property name="variable_name">alcholContent</property>
+                <property name="column_name">ALCHOL_CONTENT</property>
+                <property name="type">string</property>
             </attribute>
 
-            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-                <attribute>HISTORY</attribute>
+        </attributes>
+		
+	
+        <indexes>
+            <index>
+                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="unique">true</property>
+                <property name="column">HISTORY</property>
             </index>
+        </indexes>
 
-            <relationships>
+        <relationships>
 
-                <one-to-many refer="liquorBrands" refer_to="LiquorBrand" on_update="cascade" on_delete="cascade">
-                    <property name="load">true</property>
-                </one-to-many>		
-		    
-            </relationships>
+            <relationship>
+                <property name="type">one-to-many</property>
+                <property name="refer">liquorBrands</property>
+                <property name="refer_to">LiquorBrand</property>
+                <property name="on_update">cascade</property>
+                <property name="on_delete">cascade</property>
+                <property name="load">true</property>
+            </relationship>		
+	    
+        </relationships>
 											
-        </entity>
-
-    </database-mapping-descriptor>		
+    </entity-descriptor>				
 			
 ```
 
 
 ```xml
 
-                   <!-- Windows Sample: DatabaseMappingDescriptor.si.xml -->
+                   <!-- Windows Sample: EntityDescriptor.si.xml -->
 
-    <database-mapping-descriptor>
 
-        <entity table_name="LIQUOR" class_name="Siminov.Core.Sample.Model.Liquor">
+    <entity-descriptor>
+
+        <property name="table_name">LIQUOR</property>
+        <property name="class_name">Siminov.Core.Sample.Model.Liquor</property>
+    
+        <attributes>
 		
-            <attribute variable_name="liquorType" column_name="LIQUOR_TYPE">
-                <property name="type">System.String</property>
+            <attribute>
+                <property name="variable_name">liquorType</property>
+                <property name="column_name">LIQUOR_TYPE</property>
+                <property name="type">string</property>
                 <property name="primary_key">true</property>
                 <property name="not_null">true</property>
                 <property name="unique">true</property>
             </attribute>		
 
-            <attribute variable_name="description" column_name="DESCRIPTION">
-                <property name="type">System.String</property>
+            <attribute>
+                <property name="variable_name">description</property>
+                <property name="column_name">DESCRIPTION</property>
+                <property name="type">string</property>
             </attribute>
 
-            <attribute variable_name="history" column_name="HISTORY">
-                <property name="type">System.String</property>
+            <attribute>
+                <property name="variable_name">history</property>
+                <property name="column_name">HISTORY</property>
+                <property name="type">string</property>
             </attribute>
 
-            <attribute variable_name="link" column_name="LINK">
-                <property name="type">System.String</property>
+            <attribute>
+                <property name="variable_name">link</property>
+                <property name="column_name">LINK</property>
+                <property name="type">string</property>
                 <property name="default">www.wikipedia.org</property>
             </attribute>
 
-            <attribute variable_name="alcholContent" column_name="ALCHOL_CONTENT">
-                <property name="type">System.String</property>
+            <attribute>
+                <property name="variable_name">alcholContent</property>
+                <property name="column_name">ALCHOL_CONTENT</property>
+                <property name="type">string</property>
             </attribute>
 
-            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-                <attribute>HISTORY</attribute>
+        </attributes>
+		
+	
+        <indexes>
+            <index>
+                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="unique">true</property>
+                <property name="column">HISTORY</property>
             </index>
+        </indexes>
 
-            <relationships>
+        <relationships>
 
-                <one-to-many refer="liquorBrands" refer_to="Siminov.Core.Sample.Model.LiquorBrand" on_update="cascade" on_delete="cascade">
-                    <property name="load">true</property>
-                </one-to-many>		
-		    
-            </relationships>
+            <relationship>
+                <property name="type">one-to-many</property>
+                <property name="refer">liquorBrands</property>
+                <property name="refer_to">Siminov.Core.Sample.Model.LiquorBrand</property>
+                <property name="on_update">cascade</property>
+                <property name="on_delete">cascade</property>
+                <property name="load">true</property>
+            </relationship>		
+	    
+        </relationships>
 											
-        </entity>
-
-    </database-mapping-descriptor>		
+    </entity-descriptor>			
+		
 			
 ```
 
@@ -309,17 +404,9 @@ It defines the structure of index needed on the table.
 ###### 4. Relationship Tag
 It defines relationship between object. Relationship can be of four types:
 
-- _**One To One Relationship (one-to-one)**_: In a one-to-one relationship, each row in one database table is linked to one and only one other row in another table.
+**Relationship Properties**
 
-- _**One To Many Relationship (one-to-many)**_: In a one-to-many relationship, each row in the related to table can be related to many rows in the relating table. This effectively save storage as the related
-record does not need to be stored multiple times in the relating table.
-
-- _**Many To One Relationship (many-to-one)**_: In a many-to-one relationship one entity (typically a column or set of columns) contains values that refer to another entity (a column or set of columns) that has unique values.
-
-- _**Many To Many Relationship (many-to-many)**_: In a many-to-many relationship, one or more rows in a table can be related to 0, 1 or many rows in another table. A mapping table is required in order to implement such a relationship.
-
-
-**Relationship Attributes**
+- _**type**_*: Type of the relationship. It is mandatory field.
 
 - _**refer**_*: Name of variable which needs to be mapped. It is mandatory field.
 
@@ -330,9 +417,19 @@ record does not need to be stored multiple times in the relating table.
 - **on_delete***: **cascade/restrict/no action/set null/set_default**. It defines action needs to be done, when delete occur.
 
 
-**Relationship Properties**
-
 - _**load**_*: It defines whether it need to be load or not.
+
+**Relationship Types**
+
+- _**One To One Relationship (one-to-one)**_: In a one-to-one relationship, each row in one database table is linked to one and only one other row in another table.
+
+- _**One To Many Relationship (one-to-many)**_: In a one-to-many relationship, each row in the related to table can be related to many rows in the relating table. This effectively save storage as the related
+record does not need to be stored multiple times in the relating table.
+
+- _**Many To One Relationship (many-to-one)**_: In a many-to-one relationship one entity (typically a column or set of columns) contains values that refer to another entity (a column or set of columns) that has unique values.
+
+- _**Many To Many Relationship (many-to-many)**_: In a many-to-many relationship, one or more rows in a table can be related to 0, 1 or many rows in another table. A mapping table is required in order to implement such a relationship.
+
 
 > **Note**
 >
