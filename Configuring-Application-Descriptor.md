@@ -156,21 +156,21 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 **Android Sample - Application data folder based on name defined**
 *** 
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-core/docs/github/v1.0/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
 **iOS Sample - Application data folder based on name defined**
 *** 
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/ios-core/docs/github/v1.0/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
 **Windows Sample - Application data folder based on name defined**
 *** 
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/windows-core/docs/github/v1.0/siminov_core_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -227,7 +227,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ***
 
-![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-core/doc-resources/github-wiki-resources/siminov_application_sample_application_descriptor_path_example.png "Android Sample: Application Descriptor")
+![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-core/docs/github/v1.0/siminov_application_sample_application_descriptor_path_example.png "Android Sample: Application Descriptor")
 
 ***
 
@@ -235,7 +235,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ***
 
-![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/ios-core/doc-resources/github-wiki-resources/siminov_application_sample_application_descriptor_path_example.png "iOS Sample: Application Descriptor")
+![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/ios-core/docs/github/v1.0/siminov_application_sample_application_descriptor_path_example.png "iOS Sample: Application Descriptor")
 
 ***
 
@@ -243,7 +243,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ***
 
-![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/windows-core/doc-resources/github-wiki-resources/siminov_application_sample_application_descriptor_path_example.png "Windows Sample: Application Descriptor")
+![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/windows-core/docs/github/v1.0/siminov_application_sample_application_descriptor_path_example.png "Windows Sample: Application Descriptor")
 
 ***
 
