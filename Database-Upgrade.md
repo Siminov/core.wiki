@@ -28,10 +28,10 @@ Siminov provides easy way to upgrade application database. It only support addin
         <property name="transaction_safe">true</property>
         <property name="external_storage">false</property>
 		
-        <database-mapping-descriptors>
-            <database-mapping-descriptor path="Liquor-Mappings/Liquor.si.xml" />
-            <database-mapping-descriptor path="Liquor-Mappings/LiquorBrand.si.xml" />
-        </database-mapping-descriptors>
+        <entity-descriptors>
+            <entity-descriptor>Entity-Descriptors/Liquor.si.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/LiquorBrand.si.xml</entity-descriptor>
+        </entity-descriptors>
 	
     </database-descriptor>
 
