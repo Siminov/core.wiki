@@ -1,6 +1,6 @@
 ## Create Table
 
-Database and its table creation is handled by Core itself. Table structure is defined using database mapping descriptor file.
+Database and its table creation is handled by Core itself. Table structure is defined using entity descriptor file.
 
 Database class also provides API to create table programmatically:
 
