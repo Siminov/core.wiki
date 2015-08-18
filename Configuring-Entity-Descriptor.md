@@ -118,7 +118,7 @@ Entity Descriptor is one which does ORM, it maps your model class to relation da
 
 ```xml
 
-                   <!-- Android Sample: DatabaseMappingDescriptor.si.xml -->
+                   <!-- Android Sample: EntityDescriptor.si.xml -->
 
     <entity-descriptor>
 
@@ -341,7 +341,7 @@ Entity Descriptor is one which does ORM, it maps your model class to relation da
 ```
 
 
-## Database Mapping Descriptor Elements
+## Entity Descriptor Elements
 
 ###### 1. Entity Tag
 It map database table to its corresponding model class.
@@ -379,15 +379,15 @@ byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mand
 
 > **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
 >
-> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties]**: It will return all properties associated with Database Mapping Descriptor Column.
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties]**: It will return all properties associated with Entity Descriptor Column.
 >
 > - **Get Property - [Android:getProperty:(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]**: It will return property value associated with property name provided.
 >
 > - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
 >
-> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-Of-Property Windows:AddProperty(Name-Of-Property, Value-Of-Property)]**: It will add new property to the  collection of Database Mapping Descriptor Column properties.
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-Of-Property Windows:AddProperty(Name-Of-Property, Value-Of-Property)]**: It will add new property to the  collection of Entity Descriptor Column properties.
 >
-> - Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-Of-Property | Windows:RemoveProperty(Name-Of-Property)]**: It will remove property from Database Mapping Descriptor Column properties based on name provided.
+> - Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-Of-Property | Windows:RemoveProperty(Name-Of-Property)]**: It will remove property from Entity Descriptor Column properties based on name provided.
 
 ###### 3. Index Tag
 It defines the structure of index needed on the table.
@@ -433,31 +433,31 @@ record does not need to be stored multiple times in the relating table.
 
 > **Note**
 >
-> - Application developer can assign any name to DatabaseMappingDescriptor.si.xml file.
+> - Application developer can assign any name to EntityDescriptor.si.xml file.
 >
 > - Descriptor file should be in same place as per defined in DatabaseDescriptor.si.xml file.
 
 
-### Android Sample: Database Mapping Descriptor
+### Android Sample: Entity Descriptor
 
 ***
 
-![Android Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/android-core/docs/github/v1.0/siminov_core_sample_database_descriptor_mapping_path_example.png "Android Sample: Database Mapping Descriptor")
+![Android Sample: Entity Descriptor] (https://raw.github.com/Siminov/android-core/docs/github/v1.0/siminov_core_sample_database_entity_path_example.png "Android Sample: Entity Descriptor")
 
 ***
 
-### iOS Sample: Database Mapping Descriptor
+### iOS Sample: Entity Descriptor
 
 ***
 
-![iOS Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/ios-core/docs/github/v1.0/siminov_core_sample_database_descriptor_mapping_path_example.png "iOS Sample: Database Mapping Descriptor")
+![iOS Sample: Entity Descriptor] (https://raw.github.com/Siminov/ios-core/docs/github/v1.0/siminov_core_sample_database_entity_path_example.png "iOS Sample: Entity Descriptor")
 
 ***
 
-### Windows Sample: Database Mapping Descriptor
+### Windows Sample: Entity Descriptor
 
 ***
 
-![Windows Sample: Database Mapping Descriptor] (https://raw.github.com/Siminov/windows-core/docs/github/v1.0/siminov_core_sample_database_descriptor_mapping_path_example.png "Windows Sample: Database Mapping Descriptor")
+![Windows Sample: Entity Descriptor] (https://raw.github.com/Siminov/windows-core/docs/github/v1.0/siminov_core_sample_database_entity_path_example.png "Windows Sample: Entity Descriptor")
 
 ***
