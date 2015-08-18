@@ -14,12 +14,12 @@ Library Descriptor is the one who defines the properties of library.
         <property name="description">description_of_library</property>
 
 	
-        <!-- Database Mappings Needed Under This Library Descriptor -->
+        <!-- Entity Descriptors Needed Under This Library Descriptor -->
             <!-- Optional Field -->
-                <!-- Database Mapping Descriptors -->
-        <database-mapping-descriptors>
-            <database-mapping-descriptor>name_of_database_descriptor.full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
-        </database-mapping-descriptors>
+                <!-- Entity Descriptors -->
+        <entity-descriptors>
+            <entity-descriptor>name_of_database_descriptor.full_path_of_entity_descriptor_file</entity-descriptor>
+        </entity-descriptors>
 	 
     </library-descriptor>
 
@@ -35,9 +35,9 @@ Library Descriptor is the one who defines the properties of library.
         <property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
         <property name="description">Siminov Core Library Sample</property>
 
-        <database-mapping-descriptors>
-            <database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
-        </database-mapping-descriptors>
+        <entity-descriptors>
+            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</entity-descriptor>
+        </entity-descriptors>
 	 
     </library-descriptor>
 
@@ -52,9 +52,9 @@ Library Descriptor is the one who defines the properties of library.
         <property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
         <property name="description">Siminov Core Library Sample</property>
 
-        <database-mapping-descriptors>
-            <database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
-        </database-mapping-descriptors>
+        <entity-descriptors>
+            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</entity-descriptor>
+        </entity-descriptors>
 	 
     </library-descriptor>
 
@@ -69,9 +69,9 @@ Library Descriptor is the one who defines the properties of library.
         <property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
         <property name="description">Siminov Core Library Sample</property>
 
-        <database-mapping-descriptors>
-            <database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
-        </database-mapping-descriptors>
+        <entity-descriptors>
+            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</entity-descriptor>
+        </entity-descriptors>
 	 
     </library-descriptor>
 
@@ -100,11 +100,11 @@ Library Descriptor is the one who defines the properties of library.
 
 - _**descriptor**_: Description of library. It is optional field.
 
-###### 2. Database mapping descriptor paths needed under this database descriptor.
+###### 2. Entity descriptor paths needed under this database descriptor.
 
 > **Note**
 >
-> - Provide database mapping descriptor file name and path.
+> - Provide entity descriptor file name and path.
 
 ###### 3. Important points about library descriptor
 > **Note**
