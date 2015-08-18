@@ -12,7 +12,7 @@ One-To-One relationship is in which each row in one database table is linked to 
 
             <relationships>
 			
-                <relationship refer="" refer_to="" on_update="" on_delete="">
+                <relationship>
                     <property name="type">one-to-one/false</property>
                     <property name="refer">name-of-variable</property>
                     <property name="refer_to">full-class-path-of-refer-variable</property>
