@@ -27,11 +27,11 @@ Database Descriptor is the one who defines the schema of database.
 		
 
 
-        <!-- Database Mapping Descriptor Paths Needed Under This Database Descriptor -->
+        <!-- Entity Descriptor Paths Needed Under This Database Descriptor -->
             <!-- Optional Field -->
-        <database-mapping-descriptors>
-            <database-mapping-descriptor>full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
-         </database-mapping-descriptors>
+        <entity-descriptors>
+            <entity-descriptor>full_path_of_entity_descriptor_file</entity-descriptor>
+         </entity-descriptors>
 	
     </database-descriptor>
 
@@ -48,10 +48,10 @@ Database Descriptor is the one who defines the schema of database.
         <property name="version">1</property>
         <property name="transaction_safe">true</property>
 
-        <database-mapping-descriptors>
-            <database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
-            <database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
-        </database-mapping-descriptors>
+        <entity-descriptors>
+            <entity-descriptor>Entity-Descriptors/Liquor.si.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/LiquorBrand.si.xml</entity-descriptor>
+        </entity-descriptors>
 
     </database-descriptor>
 
@@ -68,10 +68,10 @@ Database Descriptor is the one who defines the schema of database.
         <property name="version">1</property>
         <property name="transaction_safe">true</property>
 
-        <database-mapping-descriptors>
-            <database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
-            <database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
-        </database-mapping-descriptors>
+        <entity-descriptors>
+            <entity-descriptor>Entity-Descriptors/Liquor.si.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/LiquorBrand.si.xml</entity-descriptor>
+        </entity-descriptors>
 
     </database-descriptor>
 
@@ -88,10 +88,10 @@ Database Descriptor is the one who defines the schema of database.
         <property name="version">1</property>
         <property name="transaction_safe">true</property>
 
-        <database-mapping-descriptors>
-            <database-mapping-descriptor>Liquor-Mappings/Liquor.si.xml</database-mapping-descriptor>
-            <database-mapping-descriptor>Liquor-Mappings/LiquorBrand.si.xml</database-mapping-descriptor>
-        </database-mapping-descriptors>
+        <entity-descriptors>
+            <entity-descriptor>Entity-Descriptors/Liquor.si.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/LiquorBrand.si.xml</entity-descriptor>
+        </entity-descriptors>
 
     </database-descriptor>
 
@@ -157,11 +157,11 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 
 - **external_storage**: It specifies whether database resources needs to be saved on external storage or not (SDCard). It is optional field. Default is false.
 
-###### 2. Paths of database mapping descriptor needed under this database descriptor.
+###### 2. Paths of entity descriptor needed under this database descriptor.
 
 > **Note**
 >
-> - Provide database mapping descriptor file path and name.
+> - Provide entity descriptor file path and name.
 
 
 ###### 4. Important points about DatabaseDescriptor.si.xml
