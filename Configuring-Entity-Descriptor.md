@@ -442,7 +442,7 @@ record does not need to be stored multiple times in the relating table.
 
 ***
 
-![Android Sample: Entity Descriptor] (https://raw.github.com/Siminov/android-core/docs/github/v1.0/siminov_core_sample_entity_descriptor_path_example.png "Android Sample: Entity Descriptor")
+![Android Sample: Entity Descriptor] (https://raw.github.com/Siminov/android-core/docs/github/v1.0/siminov_core_sample_database_descriptor_mapping_path_example.png "Android Sample: Entity Descriptor")
 
 ***
 
@@ -450,7 +450,7 @@ record does not need to be stored multiple times in the relating table.
 
 ***
 
-![iOS Sample: Entity Descriptor] (https://raw.github.com/Siminov/ios-core/docs/github/v1.0/siminov_core_sample_entity_descriptor_path_example.png "iOS Sample: Entity Descriptor")
+![iOS Sample: Entity Descriptor] (https://raw.github.com/Siminov/ios-core/docs/github/v1.0/siminov_core_sample_database_descriptor_mapping_path_example.png "iOS Sample: Entity Descriptor")
 
 ***
 
@@ -458,6 +458,6 @@ record does not need to be stored multiple times in the relating table.
 
 ***
 s
-![Windows Sample: Entity Descriptor] (https://raw.github.com/Siminov/windows-core/docs/github/v1.0/siminov_core_sample_entity_descriptor_path_example.png "Windows Sample: Entity Descriptor")
+![Windows Sample: Entity Descriptor] (https://raw.github.com/Siminov/windows-core/docs/github/v1.0/siminov_core_sample_database_descriptor_mapping_path_example.png "Windows Sample: Entity Descriptor")
 
 ***
