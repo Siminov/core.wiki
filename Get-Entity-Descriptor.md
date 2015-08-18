@@ -1,0 +1,67 @@
+## Get Entity Descriptor
+
+#### Android API: Get Entity Descriptor
+
+```java
+
+    public final EntityDescriptor getEntityDescriptor() throws DatabaseException;
+
+```
+
+- _Android Sample: Get Entity Descriptor_
+
+```java
+
+    EntityDescriptor entityDescriptor = null;
+    try {
+        entityDescriptor = new Liquor().getEntityDescriptor();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
+
+#### iOS API: Get Entity Descriptor
+
+```objective-c
+
+    - (SICEntityDescriptor *)getEntityDescriptor;
+
+```
+
+- _iOS Sample: Get Entity Descriptor_
+
+```objective-c
+
+    SICEntityDescriptor *entityDescriptor = nil;
+    @try {
+        entityDescriptor = [[[Liquor alloc] init] getEntityDescriptor];
+    } @catch(SICDatabaseException *databaseException) {
+		//Log it.
+    }
+
+```
+
+#### Windows API: Get Entity Descriptor
+
+```c#
+
+    public EntityDescriptor GetEntityDescriptor();
+
+```
+
+- _Windows Sample: Get Entity Descriptor_
+
+```c#
+
+    EntityDescriptor entityDescriptor = null;
+    try 
+    {
+        entityDescriptor = new Liquor().GetEntityDescriptor();
+    } 
+    catch(DatabaseException de) 
+    {
+		//Log it.
+    }
+
+```
