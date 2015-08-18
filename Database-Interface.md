@@ -10,11 +10,11 @@ Exposes methods to deal with actual database object. It has methods to open, cre
 
         public void close(final DatabaseDescriptor databaseDescriptor) throws DatabaseException;
 
-        public void executeQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query) throws DatabaseException;
+        public void executeQuery(final DatabaseDescriptor databaseDescriptor, final EntityDescriptor entityDescriptor, final String query) throws DatabaseException;
 
-        public void executeBindQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query, final Iterator<Object> columnValues) throws DatabaseException;
+        public void executeBindQuery(final DatabaseDescriptor databaseDescriptor, final EntityDescriptor entityDescriptor, final String query, final Iterator<Object> columnValues) throws DatabaseException;
 
-        public Iterator<Map<String, Object>> executeFetchQuery(final DatabaseDescriptor databaseDescriptor, final DatabaseMappingDescriptor databaseMappingDescriptor, final String query) throws DatabaseException;
+        public Iterator<Map<String, Object>> executeFetchQuery(final DatabaseDescriptor databaseDescriptor, final EntityDescriptor entityDescriptor, final String query) throws DatabaseException;
 
         public void executeMethod(final String methodName, final Object parameters) throws DatabaseException;
 
@@ -32,11 +32,11 @@ Exposes methods to deal with actual database object. It has methods to open, cre
 
     - (void)close:(SICDatabaseDescriptor* const)databaseDescriptor;
 
-    - (void)executeQuery:(SICDatabaseDescriptor* const)databaseDescriptor databaseMappingDescriptor:(SICDatabaseMappingDescriptor* const)databaseMappingDescriptor query:(NSString* const)query;
+    - (void)executeQuery:(SICDatabaseDescriptor* const)databaseDescriptor entityDescriptor:(SICEntityDescriptor* const)entityDescriptor query:(NSString* const)query;
 
-    - (void)executeBindQuery:(SICDatabaseDescriptor* const)databaseDescriptor databaseMappingDescriptor:(SICDatabaseMappingDescriptor* const)databaseMappingDescriptor query:(NSString* const)query columnValues:(NSEnumerator* const)columnValues;
+    - (void)executeBindQuery:(SICDatabaseDescriptor* const)databaseDescriptor entityDescriptor:(SICEntityDescriptor* const)entityDescriptor query:(NSString* const)query columnValues:(NSEnumerator* const)columnValues;
 
-    - (NSEnumerator*)executeSelectQuery:(SICDatabaseDescriptor* const)databaseDescriptor databaseMappingDescriptor:(SICDatabaseMappingDescriptor* const)databaseMappingDescriptor query:(NSString* const)query;
+    - (NSEnumerator*)executeSelectQuery:(SICDatabaseDescriptor* const)databaseDescriptor entityDescriptor:(SICEntityDescriptor* const)entityDescriptor query:(NSString* const)query;
 
     -(void)executeMethod:(NSString* const)methodName parameter:(id const)parameter;
  
@@ -55,11 +55,11 @@ Exposes methods to deal with actual database object. It has methods to open, cre
 
         void Close(DatabaseDescriptor databaseDescriptor);
 
-        void ExecuteQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
+        void ExecuteQuery(DatabaseDescriptor databaseDescriptor, EntityDescriptor entityDescriptor, String query);
 
-        void ExecuteBindQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query, IEnumerator<Object> columnValues);
+        void ExecuteBindQuery(DatabaseDescriptor databaseDescriptor, EntityDescriptor entityDescriptor, String query, IEnumerator<Object> columnValues);
 
-        IEnumerator<IDictionary<String, Object>> ExecuteFetchQuery(DatabaseDescriptor databaseDescriptor, DatabaseMappingDescriptor databaseMappingDescriptor, String query);
+        IEnumerator<IDictionary<String, Object>> ExecuteFetchQuery(DatabaseDescriptor databaseDescriptor, EntityDescriptor entityDescriptor, String query);
 
         void ExecuteMethod(String methodName, Object parameters);
 
