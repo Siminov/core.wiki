@@ -8,19 +8,20 @@ Many-To-One relationship is in which one entity (typically a column or set of co
 
 ```xml 
 
-    <database-mapping-descriptor>
-
-        <entity table_name="name-of-table" class_name="mapped_model_class_name">
+    <entity-descriptor>
 
             <relationships>
 			
-                <many-to-one refer="name-of-variable" refer_to="map_to_model_class_name" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+                <relationship>
+                    <property name="type">many-to-one</property>
+                    <property name="refer">name-of-variable</property>
+                    <property name="refer_to">map_to_model_class_name</property>
+                    <property name="on_update">cascade/restrict/no_action/set_null/set_default</property>
+                    <property name="on_delete">cascade/restrict/no_action/set_null/set_default</property>
                     <property name="load">true/false</property>
-                </many-to-one>		
+                </relationship>		
 		    		
             </relationships>		
 
-        </entity>
-
-    </database-mapping-descriptor>		
+    </entity-descriptor>		
 ```
