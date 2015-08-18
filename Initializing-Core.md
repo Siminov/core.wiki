@@ -218,13 +218,13 @@ Any resource created by siminov framework is places in resource layer of siminov
 	
         public String getDatabaseDescriptorNameBasedOnTableName(final String tableName);
 	
-        public DatabaseMappingDescriptor getDatabaseMappingDescriptorBasedOnClassName(final String className);
+        public EntityDescriptor getEntityDescriptorBasedOnClassName(final String className);
 	
-        public DatabaseMappingDescriptor getDatabaseMappingDescriptorBasedOnTableName(final String tableName);
+        public EntityDescriptor getEntityDescriptorBasedOnTableName(final String tableName);
 	
-        public Iterator<DatabaseMappingDescriptor> getDatabaseMappingDescriptors();
+        public Iterator<EntityDescriptor> getEntityDescriptors();
 	
-        public DatabaseMappingDescriptor requiredDatabaseMappingDescriptorBasedOnClassName(final String className);
+        public EntityDescriptor requiredEntityDescriptorBasedOnClassName(final String className);
 	
         public DatabaseBundle getDatabaseBundle(final String databaseName);
 	
@@ -266,13 +266,13 @@ Any resource created by siminov framework is places in resource layer of siminov
 
     - (NSString *)getDatabaseDescriptorNameBasedOnTableName:(NSString *)tableName;
 
-    - (SICDatabaseMappingDescriptor *)getDatabaseMappingDescriptorBasedOnClassName:(NSString * const)className;
+    - (SICEntityDescriptor *)getEntityDescriptorBasedOnClassName:(NSString * const)className;
 
-    - (SICDatabaseMappingDescriptor *)getDatabaseMappingDescriptorBasedOnTableName:(NSString * const)tableName;
+    - (SICEntityDescriptor *)getEntityDescriptorBasedOnTableName:(NSString * const)tableName;
 
-    - (NSEnumerator *)getDatabaseMappingDescriptors;
+    - (NSEnumerator *)getEntityDescriptors;
 
-    - (SICDatabaseMappingDescriptor *)requiredDatabaseMappingDescriptorBasedOnClassName:(NSString * const)className;
+    - (SICEntityDescriptor *)requiredEntityDescriptorBasedOnClassName:(NSString * const)className;
 
     - (SICDatabaseBundle *)getDatabaseBundle:(NSString * const)databaseName;
 
@@ -318,13 +318,13 @@ Any resource created by siminov framework is places in resource layer of siminov
 	
         String GetDatabaseDescriptorNameBasedOnTableName(String tableName);
 	
-        DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnClassName(String className);
+        EntityDescriptor GetEntityDescriptorBasedOnClassName(String className);
 	
-        DatabaseMappingDescriptor GetDatabaseMappingDescriptorBasedOnTableName(String tableName);
+        EntityDescriptor GetEntityDescriptorBasedOnTableName(String tableName);
 	
-        IEnumerator<DatabaseMappingDescriptor> GetDatabaseMappingDescriptors();
+        IEnumerator<EntityDescriptor> GetEntityDescriptors();
 	
-        DatabaseMappingDescriptor RequiredDatabaseMappingDescriptorBasedOnClassName(String className);
+        EntityDescriptor RequiredEntityDescriptorBasedOnClassName(String className);
 	
         DatabaseBundle GetDatabaseBundle(String databaseName);
 	
