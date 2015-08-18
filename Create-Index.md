@@ -1,22 +1,24 @@
 ## Create Index
 
-Define index structure using DatabaseMappingDescriptor.si.xml file
+Define index structure using EntityDescriptor.si.xml file
 
 #### Android Sample: DatabaseDescriptor.si.xml 
   
 ```xml
 
-    <database-mapping-descriptor>
+    <entity-descriptor>
 
-        <entity table_name="LIQUOR" class_name="siminov.core.sample.model.Liquor">
+        <indexes>
 
-            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-                <column>HISTORY</column>
+            <index>
+                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="unique">true</property>
+                <property name="column">HISTORY</property>
             </index>
 									
-        </entity>
+        </indexes>
 
-    </database-mapping-descriptor>			
+    </entity-descriptor>			
 
 ```
 
@@ -24,17 +26,19 @@ Define index structure using DatabaseMappingDescriptor.si.xml file
 
 ```xml
 
-    <database-mapping-descriptor>
+    <entity-descriptor>
 
-        <entity table_name="LIQUOR" class_name="Liquor">
+        <indexes table_name="LIQUOR" class_name="Liquor">
 
-            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-                <column>HISTORY</column>
+            <index>
+                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="unique">true</property>
+                <property name="column">HISTORY</property>
             </index>
 									
-        </entity>
+        </indexes>
 
-    </database-mapping-descriptor>			
+    </entity-descriptor>			
 
 ```
 
@@ -42,17 +46,19 @@ Define index structure using DatabaseMappingDescriptor.si.xml file
 
 ```xml
 
-    <database-mapping-descriptor>
+    <entity-descriptor>
 
-        <entity table_name="LIQUOR" class_name="Siminov.Core.Sample.Model.Liquor">
+        <indexes table_name="LIQUOR" class_name="Siminov.Core.Sample.Model.Liquor">
 
-            <index name="LIQUOR_INDEX_BASED_ON_LINK" unique="true">
-                <column>HISTORY</column>
+            <index>
+                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="unique">true</property>
+                <property name="column">HISTORY</property>
             </index>
 									
-        </entity>
+        </indexes>
 
-    </database-mapping-descriptor>			
+    </entity-descriptor>			
 
 ```
 
