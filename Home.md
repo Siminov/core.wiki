@@ -60,7 +60,7 @@
 
 #### 5.3 Database Utils API's
 - [Get Database Descriptor] (https://github.com/Siminov/android-core/wiki/Get-Database-Descriptor)
-- [Get Database Mapping Descriptor] (https://github.com/Siminov/android-core/wiki/Get-Database-Mapping-Descriptor)
+- [Get Entity Descriptor] (https://github.com/Siminov/android-core/wiki/Get-Entity-Descriptor)
 - [Get Table Name] (https://github.com/Siminov/android-core/wiki/Get-Table-Name)
 - [Get Column Names] (https://github.com/Siminov/android-core/wiki/Get-Column-Names)
 - [Get Column Values] (https://github.com/Siminov/android-core/wiki/Get-Column-Values)
