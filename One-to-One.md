@@ -8,20 +8,21 @@ One-To-One relationship is in which each row in one database table is linked to 
 
 ```xml
 
-    <database-mapping-descriptor>
-
-        <entity table_name="name-of-table" class_name="full-class-path-of-model-class">
+    <entity-descriptor>
 
             <relationships>
 			
-                <one-to-one refer="name-of-variable" refer_to="full-class-path-of-refer-variable" on_update="cascade/restrict/no_action/set_null/set_default" on_delete="cascade/restrict/no_action/set_null/set_default">
+                <relationship refer="" refer_to="" on_update="" on_delete="">
+                    <property name="type">one-to-one/false</property>
+                    <property name="refer">name-of-variable</property>
+                    <property name="refer_to">full-class-path-of-refer-variable</property>
+                    <property name="on_update">cascade/restrict/no_action/set_null/set_default</property>
+                    <property name="on_delete">cascade/restrict/no_action/set_null/set_default</property>
                     <property name="load">true/false</property>
-                </one-to-one>		
+                </relationship>		
 		    		
             </relationships>		
 
-        </entity>
-
-    </database-mapping-descriptor>		
+    </entity-descriptor>		
 
 ```
