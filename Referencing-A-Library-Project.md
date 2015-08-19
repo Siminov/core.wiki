@@ -8,7 +8,7 @@
 - When the dialog closes, click **Apply** in the **Properties** window.
 - Click **OK** to close the **Properties** window.
 
-![] (https://raw.github.com/Siminov/android-core/docs/github/v1.0/referencing_a_library_project.png "")
+![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/referencing_a_library_project.png "")
 
 
 #### iOS Setup
@@ -21,7 +21,7 @@
 - Set **Build Active Architecture Only** to **No** in build setting.
 - Add **"$(SRCROOT)/include"** to the **Header Search Paths** build setting.
  
-![] (https://raw.github.com/Siminov/ios-core/docs/github/v1.0/referencing_a_library_project_1.png "")
+![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/referencing_a_library_project_1.png "")
 
 #### Windows Setup
 
@@ -30,4 +30,4 @@
 - **Double-click** the class library project. Class Library will appear under the **References** node for the application project.
 - In **Solution Explorer**, right-click **Default.aspx** and then click **View Code**.
 
-![] (https://raw.github.com/Siminov/windows-core/docs/github/v1.0/referencing_a_library_project.png "")
+![] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/referencing_a_library_project.png "")
