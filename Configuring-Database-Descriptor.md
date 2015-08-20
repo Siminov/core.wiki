@@ -177,7 +177,7 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 
 ***
 
-![Android Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/siminov_core_sample_application_database_descriptor_path_example.png "Android Sample - DatabaseDescriptor.si.xml")
+![Android Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/database_descriptor_path.png "Android Sample - DatabaseDescriptor.si.xml")
 
 ***
 
@@ -185,7 +185,7 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 
 ***
 
-![iOS Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/siminov_core_sample_application_database_descriptor_path_example.png "Android Sample - DatabaseDescriptor.si.xml")
+![iOS Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/database_descriptor_path.png "Android Sample - DatabaseDescriptor.si.xml")
 
 ***
 
@@ -193,6 +193,6 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 
 ***
 
-![Windows Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/siminov_core_sample_application_database_descriptor_path_example.png "Windows Sample - DatabaseDescriptor.si.xml")
+![Windows Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/database_descriptor_path.png "Windows Sample - DatabaseDescriptor.si.xml")
 
 ***
