@@ -20,6 +20,6 @@
 **Windows Sample** - Adding Core .dll files into app 
 ***
 
-![Adding Core Windows Build Files] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/siminov_core_sample_application_add_siminov_jar.png)
+![Adding Core Windows Build Files] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/adding_build_files.png)
 
 ***
