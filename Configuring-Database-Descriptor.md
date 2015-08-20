@@ -118,21 +118,21 @@ Database Descriptor is the one who defines the schema of database.
 **Android Sample : Application data folder structure**
 ***
 
-![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/siminov_core_sample_application_data_folder_structure_for_database_name.png "Siminov Core Sample Application Data Folder Structure")
+![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/app_database_structure.png "Siminov Core Sample Application Data Folder Structure")
 
 ***
 
 **iOS Sample : Application data folder structure**
 ***
 
-![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/siminov_core_sample_application_data_folder_structure_for_database_name.png "Siminov Core Sample Application Data Folder Structure")
+![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/app_database_structure.png "Siminov Core Sample Application Data Folder Structure")
 
 ***
 
 **Windows Sample : Application data folder structure**
 ***
 
-![Windows Sample Application Data Folder Structure] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/siminov_core_sample_application_data_folder_structure_for_database_name.png "Windows Core Sample Application Data Folder Structure")
+![Windows Sample Application Data Folder Structure] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/app_database_structure.png "Windows Core Sample Application Data Folder Structure")
 
 ***
 
