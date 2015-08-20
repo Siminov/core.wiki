@@ -9,7 +9,7 @@ Core provides mechanism to configure your library projects:
 - Select the is Library check box and click **Apply**.
 - Click **OK** to close the properties window.
 
-![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/setting_up_a_library_project.png "")
+![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/library_setup.png "")
 
 
 #### iOS Setup
@@ -17,7 +17,7 @@ Core provides mechanism to configure your library projects:
 - In Xcode, create a **Cocoa Touch Static Library project**.
 - The new library project comes with a couple of template source files. You can delete these, and choose to “Move to Trash”.
 
-![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/setting_up_a_library_project.png "")
+![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/library_setup.png "")
 
 
 #### Windows Setup
