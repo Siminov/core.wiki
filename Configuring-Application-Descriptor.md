@@ -227,7 +227,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ***
 
-![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/siminov_application_sample_application_descriptor_path_example.png "Android Sample: Application Descriptor")
+![Android Sample: Application Descriptor] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/application_descriptor_path.png "Android Sample: Application Descriptor")
 
 ***
 
@@ -235,7 +235,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ***
 
-![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/siminov_application_sample_application_descriptor_path_example.png "iOS Sample: Application Descriptor")
+![iOS Sample: Application Descriptor] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/application_descriptor_path.png "iOS Sample: Application Descriptor")
 
 ***
 
@@ -243,6 +243,6 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ***
 
-![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/siminov_application_sample_application_descriptor_path_example.png "Windows Sample: Application Descriptor")
+![Windows Sample: Application Descriptor] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/application_descriptor_path.png "Windows Sample: Application Descriptor")
 
 ***
