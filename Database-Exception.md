@@ -49,3 +49,22 @@ This is general exception, which is thrown through Siminov database API's, if an
  
     }
 ```
+
+
+#### JavaScript API: Database Exception
+
+```javascript
+
+    function DatabaseException() {
+
+        this.getClassName = function() { }
+        this.setClassName = function(className) { }
+
+        this.getMethodName = function() { }
+        this.setMethodName = function(methodName) { }
+
+        this.getMessage = function() { }
+        this.setMessage = function(message) { }
+ 
+    }
+```
