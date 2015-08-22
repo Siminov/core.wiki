@@ -67,3 +67,27 @@
 		//Log It.
     }
 ```
+
+
+
+#### JavaScript API: Drop Index
+
+```c#
+
+    this.dropIndex = function(indexName) { }
+
+```
+
+###### JavaScript Sample: Drop Index
+
+```c#
+
+    var indexName = "LIQUOR_INDEX_BASED_ON_LINK";
+	
+    try {
+        new Liquor().dropIndex(indexName);
+    } catch(databaseException) {
+		//Log It.
+    }
+
+```
