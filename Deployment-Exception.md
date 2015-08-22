@@ -51,3 +51,23 @@ This is run-time exception, which is thrown if any exception occur at time of in
     }
 
 ```
+
+
+#### JavaScript API: Deployment Exception
+
+```javascript
+ 
+    function DeploymentException() {
+
+        this.getClassName = function() { }
+        this.setClassName = function(className) { }
+
+        this.getMethodName = function() { }
+        this.setMethodName = function(methodName) { }
+
+        this.getMessage = function() { }
+        this.setMessage = function(message) { }
+ 
+    }
+
+```
