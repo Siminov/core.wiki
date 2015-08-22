@@ -65,3 +65,25 @@
     }
 
 ```
+
+
+#### JavaScript API: Get Foreign Keys
+
+```javascript
+
+    this.getForeignKeys = function();
+
+```
+
+- _JavaScript Sample: Get Foreign Keys_
+
+```javascript
+
+    var foreignKeys = null;
+    try {
+        foreignKeys = new Liquor().getForeignKeys();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
