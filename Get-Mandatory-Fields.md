@@ -65,3 +65,26 @@
     }
 
 ```
+
+
+
+#### JavaScript API: Get Mandatory Fields
+
+```javascript
+
+    this.getMandatoryFields = function();
+
+```
+
+- _JavaScript Sample: Get Column Names_
+
+```javascript
+
+    var mandatoryFields = null;
+    try {
+        mandatoryFields = new Liquor().getMandatoryFields();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
