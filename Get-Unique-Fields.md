@@ -66,3 +66,25 @@
     }
 
 ```
+
+
+#### JavaScript API: Get Unique Fields
+
+```javascript
+
+    this.getUniqueFields = function();
+
+```
+
+- _JavaScript Sample: Get Column Names_
+
+```javascript
+
+    var uniqueFields = null;
+    try {
+        uniqueFields = new Liquor().getUniqueFields();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
