@@ -112,3 +112,39 @@ End the current transaction.
     }
 
 ```
+
+
+#### JavaScript API: End Transaction
+
+```javascript
+
+    this.endTransaction = function(databaseDescriptor);
+
+```
+
+###### JavaScript Sample: End Transaction
+
+```javascript
+
+    var beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription("beer_description");
+    beer.setHistory("beer_history");
+    beer.setLink("beer_link");
+    beer.setAlcholContent("beer_alchol_content");
+
+    var databaseDescriptor = beer.GetDatabaseDescriptor();
+  
+    try {
+        Database.beginTransaction(databaseDescriptor);
+  		
+        beer.save();
+  
+        Database.commitTransaction(databaseDescriptor);
+    } catch(de) {
+		//Log it.
+    } finally {
+        Database.endTransaction(databaseDescriptor);
+    }
+
+```
