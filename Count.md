@@ -249,3 +249,84 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 	
 ```
 
+
+#### JavaScript API: Count
+
+```javascript
+
+    this.count = function();
+
+```
+
+- _JavaScript: ICount_ 
+
+```javascript
+
+    function ICount() {
+
+        this.distinct = function();
+	
+        this.where = function(column);
+	
+        this.whereClause = function(whereClause);
+	
+        this.and = function(column);
+	
+        this.or = function(column);
+
+        this.groupBy = function(columns);
+	
+        this.having = function(column);
+
+        this.havingClause = function(havingClause);
+	
+        this.column = function(column);
+	
+        this.execute = function();
+	
+    }
+
+```
+
+- _JavaScript: ICountClause_
+
+```javascript
+
+    function ICountClause() {
+
+        this.equalTo = function(value);
+
+        this.notEqualTo = function(value);
+	
+        this.greaterThan = function(value);
+	
+        this.greaterThanEqual = function(value);
+	
+        this.lessThan = function(value);
+	
+        this.lessThanEqual = function(value);
+	
+        this.between = function(start, end);
+	
+        this.like = function(like);
+	
+        this.in = function(values);
+
+    }
+
+```
+
+###### JavaScript Sample: Get Count
+
+```javascript
+
+    int count = 0;
+	
+    try {
+        count = new Liquor().count().where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(de) {
+		//Log it.
+    }
+	
+```
+
