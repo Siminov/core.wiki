@@ -1,4 +1,4 @@
-Entity Descriptor is one which does ORM, it maps your model class to relation database table.
+Entity Descriptor is one which does ORM, it maps Native/JavaScript model class to database table.
 
 ```xml
 
@@ -341,6 +341,83 @@ Entity Descriptor is one which does ORM, it maps your model class to relation da
 ```
 
 
+
+```xml
+
+                      <!-- JavaScript Sample: Entity Descriptor -->
+
+    <entity-descriptor>
+
+        <property name="table_name">LIQUOR</property>
+        <property name="class_name">Liquor</property>
+    
+        <attributes>
+		
+            <attribute>
+                <property name="variable_name">liquorType</property>
+                <property name="column_name">LIQUOR_TYPE</property>
+                <property name="type">string</property>
+                <property name="primary_key">true</property>
+                <property name="not_null">true</property>
+                <property name="unique">true</property>
+            </attribute>		
+
+            <attribute>
+                <property name="variable_name">description</property>
+                <property name="column_name">DESCRIPTION</property>
+                <property name="type">string</property>
+            </attribute>
+
+            <attribute>
+                <property name="variable_name">history</property>
+                <property name="column_name">HISTORY</property>
+                <property name="type">string</property>
+            </attribute>
+
+            <attribute>
+                <property name="variable_name">link</property>
+                <property name="column_name">LINK</property>
+                <property name="type">string</property>
+                <property name="default">www.wikipedia.org</property>
+            </attribute>
+
+            <attribute>
+                <property name="variable_name">alcholContent</property>
+                <property name="column_name">ALCHOL_CONTENT</property>
+                <property name="type">string</property>
+            </attribute>
+
+        </attributes>
+	
+        <indexes>
+	    
+            <index>
+                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="unique">true</property>
+                <property name="column">HISTORY</property>
+            </index>
+	    	    
+        </indexes>
+	
+        <relationships>
+
+            <relationship>
+                <property name="type">one-to-many</property>
+                <property name="refer">liquorBrands</property>
+                <property name="refer_to">LiquorBrand</property>
+                <property name="on_update">cascade</property>
+                <property name="on_delete">cascade</property>
+                <property name="load">true</property>
+            </relationship>		
+
+        </relationships>
+											
+    </entity-descriptor>		
+			
+```
+
+
+
 ## Entity Descriptor Elements
 
 ###### 1. Entity Tag
@@ -358,13 +435,7 @@ It map database table column to its corresponding variable of model class.
 **Properties Of Attribute Tag**
 - _**type**_*: 
 
-**Android Variable Types**: (_int, java.lang.Integer, long, java.lang.Long, 
-float, java.lang.Float, boolean, java.lang.Boolean, char, java.lang.Character, java.lang.String,
-byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mandatory property.
-
-**iOS Variable Types**: (_int, long, float, bool, char, NSString, byte, void, short_). It is mandatory property.
-
-**Windows Variable Types**: (_int, long, float, bool, char, System.String, byte, void, short_). It is mandatory property.
+**Siminov Data Types**: (_primitive-integer, integer, primitive-long, long, primitive-float, float, double, primitive-double, primitive-boolean, boolean, primitive-byte, byte, string_)
 
 - **primary_key***: **TRUE/FALSE**. It defines whether the column is primary key of table or not. It is optional property. Default value is false.
 
@@ -379,15 +450,15 @@ byte, java.lang.Byte, void, java.lang.Void, short, java.lang.Short_). It is mand
 
 > **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
 >
-> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties]**: It will return all properties associated with Entity Descriptor Column.
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:GetProperties | JavaScript:getProperties]**: It will return all properties associated with Entity Descriptor Column.
 >
-> - **Get Property - [Android:getProperty:(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]**: It will return property value associated with property name provided.
+> - **Get Property - [Android:getProperty:(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property) | JavaScript:getProperty(Name-of-Property)]**: It will return property value associated with property name provided.
 >
-> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
+> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:ContainsProperty(Name-of-Property) | JavaScript:containPropert(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
 >
-> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-Of-Property Windows:AddProperty(Name-Of-Property, Value-Of-Property)]**: It will add new property to the  collection of Entity Descriptor Column properties.
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-Of-Property Windows:AddProperty(Name-Of-Property, Value-Of-Property) | JavaScript:addProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the  collection of Entity Descriptor Column properties.
 >
-> - Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-Of-Property | Windows:RemoveProperty(Name-Of-Property)]**: It will remove property from Entity Descriptor Column properties based on name provided.
+> - Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty:Name-Of-Property | Windows:RemoveProperty(Name-Of-Property) | JavaScript:removeProperty(Name-of-Property)]**: It will remove property from Entity Descriptor Column properties based on name provided.
 
 ###### 3. Index Tag
 It defines the structure of index needed on the table.
@@ -457,7 +528,7 @@ record does not need to be stored multiple times in the relating table.
 ### Windows Sample: Entity Descriptor
 
 ***
-s
+
 ![Windows Sample: Entity Descriptor] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/entity_descriptor_path.png "Windows Sample: Entity Descriptor")
 
 ***
