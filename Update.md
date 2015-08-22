@@ -83,3 +83,31 @@
     }
 
 ```
+
+
+#### JavaScript API: Update
+
+```javascript
+
+    this.update = function() {};
+
+```
+
+###### JavaScript Sample: Update
+
+```javascript
+
+    var beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription("beer_description");
+    beer.setHistory("beer_history");
+    beer.setLink("beer_link");
+    beer.setAlcholContent("beer_alchol_content");
+ 
+    try {
+        beer.update();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
