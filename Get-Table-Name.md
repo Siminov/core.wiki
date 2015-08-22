@@ -66,3 +66,25 @@
     }
 
 ```
+
+
+#### JavaScript API: Get Table Name
+
+```javascript
+
+    this.getTableName = function();
+
+```
+
+- _JavaScript Sample: Get Table Name_
+
+```javascript
+
+    var tableName = null;
+    try {
+        tableName = new Liquor().getTableName();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
