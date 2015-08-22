@@ -65,3 +65,26 @@
     }
 
 ```
+
+
+
+#### JavaScript API: Get Primary Keys
+
+```javascript
+
+    this.getPrimaryKeys = function();
+
+```
+
+- _JavaScript Sample: Get Primary Keys_
+
+```javascript
+
+    var primaryKeys = null;
+    try {
+        primaryKeys = new Liquor().getPrimeryKeys();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
