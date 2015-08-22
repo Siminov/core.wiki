@@ -66,3 +66,25 @@
     }
 
 ```
+
+
+#### JavaScript API: Get Column Values
+
+```javascript
+
+    this.getColumnValues = function();
+
+```
+
+- _JavaScript Sample: Get Column Values_
+
+```javascript
+
+    var values = null;
+    try {
+        values = new Liquor().getColumnValues();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
