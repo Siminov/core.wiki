@@ -242,3 +242,81 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
     }
 
 ```
+
+#### JavaScript API: Total
+
+```javascript
+
+    this.total = function();
+
+```
+
+- _JavaScript: ITotal Interface_
+
+```javascript
+
+    function ITotal() {
+
+        this.where = function(column);
+	
+        this.whereClause = function(whereClause);
+	
+        this.and = function(column);
+	
+        this.or = function(column);
+
+        this.groupBy = function(columns);
+	
+        this.having = function(column);
+
+        this.havingClause = function(havingClause);
+	
+        this.column = function(column);
+	
+        this.execute = function();
+	
+    }
+
+```
+
+- _JavaScript: ITotalClause Interface_
+
+```javascript
+
+    function ITotalClause() {
+
+        this.equalTo = function(value);
+
+        this.notEqualTo = function(value);
+	
+        this.greaterThan = function(value);
+	
+        this.greaterThanEqual = function(value);
+	
+        this.lessThan = function(value);
+	
+        this.lessThanEqual = function(value);
+	
+        this.between = function(start, end);
+	
+        this.like = function(like);
+	
+        this.in = function(values);
+	
+    }
+
+```
+
+###### JavaScript Sample: Get Total 
+
+```java
+
+    double total = 0;
+	
+    try {
+        total = new Liquor().total().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(de) {
+		//Log it.
+    }
+
+```
