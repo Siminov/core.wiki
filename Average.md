@@ -242,3 +242,82 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 	
 ```
 
+
+#### JavaScript API: Average
+
+```javascript
+
+    this.avg = function();
+
+```
+
+- _JavaScript: IAverage Interface_
+
+```javascript
+
+    function IAverage() {
+
+        this.where = function(column);
+
+        this.whereClause = function(whereClause);
+	
+        this.and = function(column);
+	
+        this.or = function(column);
+
+        this.groupBy = function(columns);
+
+        this.having = function(column);
+
+        this.havingClause = function(havingClause);
+	
+        this.column = function(column);
+	
+        this.execute = function();
+
+    }
+
+```
+
+- _JavaScript: IAverageClause Interface_
+
+```javascript
+
+    function IAverageClause() {
+
+        this.equalTo = function(value);
+
+        this.notEqualTo = function(value);
+	
+        this.greaterThan = function(value);
+	
+        this.greaterThanEqual = function(value);
+	
+        this.lessThan = function(value);
+	
+        this.lessThanEqual = function(value);
+	
+        this.between = function(start, end);
+	
+        this.like = function(like);
+	
+        this.in = function(values);
+ 
+    }
+
+```
+
+###### JavaScript Sample: Get Average 
+
+```javascript
+
+    double average = 0;
+
+    try {
+        average = new Liquor().avg().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(de) {
+		//Log it.
+    }
+	
+```
+
