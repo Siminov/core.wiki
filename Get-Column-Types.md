@@ -67,3 +67,27 @@
 
 ```
 
+
+
+#### JavaScript API: Get Column Types
+
+```javascript
+
+    this.getColumnTypes = function();
+
+```
+
+- _JavaScript Sample: Get Column Types_
+
+```javascript
+
+    var columnTypes = null;
+    try {
+        columnTypes = new Liquor().getColumnTypes();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
+
+
