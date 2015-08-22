@@ -253,6 +253,99 @@ Database class provides following API's to fetch tuples from table.
     LiquorBrand[] liquorBrands = new LiquorBrand().Select().Where(LiquorBrand.LIQUOR_TYPE).EqualTo(liquorType).Execute();
 ```
 
+
+###### JavaScript API: Select
+
+```javascript
+
+    this.select = function() {};
+
+```
+
+- _**ISelect**_: Exposes API's to provide information based on which tuples will be fetched from table.
+
+```javascript
+
+    function ISelect(select) {
+
+        return {
+
+            interfaceName: "ISelect",
+
+            distinct: select.distinct,
+
+            where: select.where,
+
+            whereClause: select.whereClause,
+
+            and: select.and,
+
+            or: select.or,
+
+            orderBy: select.orderBy,
+
+            ascendingOrderBy: select.ascendingOrderBy,
+
+            descendingOrderBy: select.descendingOrderBy,
+
+            limit: select.limit,
+
+            groupBy: select.groupBy,
+
+            having: select.having,
+
+            havingClause: select.havingClause,
+
+            columns: select.columns,
+
+            execute: select.execute
+        }
+    }
+
+```
+
+
+- _**ISelectClause**_: Exposes API's to provide condition to where clause based on which tuples will be fetched from table.
+
+```javascript
+
+    function ISelectClause(clause) {
+
+        return {
+
+            interfaceName: "ISelectClause",
+
+            equalTo: clause.equalTo,
+
+            notEqualTo: clause.notEqualTo,
+
+            greaterThan: clause.greaterThan,
+
+            greaterThanEqual: clause.greaterThanEqual,
+
+            lessThan: clause.lessThan,
+
+            lessThanEqual: clause.lessThanEqual,
+
+            between: clause.between,
+
+            like: clause.like,
+
+            'in': clause['in']
+        }
+    }
+
+```
+
+- **JavaScript Sample: Select**
+
+```javascript
+
+    var liquorBrands = new LiquorBrand().select().where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType).execute();
+
+```
+
+
 ## 2. Select Manually API
 
 ###### Android API: Select Manually
@@ -321,6 +414,32 @@ Database class provides following API's to fetch tuples from table.
        Liquor[] liquors = null;
        try {
            liquors = new Liquor().Select(query);
+       } catch(DatabaseException de) {
+		//Log it.
+       }
+
+```
+
+
+
+###### JavaScript API: Select Manually
+
+```javascript
+
+    this.select = function(query) {};
+
+```
+
+
+- **JavaScript Sample: Select Manually**
+
+```javascript
+
+       var query = "SELECT * FROM LIQUOR";
+	
+       var liquors = null;
+       try {
+           liquors = new Liquor().select(query);
        } catch(DatabaseException de) {
 		//Log it.
        }
