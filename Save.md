@@ -84,3 +84,33 @@
     }
 
 ```
+
+
+
+#### JavaScript API: Save
+
+```javascript
+
+    this.save = function() {};
+
+```
+
+###### JavaScript Sample: Save
+
+```javascript
+
+    var beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription("beer_description");
+    beer.setHistory("beer_history");
+    beer.setLink("beer_link");
+    beer.setAlcholContent("beer_alchol_content");
+  
+    try {
+        beer.save();
+    } 
+    catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
