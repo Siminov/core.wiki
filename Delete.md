@@ -198,3 +198,69 @@ Database class provides following API's to delete tuples from table.
     liquor.Delete().Execute();
 
 ```
+
+
+
+## JavaScript API: Delete
+
+```javascript
+
+    this.delete = function() { }
+
+```
+
+- JavaScript API: IDelete
+
+```javascript
+
+    function IDelete() {
+
+        this.where = function(column) {};
+	
+        this.whereClause = function(whereClause) {}; 
+
+        this.and = function(column) {};
+	
+        this.or = function(column) {};
+
+        this.execute = function() {};
+
+    }
+```
+
+- JavaScript API: IDeleteClause
+
+```javascript
+
+    function IDeleteClause() {
+
+        this.equalTo = function(value) {};
+
+        this.notEqualTo = function(value) {};
+	
+        this.greaterThan = function(value) {};
+	
+        this.greaterThanEqual = function(value) {};
+	
+        this.lessThan = function(value) {};
+	
+        this.lessThanEqual = function(value) {};
+	
+        this.between = function(start, end) {};
+	
+        this.like = function(like) {};
+	
+        this.in = function(values) {};
+
+    }
+
+```
+
+###### JavaScript Sample: Delete 
+
+```c#
+
+    var liquor = new Liquor();
+    liquor.delete().execute();
+
+```
