@@ -65,3 +65,29 @@
     }
 
 ```
+
+
+
+#### JavaScript API: Get Entity Descriptor
+
+```javascript
+
+    this.getEntityDescriptor = function(){}
+
+```
+
+- _JavaScript Sample: Get Entity Descriptor_
+
+```javascript
+
+    var entityDescriptor = null;
+    try 
+    {
+        entityDescriptor = new Liquor().getEntityDescriptor();
+    } 
+    catch(de) 
+    {
+		//Log it.
+    }
+
+```
