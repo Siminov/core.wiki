@@ -63,3 +63,24 @@
     }
 
 ```
+
+
+#### JavaScript API: Get Database Descriptor
+
+```javascript
+
+    this.getDatabaseDescriptor = function();
+
+```
+
+- _JavaScript Sample: Get Database Descriptor_
+
+```javascript
+
+    try {
+        var databaseDescriptor = new Liquor().getDatabaseDescriptor();
+    } catch(DatabaseException databaseException) {
+		//Log It.
+    }
+
+```
