@@ -241,3 +241,82 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
     }
 	
 ```
+
+
+#### JavaScript API: Maximum
+
+```javascript
+
+    this.max = function();
+
+```
+
+- _JavaScript: IMax Interface_
+
+```javascript
+
+    function IMax() {
+
+        this.where = function(column);
+	
+        this.whereClause = function(whereClause);
+	
+        this.and = function(column);
+	
+        this.or = function(column);
+
+        this.groupBy = function(columns);
+	
+        this.having = function(column);
+
+        this.havingClause = function(havingClause);
+	
+        this.column = function(column);
+	
+        this.execute = function();
+	 
+    }
+
+```
+
+- _JavaScript: IMaxClause Interface_
+
+```javascript
+
+    function IMaxClause() {
+ 
+        this.equalTo = function(value);
+
+        this.notEqualTo = function(value);
+	
+        this.greaterThan = function(value);
+	
+        this.greaterThanEqual = function(value);
+	
+        this.lessThan = function(value);
+	
+        this.lessThanEqual = function(value);
+	
+        this.between = function(start, end);
+	
+        this.like(like);
+	
+        this.in = function(values);
+	
+    }
+
+```
+
+###### JavaScript Sample: Get Maximum 
+
+```javascript
+
+    double maximum = 0;
+	
+    try {
+        maximum = new Liquor().max().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+    } catch(de) {
+		//Log it.
+    }
+	
+```
