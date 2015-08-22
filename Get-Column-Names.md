@@ -66,3 +66,25 @@
     }
 
 ```
+
+
+#### JavaScript API: Get Column Names
+
+```javascript
+
+    this.getColumnNames = function();
+
+```
+
+- _JavaScript Sample: Get Column Names_
+
+```javascript
+
+    var columnNames = null;
+    try {
+        columnNames = new Liquor().getColumnNames();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
