@@ -56,3 +56,24 @@ This is a general exception, which is thrown through basic Siminov API, if any e
 
     }
 ```
+
+
+
+#### JavaScript API: Siminov Exception
+
+```javascript
+
+    function SiminovException() {
+
+        this.getClassName = function() { }
+        this.setClassName = function(className) { }
+
+        this.getMethodName = function() { }
+        this.setMethodName = function(methodName) { }
+
+        this.getMessage = function() { }
+        this.setMessage = function(message) { }
+
+    }
+
+```
