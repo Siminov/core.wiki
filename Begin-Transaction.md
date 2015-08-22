@@ -115,3 +115,39 @@ Transactions can be nested. When the outer transaction is ended all of the work 
     }
 
 ```
+
+#### JavaScript API: Begin Transaction
+
+```javascript
+
+	this.beginTransaction = function(databaseDescriptor);
+
+```
+
+
+###### JavaScript Sample: Begin Transaction
+
+```javascript
+
+    var beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription("beer_description");
+    beer.setHistory("beer_history");
+    beer.setLink("beer_link");
+    beer.setAlcholContent("beer_alchol_content");
+
+    var databaseDescriptor = beer.getDatabaseDescriptor();
+  
+    try {
+        Database.beginTransaction(databaseDescriptor);
+	
+        beer.save();
+  
+        Database.commitTransaction(databaseDescriptor);
+    } catch(de) {
+		//Log it.
+    } finally {
+        Database.endTransaction(databaseDescriptor);
+    }
+
+```
