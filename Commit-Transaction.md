@@ -112,3 +112,38 @@ Marks the current transaction as successful. Finally it will End a transaction.
 
 ```
 
+
+#### JavaScript API: Commit Transaction
+
+```javascript
+
+    this.commitTransaction = function(databaseDescriptor);
+
+```
+
+###### JavaScript Sample: Commit Transaction
+
+```javascript
+
+    var beer = new Liquor();
+    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
+    beer.setDescription("beer_description");
+    beer.setHistory("beer_history");
+    beer.setLink("beer_link");
+    beer.setAlcholContent("beer_alchol_content");
+
+    var databaseDescriptor = beer.getDatabaseDescriptor();
+  
+    try {
+        Database.beginTransaction(databaseDescriptor);
+  		
+        beer.save();
+  
+        Database.commitTransaction(databaseDescriptor);
+    } catch(de) {
+		//Log it.
+    } finally {
+        Database.endTransaction(databaseDescriptor);
+    }
+
+```
