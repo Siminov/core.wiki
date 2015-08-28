@@ -97,6 +97,7 @@ _iOS Sample: Open Or Create_
 
 
 ```objective-c
+
     SICDatabaseDescriptor *databaseDescriptor = [[SICResourceManager getInstance] getDatabaseDescriptorBasedOnName:database-descriptor-name];
     SICIDatabase *database = nil;
 		
