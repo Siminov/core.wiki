@@ -17,27 +17,27 @@ downloads/).
 - Configure SQLCipher in your application. Follow below steps:
     - (a). Copy **sqlcipher.jar**, **guava-r09.jar**, **commons-codec.jar** in your application libs folder.
 ***
-![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_1.png)
+![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_1.android.png)
 ***
     - (b). Copy jar file in your libs folder.
 ***
-![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_2.png)
+![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_2.android.png)
 ***
     - (c). Copy **icudt461.zip** in your application assets folder.
 ***
-    ![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_3.png)
+    ![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_3.android.png)
 ***
 
 - Download and copy **Core SQLCipher** jar in application libs folder.
 
 ***
-![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_4.png)
+![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_4.android.png)
 ***
 
 -  To configure SQLCipher with Core add type property as **sqlcipher** and **password** attribute in **DatabaseDescriptor.si.xml**.
 
 ***
-![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_5.png)
+![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_5.android.png)
 ***
 
 > **Note**
@@ -47,7 +47,7 @@ downloads/).
 ##### Sample: Core SQLCipher Sample Application Structure
 
 ***
-![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_6.png)
+![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/sqlcipher_setup_6.android.png)
 ***
 
 
@@ -64,12 +64,12 @@ downloads/).
  
 
 ***
-![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/sqlcipher_setup_1.png "")
+![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/sqlcipher_setup_1.ios.png "")
 ***
 
 
 - To configure SQLCipher with Siminov add type property as sqlcipher and password attribute in DatabaseDescriptor.si.xml.
 
 *** 
-![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/sqlcipher_setup_2.png "")
+![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/sqlcipher_setup_2.ios.png "")
 ***
