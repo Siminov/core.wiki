@@ -32,7 +32,7 @@ Configuring transaction thread-safe in siminov. To enable/disable transaction t
 ###### Android Sample: Transaction Thread Safe
 ***
 
-![Android Sample: Transaction Thread Safe] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/transaction_safe.android.png "Android Sample: Transaction Thread Safe")
+![Android Sample: Transaction Thread Safe] (https://raw.github.com/Siminov/core/docs/github/v2.0/transaction_safe.android.png "Android Sample: Transaction Thread Safe")
 
 ***
 
@@ -40,14 +40,14 @@ Configuring transaction thread-safe in siminov. To enable/disable transaction t
 ###### iOS Sample: Transaction Thread Safe
 ***
 
-![iOS Sample: Transaction Thread Safe] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/transaction_safe.ios.png "iOS Sample: Transaction Thread Safe")
+![iOS Sample: Transaction Thread Safe] (https://raw.github.com/Siminov/core/docs/github/v2.0/transaction_safe.ios.png "iOS Sample: Transaction Thread Safe")
 
 ***
 
 ###### Windows Sample: Transaction Thread Safe
 ***
 
-![Windows Sample: Transaction Thread Safe] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/transaction_safe.windows.png "Windows Sample: Transaction Thread Safe")
+![Windows Sample: Transaction Thread Safe] (https://raw.github.com/Siminov/core/docs/github/v2.0/transaction_safe.windows.png "Windows Sample: Transaction Thread Safe")
 
 ***
 
