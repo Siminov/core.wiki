@@ -2,7 +2,7 @@
 
 - 1. Define LibraryDescriptor.si.xml file for your library project.
 
-![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/configuring_library_1.png "")
+![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/configuring_library_1.android.png "")
 
 > **Note**
 >
@@ -10,7 +10,7 @@
 
 - 2. Configure LibraryDescriptor.si.xml in your application.
 
-![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/configuring_library_2.png "")
+![] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/configuring_library_2.android.png "")
 
 > **Note**
 >
@@ -21,7 +21,7 @@
 
 - 1. Define LibraryDescriptor.si.xml file for your library project.
 
-![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/configuring_library_1.png "")
+![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/configuring_library_1.ios.png "")
 
 > **Note**
 >
@@ -29,7 +29,7 @@
 
 - 2. Configure LibraryDescriptor.si.xml in your application.
 
-![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/configuring_library_2.png "")
+![] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/configuring_library_2.ios.png "")
 
 > **Note**
 >
@@ -39,7 +39,7 @@
 
 - 1. Define LibraryDescriptor.si.xml file for your library project.
 
-![] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/configuring_library_1.png "")
+![] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/configuring_library_1.windows.png "")
 
 > **Note**
 >
@@ -47,7 +47,7 @@
 
 - 2. Configure LibraryDescriptor.si.xml in your application.
 
-![] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/configuring_library_2.png "")
+![] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/configuring_library_2.windows.png "")
 
 > **Note**
 > - While configuring DatabaseDescriptor.si.xml file you need to provide full library package name in which LibraryDescriptor.si.xml file is defined.
