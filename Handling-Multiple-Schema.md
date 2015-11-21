@@ -3,20 +3,20 @@ Core supports multiple schema's if it is required by application. Basically each
 #### Android Sample: ApplicationDescriptor.si.xml
 ***
 
-![Android Sample - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/database_descriptors.png "Android Sample - ApplicationDescriptor.si.xml")
+![Android Sample - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/database_descriptors.android.png "Android Sample - ApplicationDescriptor.si.xml")
 
 ***
 
 #### iOS Sample: ApplicationDescriptor.si.xml
 ***
 
-![iOS Sample - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/database_descriptors.png "iOS Sample - ApplicationDescriptor.si.xml")
+![iOS Sample - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/database_descriptors.ios.png "iOS Sample - ApplicationDescriptor.si.xml")
 
 ***
 
 #### Windows Sample: ApplicationDescriptor.si.xml
 ***
 
-![Windows Sample - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/database_descriptors.png "Windows Sample - ApplicationDescriptor.si.xml")
+![Windows Sample - ApplicationDescriptor.si.xml] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/database_descriptors.windows.png "Windows Sample - ApplicationDescriptor.si.xml")
 
 ***
