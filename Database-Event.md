@@ -133,7 +133,7 @@ It is triggered when a index is dropped from table. This API provides Database d
 
 ***
 
-![Android Sample: IDatabase Event Handler] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/database_event_handler.android.png "Android Sample: IDatabase Event Handler")
+![Android Sample: IDatabase Event Handler] (https://raw.github.com/Siminov/core/docs/github/v2.0/database_event_handler.android.png "Android Sample: IDatabase Event Handler")
 
 ***
 
@@ -141,7 +141,7 @@ It is triggered when a index is dropped from table. This API provides Database d
 
 ***
 
-![iOS Sample: SICIDatabase Event Handler] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/database_event_handler.ios.png "iOS Sample: SICIDatabase Event Handler")
+![iOS Sample: SICIDatabase Event Handler] (https://raw.github.com/Siminov/core/docs/github/v2.0/database_event_handler.ios.png "iOS Sample: SICIDatabase Event Handler")
 
 ***
 
@@ -150,6 +150,6 @@ It is triggered when a index is dropped from table. This API provides Database d
 
 ***
 
-![Windows Sample: IDatabase Event Handler] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/database_event_handler.windows.png "Windows Sample: IDatabase Event Handler")
+![Windows Sample: IDatabase Event Handler] (https://raw.github.com/Siminov/core/docs/github/v2.0/database_event_handler.windows.png "Windows Sample: IDatabase Event Handler")
 
 ***
