@@ -125,14 +125,14 @@ Database Descriptor is the one who defines the schema of database.
 **iOS Sample : Application data folder structure**
 ***
 
-![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/app_database_structure.ios.png "Siminov Core Sample Application Data Folder Structure")
+![Siminov Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/app_database_structure.ios.png "Siminov Core Sample Application Data Folder Structure")
 
 ***
 
 **Windows Sample : Application data folder structure**
 ***
 
-![Windows Sample Application Data Folder Structure] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/app_database_structure.windows.png "Windows Core Sample Application Data Folder Structure")
+![Windows Sample Application Data Folder Structure] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/app_database_structure.windows.png "Windows Core Sample Application Data Folder Structure")
 
 ***
 
@@ -185,7 +185,7 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 
 ***
 
-![iOS Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/database_descriptor_path.ios.png "Android Sample - DatabaseDescriptor.si.xml")
+![iOS Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/database_descriptor_path.ios.png "Android Sample - DatabaseDescriptor.si.xml")
 
 ***
 
@@ -193,6 +193,6 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 
 ***
 
-![Windows Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/database_descriptor_path.windows.png "Windows Sample - DatabaseDescriptor.si.xml")
+![Windows Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/database_descriptor_path.windows.png "Windows Sample - DatabaseDescriptor.si.xml")
 
 ***
