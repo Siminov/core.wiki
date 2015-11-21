@@ -12,14 +12,14 @@
 **iOS Sample** - Adding Core .A and include folder into app 
 ***
 
-![Adding Core iOS Build Files] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/adding_build_files.ios.png)
+![Adding Core iOS Build Files] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/adding_build_files.ios.png)
 
-![Adding Core iOS Build Files] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/adding_build_files_1.ios.png)
+![Adding Core iOS Build Files] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/adding_build_files_1.ios.png)
 ***
 
 **Windows Sample** - Adding Core .dll files into app 
 ***
 
-![Adding Core Windows Build Files] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/adding_build_files.windows.png)
+![Adding Core Windows Build Files] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/adding_build_files.windows.png)
 
 ***
