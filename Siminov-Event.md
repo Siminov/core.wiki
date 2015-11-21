@@ -147,7 +147,7 @@ It is triggered when Core is shutdown.
 
 ***
 
-![Android Sample: ISiminov Event Handler] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/siminov_event_handler.android.png "Android Sample: ISiminov Event Handler")
+![Android Sample: ISiminov Event Handler] (https://raw.github.com/Siminov/core/docs/github/v2.0/siminov_event_handler.android.png "Android Sample: ISiminov Event Handler")
 
 ***
 
@@ -155,7 +155,7 @@ It is triggered when Core is shutdown.
 
 ***
 
-![iOS Sample: SICISiminov Event Handler] (https://raw.github.com/Siminov/ios-core/docs/github/v2.0/siminov_event_handler.ios.png "iOS Sample: SICISiminov Event Handler")
+![iOS Sample: SICISiminov Event Handler] (https://raw.github.com/Siminov/core/docs/github/v2.0/siminov_event_handler.ios.png "iOS Sample: SICISiminov Event Handler")
 
 ***
 
@@ -163,6 +163,6 @@ It is triggered when Core is shutdown.
 
 ***
 
-![Windows Sample: ISiminov Event Handler] (https://raw.github.com/Siminov/windows-core/docs/github/v2.0/siminov_event_handler.windows.png "Windows Sample: ISiminov Event Handler")
+![Windows Sample: ISiminov Event Handler] (https://raw.github.com/Siminov/core/docs/github/v2.0/siminov_event_handler.windows.png "Windows Sample: ISiminov Event Handler")
 
 ***
