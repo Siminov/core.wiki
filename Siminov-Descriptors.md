@@ -1,4 +1,4 @@
-![Siminov Descriptors] (https://raw.github.com/Siminov/android-core/docs/github/v2.0/descriptors.android.png "Siminov Descriptors")
+![Siminov Descriptors] (https://raw.github.com/Siminov/core/docs/github/v2.0/descriptors.android.png "Siminov Descriptors")
 
 Siminov Framework works based on a set of defined descriptors which can be broadly classified as: 
 
