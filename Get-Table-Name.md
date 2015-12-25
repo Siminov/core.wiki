@@ -14,7 +14,7 @@
 
     String tableName = null;
     try {
-        tableName = new Liquor().getTableName();
+        tableName = new Book().getTableName();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -35,7 +35,7 @@
 
     NSString *tableName = nil;
     @try {
-        tableName = [[[Liquor alloc] init] getTableName];
+        tableName = [[[Book alloc] init] getTableName];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -58,7 +58,7 @@
     String tableName = null;
     try 
     {
-        tableName = new Liquor().GetTableName();
+        tableName = new Book().GetTableName();
     } 
     catch(DatabaseException de) 
     {
@@ -82,7 +82,7 @@
 
     var tableName = null;
     try {
-        tableName = new Liquor().getTableName();
+        tableName = new Book().getTableName();
     } catch(DatabaseException de) {
 		//Log it.
     }
