@@ -73,7 +73,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
     int total = 0;
 	
     try {
-        total = new Liquor().total().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        total = new Book().total().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -153,7 +153,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
     double total = 0;
 	
     @try {
-        total = [[[[[[[Liquor alloc] init] total] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+        total = [[[[[[[Book alloc] init] total] column:[Book COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Book TITLE]] equalTo:@"C"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -234,7 +234,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 	
     try 
     {
-        total = new Liquor().Total().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+        total = new Book().Total().Column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Book.TITLE).EqualTo("C").Execute();
     } 
     catch(DatabaseException de) 
     {
@@ -314,7 +314,7 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
     double total = 0;
 	
     try {
-        total = new Liquor().total().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        total = new Book().total().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(de) {
 		//Log it.
     }
