@@ -74,7 +74,7 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
     int sum = 0;
 	
     try {
-        sum = new Liquor().sum().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        sum = new Book().sum().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -153,7 +153,7 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
     double sum = 0;
 	
     @try {
-        sum = [[[[[[[Liquor alloc] init] sum] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+        sum = [[[[[[[Book alloc] init] sum] column:[Book COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Book TITLE]] equalTo:@"C"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -234,7 +234,7 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 	
     try 
     {
-        sum = new Liquor().Sum().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+        sum = new Book().Sum().Column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Book.TITLE).EqualTo("C").Execute();
     } 
     catch(DatabaseException de) 
     {
@@ -315,7 +315,7 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
     double sum = 0;
 	
     try {
-        sum = new Liquor().sum().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        sum = new Book().sum().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(de) {
 		//Log it.
     }
