@@ -14,7 +14,7 @@
 
     Map<String, Object> values = null;
     try {
-        values = new Liquor().getColumnValues();
+        values = new Book().getColumnValues();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -35,7 +35,7 @@
 
     NSMutableDictionary *values = nil;
     @try {
-        values = [[[Liquor alloc] init] getColumnValues];
+        values = [[[Book alloc] init] getColumnValues];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -58,7 +58,7 @@
     Dictionary<String, Object> values = null;
     try 
     {
-        values = new Liquor().GetColumnValues();
+        values = new Book().GetColumnValues();
     } 
     catch(DatabaseException de) 
     {
@@ -82,7 +82,7 @@
 
     var values = null;
     try {
-        values = new Liquor().getColumnValues();
+        values = new Book().getColumnValues();
     } catch(DatabaseException de) {
 		//Log it.
     }
