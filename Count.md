@@ -75,7 +75,7 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
     int count = 0;
 	
     try {
-        count = new Liquor().count().where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        count = new Book().count().where(Book.TITLE).equalTo("C").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -156,7 +156,7 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
     int count = 0;
 	
     @try {
-        count = [[[[[[Liquor alloc] init] count] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+        count = [[[[[[Book alloc] init] count] where:[Book TITLE]] equalTo:@"C"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -240,7 +240,7 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 	
     try 
     {
-        count = new Liquor().Count().Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+        count = new Book().Count().Where(Book.TITLE).EqualTo("C").Execute();
     } 
     catch(DatabaseException de) 
     {
@@ -323,7 +323,7 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
     int count = 0;
 	
     try {
-        count = new Liquor().count().where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        count = new Book().count().where(Book.TITLE).equalTo("C").execute();
     } catch(de) {
 		//Log it.
     }
