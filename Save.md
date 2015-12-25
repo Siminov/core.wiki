@@ -12,15 +12,14 @@
 
 ```java
 
-    Liquor beer = new Liquor();
-    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
-    beer.setDescription(applicationContext.getString(R.string.beer_description));
-    beer.setHistory(applicationContext.getString(R.string.beer_history));
-    beer.setLink(applicationContext.getString(R.string.beer_link));
-    beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+    Book c = new Book();
+    c.setTitle(Book.TITLE);
+    c.setDescription(applicationContext.getString(R.string.c_description));
+    c.setAuthor(applicationContext.getString(R.string.c_author));
+    c.setLink(applicationContext.getString(R.string.c_link));
   
     try {
-        beer.save();
+        c.save();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -39,15 +38,14 @@
 
 ```objective-c
 
-    Liquor *beer = [[Liquor alloc] init];
-    [beer setLiquorType:[Liquor LIQUOR_TYPE_BEER]];
-    [beer setDescription:@"beer_description"];
-    [beer setHistory:@"beer_history"];
-    [beer setLink:@"beer_link"];
-    [beer setAlcholContent:@"beer_alchol_content"];
+    Book *c = [[Book alloc] init];
+    [c setTitle:[Book BOOK_TYPE_C]];
+    [c setDescription:@"c_description"];
+    [c setHistory:@"c_author"];
+    [c setLink:@"c_link"];
   
     @try {
-        [beer save];
+        [c save];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -67,16 +65,15 @@
 
 ```c#
 
-    Liquor beer = new Liquor();
-    beer.SetLiquorType(Liquor.LIQUOR_TYPE_BEER);
-    beer.SetDescription("beer_description");
-    beer.SetHistory("beer_history");
-    beer.SetLink("beer_link");
-    beer.SetAlcholContent("beer_alchol_content");
+    Book c = new Book();
+    c.SetTitle(Book.BOOK_TYPE_C);
+    c.SetDescription("c_description");
+    c.SetAuthor("c_author");
+    c.SetLink("c_link");
   
     try 
     {
-        beer.Save();
+        c.Save();
     } 
     catch(DatabaseException de) 
     {
@@ -99,15 +96,14 @@
 
 ```javascript
 
-    var beer = new Liquor();
-    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
-    beer.setDescription("beer_description");
-    beer.setHistory("beer_history");
-    beer.setLink("beer_link");
-    beer.setAlcholContent("beer_alchol_content");
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("c_description");
+    c.setHistory("c_author");
+    c.setLink("c_link");
   
     try {
-        beer.save();
+        c.save();
     } 
     catch(DatabaseException de) {
 		//Log it.
