@@ -2,7 +2,7 @@ Entity Descriptor is one which does ORM, it maps Native/JavaScript model class t
 
 ```xml
 
-                   <!-- Design Of EntityDescriptor.si.xml -->
+                   <!-- Design Of EntityDescriptor.xml -->
 
     <entity-descriptor>
 
@@ -118,7 +118,7 @@ Entity Descriptor is one which does ORM, it maps Native/JavaScript model class t
 
 ```xml
 
-                   <!-- Android Sample: EntityDescriptor.si.xml -->
+                   <!-- Android Sample: EntityDescriptor.xml -->
 
     <entity-descriptor>
 
@@ -186,7 +186,7 @@ Entity Descriptor is one which does ORM, it maps Native/JavaScript model class t
 
 ```xml
 
-                <!-- iOS Sample: EntityDescriptor.si.xml -->
+                <!-- iOS Sample: EntityDescriptor.xml -->
 
 
     <entity-descriptor>
@@ -255,7 +255,7 @@ Entity Descriptor is one which does ORM, it maps Native/JavaScript model class t
 
 ```xml
 
-                   <!-- Windows Sample: EntityDescriptor.si.xml -->
+                   <!-- Windows Sample: EntityDescriptor.xml -->
 
 
     <entity-descriptor>
@@ -480,9 +480,9 @@ record does not need to be stored multiple times in the relating table.
 
 > **Note**
 >
-> - Application developer can assign any name to EntityDescriptor.si.xml file.
+> - Application developer can assign any name to EntityDescriptor.xml file.
 >
-> - Descriptor file should be in same place as per defined in DatabaseDescriptor.si.xml file.
+> - Descriptor file should be in same place as per defined in DatabaseDescriptor.xml file.
 
 
 ### Android Sample: Entity Descriptor
