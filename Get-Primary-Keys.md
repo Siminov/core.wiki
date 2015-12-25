@@ -14,7 +14,7 @@
 
     Iterator<String> primaryKeys = null;
     try {
-        primaryKeys = new Liquor().getPrimeryKeys();
+        primaryKeys = new Book().getPrimeryKeys();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -35,7 +35,7 @@
 
     NSArray *primaryKeys = nil;
     @try {
-        primaryKeys = [[[Liquor alloc] init] getPrimeryKeys];
+        primaryKeys = [[[Book alloc] init] getPrimeryKeys];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -57,7 +57,7 @@
     IEnumerator<String> primaryKeys = null;
     try 
     {
-        primaryKeys = new Liquor().GetPrimeryKeys();
+        primaryKeys = new Book().GetPrimeryKeys();
     } 
     catch(DatabaseException de) 
     {
@@ -82,7 +82,7 @@
 
     var primaryKeys = null;
     try {
-        primaryKeys = new Liquor().getPrimeryKeys();
+        primaryKeys = new Book().getPrimeryKeys();
     } catch(DatabaseException de) {
 		//Log it.
     }
