@@ -14,7 +14,7 @@
 
     Iterator<String> mandatoryFields = null;
     try {
-        mandatoryFields = new Liquor().getMandatoryFields();
+        mandatoryFields = new Book().getMandatoryFields();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -35,7 +35,7 @@
 
     NSArray *mandatoryFields = nil;
     @try {
-        mandatoryFields = [[[Liquor alloc] init] getMandatoryFields];
+        mandatoryFields = [[[Book alloc] init] getMandatoryFields];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -57,7 +57,7 @@
     IEnumerator<String> mandatoryFields = null;
     try 
     {
-        mandatoryFields = new Liquor().GetMandatoryFields();
+        mandatoryFields = new Book().GetMandatoryFields();
     } 
     catch(DatabaseException de) 
     {
@@ -82,7 +82,7 @@
 
     var mandatoryFields = null;
     try {
-        mandatoryFields = new Liquor().getMandatoryFields();
+        mandatoryFields = new Book().getMandatoryFields();
     } catch(DatabaseException de) {
 		//Log it.
     }
