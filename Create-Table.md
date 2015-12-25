@@ -17,10 +17,10 @@ Database class also provides API to create table programmatically:
 
 ```java
 	
-    Liquor liquor = new Liquor();
+    Book book = new Book();
 	
     try {
-        liquor.createTable();
+        book.createTable();
     } catch(DatabaseException databaseException) {
 		//Log It
     }
@@ -39,10 +39,10 @@ Database class also provides API to create table programmatically:
 
 ```objective-c
 	
-    Liquor *liquor = [[Liquor alloc] init];
+    Book *book = [[Book alloc] init];
 	
     @try {
-        [liquor createTable];
+        [book createTable];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It
     }
@@ -62,11 +62,11 @@ Database class also provides API to create table programmatically:
 
 ```c#
 	
-    Liquor liquor = new Liquor();
+    Book book = new Book();
 	
     try 
     {
-        liquor.CreateTable();
+        book.CreateTable();
     } 
     catch(DatabaseException databaseException) 
     {
@@ -90,10 +90,10 @@ Database class also provides API to create table programmatically:
 
 ```javascript
 	
-    var liquor = new Liquor();
+    var book = new Book();
 	
     try {
-        liquor.createTable();
+        book.createTable();
     } catch(DatabaseException databaseException) {
 		//Log It
     }
