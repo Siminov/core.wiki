@@ -34,7 +34,7 @@ downloads/).
 ![] (https://raw.github.com/Siminov/core/docs/github/v2.0/sqlcipher_setup_4.android.png)
 ***
 
--  To configure SQLCipher with Core add type property as **sqlcipher** and **password** attribute in **DatabaseDescriptor.si.xml**.
+-  To configure SQLCipher with Core add type property as **sqlcipher** and **password** attribute in **DatabaseDescriptor.xml**.
 
 ***
 ![] (https://raw.github.com/Siminov/core/docs/github/v2.0/sqlcipher_setup_5.android.png)
@@ -68,7 +68,7 @@ downloads/).
 ***
 
 
-- To configure SQLCipher with Siminov add type property as sqlcipher and password attribute in DatabaseDescriptor.si.xml.
+- To configure SQLCipher with Siminov add type property as sqlcipher and password attribute in DatabaseDescriptor.xml.
 
 *** 
 ![] (https://raw.github.com/Siminov/core/docs/github/v2.0/sqlcipher_setup_2.ios.png "")
