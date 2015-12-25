@@ -26,7 +26,7 @@ By default any transaction executed on database is not thread safe, android prov
 
 ```
 
-Configuring transaction thread-safe in siminov. To enable/disable transaction thread-safe in Core you have to use property is locking required defined in DatabaseDescriptor.si.xml file.
+Configuring transaction thread-safe in siminov. To enable/disable transaction thread-safe in Core you have to use property is locking required defined in DatabaseDescriptor.xml file.
 
 
 ###### Android Sample: Transaction Thread Safe
