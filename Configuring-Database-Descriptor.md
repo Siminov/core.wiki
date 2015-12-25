@@ -2,7 +2,7 @@ Database Descriptor is the one who defines the schema of database.
 
 ```xml
 
-                       <!-- Design Of DatabaseDescriptor.si.xml -->
+                       <!-- Design Of DatabaseDescriptor.xml -->
 
     <database-descriptor>
 
@@ -39,7 +39,7 @@ Database Descriptor is the one who defines the schema of database.
 
 ```xml
 
-                  <!-- Android Sample: DatabaseDescriptor.si.xml -->
+                  <!-- Android Sample: DatabaseDescriptor.xml -->
 
     <database-descriptor>
 
@@ -59,7 +59,7 @@ Database Descriptor is the one who defines the schema of database.
 
 ```xml
 
-                     <!-- iOS Sample: DatabaseDescriptor.si.xml -->
+                     <!-- iOS Sample: DatabaseDescriptor.xml -->
 
     <database-descriptor>
 
@@ -79,7 +79,7 @@ Database Descriptor is the one who defines the schema of database.
 
 ```xml
 
-                      <!-- Windows Sample: DatabaseDescriptor.si.xml -->
+                      <!-- Windows Sample: DatabaseDescriptor.xml -->
 
     <database-descriptor>
 
@@ -164,35 +164,35 @@ then you can include SQLCipher implementation provided by Siminov framework in y
 > - Provide entity descriptor file path and name.
 
 
-###### 4. Important points about DatabaseDescriptor.si.xml
+###### 4. Important points about DatabaseDescriptor.xml
 
 > **Note**
 >
-> - You can specify any name for DatabaseDescriptor.si.xml file.
+> - You can specify any name for DatabaseDescriptor.xml file.
 >
-> - If any database folder is created, it will be on the name of database defined in DatabaseDescriptor.si.xml file.
+> - If any database folder is created, it will be on the name of database defined in DatabaseDescriptor.xml file.
 
 
-### Android Sample: DatabaseDescriptor.si.xml
-
-***
-
-![Android Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/core/docs/github/v2.0/database_descriptor_path.android.png "Android Sample - DatabaseDescriptor.si.xml")
+### Android Sample: DatabaseDescriptor.xml
 
 ***
 
-### iOS Sample: DatabaseDescriptor.si.xml
+![Android Sample - DatabaseDescriptor.xml] (https://raw.github.com/Siminov/core/docs/github/v2.0/database_descriptor_path.android.png "Android Sample - DatabaseDescriptor.xml")
 
 ***
 
-![iOS Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/core/docs/github/v2.0/database_descriptor_path.ios.png "Android Sample - DatabaseDescriptor.si.xml")
+### iOS Sample: DatabaseDescriptor.xml
 
 ***
 
-### Windows Sample: DatabaseDescriptor.si.xml
+![iOS Sample - DatabaseDescriptor.xml] (https://raw.github.com/Siminov/core/docs/github/v2.0/database_descriptor_path.ios.png "Android Sample - DatabaseDescriptor.xml")
 
 ***
 
-![Windows Sample - DatabaseDescriptor.si.xml] (https://raw.github.com/Siminov/core/docs/github/v2.0/database_descriptor_path.windows.png "Windows Sample - DatabaseDescriptor.si.xml")
+### Windows Sample: DatabaseDescriptor.xml
+
+***
+
+![Windows Sample - DatabaseDescriptor.xml] (https://raw.github.com/Siminov/core/docs/github/v2.0/database_descriptor_path.windows.png "Windows Sample - DatabaseDescriptor.xml")
 
 ***
