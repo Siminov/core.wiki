@@ -1,8 +1,8 @@
 ## Create Index
 
-Define index structure using EntityDescriptor.si.xml file
+Define index structure using EntityDescriptor.xml file
 
-#### Android Sample: DatabaseDescriptor.si.xml 
+#### Android Sample: DatabaseDescriptor.xml 
   
 ```xml
 
@@ -22,7 +22,7 @@ Define index structure using EntityDescriptor.si.xml file
 
 ```
 
-#### iOS Sample: DatabaseDescriptor.si.xml
+#### iOS Sample: DatabaseDescriptor.xml
 
 ```xml
 
@@ -42,7 +42,7 @@ Define index structure using EntityDescriptor.si.xml file
 
 ```
 
-#### Windows Sample: DatabaseDescriptor.si.xml
+#### Windows Sample: DatabaseDescriptor.xml
 
 ```xml
 
