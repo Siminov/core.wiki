@@ -11,9 +11,9 @@ Define index structure using EntityDescriptor.si.xml file
         <indexes>
 
             <index>
-                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="name">BOOK_INDEX_BASED_ON_AUTHOR</property>
                 <property name="unique">true</property>
-                <property name="column">HISTORY</property>
+                <property name="column">AUTHOR</property>
             </index>
 									
         </indexes>
@@ -28,12 +28,12 @@ Define index structure using EntityDescriptor.si.xml file
 
     <entity-descriptor>
 
-        <indexes table_name="LIQUOR" class_name="Liquor">
+        <indexes table_name="BOOK" class_name="Book">
 
             <index>
-                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="name">BOOK_INDEX_BASED_ON_AUTHOR</property>
                 <property name="unique">true</property>
-                <property name="column">HISTORY</property>
+                <property name="column">AUTHOR</property>
             </index>
 									
         </indexes>
@@ -48,12 +48,12 @@ Define index structure using EntityDescriptor.si.xml file
 
     <entity-descriptor>
 
-        <indexes table_name="LIQUOR" class_name="Siminov.Core.Sample.Model.Liquor">
+        <indexes table_name="BOOK" class_name="Siminov.Core.Sample.Model.Book">
 
             <index>
-                <property name="name">LIQUOR_INDEX_BASED_ON_LINK</property>
+                <property name="name">BOOK_INDEX_BASED_ON_AUTHOR</property>
                 <property name="unique">true</property>
-                <property name="column">HISTORY</property>
+                <property name="column">AUTHOR</property>
             </index>
 									
         </indexes>
