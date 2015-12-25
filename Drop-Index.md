@@ -12,10 +12,10 @@
 
 ```java
 
-    String indexName = "LIQUOR_INDEX_BASED_ON_LINK";
+    String indexName = "BOOK_INDEX_BASED_ON_AUTHOR";
 	
     try {
-        new Liquor().dropIndex(indexName);
+        new Book().dropIndex(indexName);
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
@@ -34,10 +34,10 @@
 
 ```objective-c
 
-    NSString *indexName = @"LIQUOR_INDEX_BASED_ON_LINK";
+    NSString *indexName = @"BOOK_INDEX_BASED_ON_AUTHOR";
 	
     @try {
-        [[[Liquor alloc] init] dropIndex:indexName];
+        [[[Book alloc] init] dropIndex:indexName];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
@@ -56,11 +56,11 @@
 
 ```c#
 
-    String indexName = "LIQUOR_INDEX_BASED_ON_LINK";
+    String indexName = "BOOK_INDEX_BASED_ON_AUTHOR";
 	
     try 
     {
-        new Liquor().DropIndex(indexName);
+        new Book().DropIndex(indexName);
     } 
     catch(DatabaseException databaseException) 
     {
@@ -82,10 +82,10 @@
 
 ```c#
 
-    var indexName = "LIQUOR_INDEX_BASED_ON_LINK";
+    var indexName = "BOOK_INDEX_BASED_ON_AUTHOR";
 	
     try {
-        new Liquor().dropIndex(indexName);
+        new Book().dropIndex(indexName);
     } catch(databaseException) {
 		//Log It.
     }
