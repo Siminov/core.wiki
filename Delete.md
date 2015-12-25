@@ -62,8 +62,8 @@ Database class provides following API's to delete tuples from table.
 
 ```java
 
-    Liquor liquor = new Liquor();
-    liquor.delete().execute();
+    Book book = new Book();
+    book.delete().execute();
 
 ```
 
@@ -127,8 +127,8 @@ Database class provides following API's to delete tuples from table.
 
 ```objective-c
 
-    Liquor *liquor = [[Liquor alloc] init];
-    [[liquor delete] execute];
+    Book *book = [[Book alloc] init];
+    [[book delete] execute];
 
 ```
 
@@ -194,8 +194,8 @@ Database class provides following API's to delete tuples from table.
 
 ```c#
 
-    Liquor liquor = new Liquor();
-    liquor.Delete().Execute();
+    Book book = new Book();
+    book.Delete().Execute();
 
 ```
 
@@ -260,7 +260,7 @@ Database class provides following API's to delete tuples from table.
 
 ```c#
 
-    var liquor = new Liquor();
-    liquor.delete().execute();
+    var book = new Book();
+    book.delete().execute();
 
 ```
