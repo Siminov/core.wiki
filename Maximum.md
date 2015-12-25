@@ -74,7 +74,7 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
     int maximum = 0;
 	
     try {
-        maximum = new Liquor().max().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        maximum = new Book().max().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -152,7 +152,7 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
     double maximum = 0;
 	
     @try {
-        maximum = [[[[[[[Liquor alloc] init] max] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+        maximum = [[[[[[[Book alloc] init] max] column:[Book COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Book TITLE]] equalTo:@"C"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -233,7 +233,7 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 	
     try 
     {
-        maximum = new Liquor().Max().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+        maximum = new Book().Max().Column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Book.TITLE).EqualTo("C").Execute();
     } 
     catch(DatabaseException de) 
     {
@@ -314,7 +314,7 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
     double maximum = 0;
 	
     try {
-        maximum = new Liquor().max().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        maximum = new Book().max().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(de) {
 		//Log it.
     }
