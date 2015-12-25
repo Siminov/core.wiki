@@ -73,7 +73,7 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
     int minimum = 0;
 	
     try {
-        minimum = new Liquor().min().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        minimum = new Book().min().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -151,7 +151,7 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
     double minimum = 0;
 	
     @try {
-        minimum = [[[[[[[Liquor alloc] init] min] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+        minimum = [[[[[[[Book alloc] init] min] column:[Book COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Book TITLE]] equalTo:@"C"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -232,7 +232,7 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 	
     try 
     {
-        minimum = new Liquor().Min().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+        minimum = new Book().Min().Column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Book.TITLE).EqualTo("C").Execute();
     } 
     catch(DatabaseException de) 
     {
@@ -313,7 +313,7 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
     double minimum = 0;
 	
     try {
-        minimum = new Liquor().min().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        minimum = new Book().min().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(de) {
 		//Log it.
     }
