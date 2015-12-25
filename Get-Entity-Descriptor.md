@@ -14,7 +14,7 @@
 
     EntityDescriptor entityDescriptor = null;
     try {
-        entityDescriptor = new Liquor().getEntityDescriptor();
+        entityDescriptor = new Book().getEntityDescriptor();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -35,7 +35,7 @@
 
     SICEntityDescriptor *entityDescriptor = nil;
     @try {
-        entityDescriptor = [[[Liquor alloc] init] getEntityDescriptor];
+        entityDescriptor = [[[Book alloc] init] getEntityDescriptor];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -57,7 +57,7 @@
     EntityDescriptor entityDescriptor = null;
     try 
     {
-        entityDescriptor = new Liquor().GetEntityDescriptor();
+        entityDescriptor = new Book().GetEntityDescriptor();
     } 
     catch(DatabaseException de) 
     {
@@ -83,7 +83,7 @@
     var entityDescriptor = null;
     try 
     {
-        entityDescriptor = new Liquor().getEntityDescriptor();
+        entityDescriptor = new Book().getEntityDescriptor();
     } 
     catch(de) 
     {
