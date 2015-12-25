@@ -14,7 +14,7 @@ Database class provides following API to drop a table.
 ```java
 
     try {
-        new Liquor().dropTable();
+        new Book().dropTable();
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
@@ -34,7 +34,7 @@ Database class provides following API to drop a table.
 ```objective-c
 
     @try {
-        [[[Liquor alloc] init] dropTable];
+        [[[Book alloc] init] dropTable];
     } @catch(SICDatabaseException *databaseException) {
 		//Log It.
     }
@@ -55,7 +55,7 @@ Database class provides following API to drop a table.
 
     try 
     {
-        new Liquor().DropTable();
+        new Book().DropTable();
     } 
     catch(DatabaseException databaseException) 
     {
@@ -78,7 +78,7 @@ Database class provides following API to drop a table.
 ```javascript
 
     try {
-        new Liquor().dropTable();
+        new Book().dropTable();
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
