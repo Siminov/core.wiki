@@ -14,7 +14,7 @@
 
     Iterator<String> foreignKeys = null;
     try {
-        foreignKeys = new Liquor().getForeignKeys();
+        foreignKeys = new Book().getForeignKeys();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -35,7 +35,7 @@
 
     NSArray *foreignKeys = nil;
     @try {
-        foreignKeys = [[[Liquor alloc] init] getForeignKeys];
+        foreignKeys = [[[Book alloc] init] getForeignKeys];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -57,7 +57,7 @@
     IEnumerator<String> foreignKeys = null;
     try 
     {
-        foreignKeys = new Liquor().GetForeignKeys();
+        foreignKeys = new Book().GetForeignKeys();
     } 
     catch(DatabaseException de) 
     {
@@ -81,7 +81,7 @@
 
     var foreignKeys = null;
     try {
-        foreignKeys = new Liquor().getForeignKeys();
+        foreignKeys = new Book().getForeignKeys();
     } catch(DatabaseException de) {
 		//Log it.
     }
