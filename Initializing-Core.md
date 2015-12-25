@@ -181,7 +181,7 @@ Siminov provides **Initialization Layer** which handles the creation of database
 
 - Step 2: If application database does not exists, Core will create database required by the application.
 
-- Step 3: If application database exists, then it will read all descriptors defined by application based on load initially property defined in ApplicationDescriptor.si.xml file.
+- Step 3: If application database exists, then it will read all descriptors defined by application based on load initially property defined in ApplicationDescriptor.xml file.
 
 #### 2. Initialize Resource Manager Layer
 Any resource created by siminov framework is places in resource layer of siminov. You can use API's provided by Resources class to get required object.
