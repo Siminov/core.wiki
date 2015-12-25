@@ -18,7 +18,7 @@ Siminov provides easy way to upgrade application database. It only support addin
 
 ```xml
 
-              <!-- Example: DatabaseDescriptor.si.xml Of Siminov Core Sample -->
+              <!-- Example: DatabaseDescriptor.xml Of Siminov Core Sample -->
 
     <database-descriptor>
 
