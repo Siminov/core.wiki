@@ -16,7 +16,7 @@ Database class provides API to drop complete database from an application.
 
 ```java
 
-    DatabaseDescriptor databaseDescriptor = new Liquor().getDatabaseDescriptor();
+    DatabaseDescriptor databaseDescriptor = new Book().getDatabaseDescriptor();
 	
     try {
         DatabaseHelper.dropDatabase(databaseDescriptor);
@@ -40,7 +40,7 @@ Database class provides API to drop complete database from an application.
 
 ```objective-c
 
-    SICDatabaseDescriptor *databaseDescriptor = [[[Liquor alloc] init] getDatabaseDescriptor];
+    SICDatabaseDescriptor *databaseDescriptor = [[[Book alloc] init] getDatabaseDescriptor];
 	
     @try {
         [SICDatabaseHelper dropDatabase:databaseDescriptor];
@@ -67,7 +67,7 @@ Database class provides API to drop complete database from an application.
 
 ```c#
 
-    DatabaseDescriptor databaseDescriptor = new Liquor().GetDatabaseDescriptor();
+    DatabaseDescriptor databaseDescriptor = new Book().GetDatabaseDescriptor();
 	
     try 
     {
