@@ -17,19 +17,18 @@ Transactions can be nested. When the outer transaction is ended all of the work 
 
 ```java
 
-    Liquor beer = new Liquor();
-    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
-    beer.setDescription(applicationContext.getString(R.string.beer_description));
-    beer.setHistory(applicationContext.getString(R.string.beer_history));
-    beer.setLink(applicationContext.getString(R.string.beer_link));
-    beer.setAlcholContent(applicationContext.getString(R.string.beer_alchol_content));
+    Book c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription(applicationContext.getString(R.string.c_description));
+    c.setAuthor(applicationContext.getString(R.string.c_author));
+    c.setLink(applicationContext.getString(R.string.c_link));
 
-    DatabaseDescriptor databaseDescriptor = beer.getDatabaseDescriptor();
+    DatabaseDescriptor databaseDescriptor = c.getDatabaseDescriptor();
   
     try {
         Database.beginTransaction(databaseDescriptor);
 	
-        beer.save();
+        c.save();
   
         Database.commitTransaction(databaseDescriptor);
     } catch(DatabaseException de) {
@@ -52,19 +51,18 @@ Transactions can be nested. When the outer transaction is ended all of the work 
 
 ```objective-c
 
-    Liquor *beer = [[Liquor alloc] init];
-    [beer setLiquorType:[Liquor LIQUOR_TYPE_BEER]];
-    [beer setDescription:@"beer_description"];
-    [beer setHistory:@"beer_history"];
-    [beer setLink:@"beer_link"];
-    [beer setAlcholContent:@"beer_alchol_content"];
+    Book *c = [[Book alloc] init];
+    [c setTitle:[Book BOOK_TYPE_C]];
+    [c setDescription:@"c_description"];
+    [c setAuthor:@"c_author"];
+    [c setLink:@"c_link"];
 
-    SICDatabaseDescriptor *databaseDescriptor = [beer getDatabaseDescriptor];
+    SICDatabaseDescriptor *databaseDescriptor = [c getDatabaseDescriptor];
   
     @try {
         [SICDatabase beginTransaction:databaseDescriptor];
 	
-        [beer save];
+        [c save];
   
         [SICDatabase commitTransaction:databaseDescriptor];
     } @catch(SICDatabaseException *databaseException) {
@@ -88,20 +86,19 @@ Transactions can be nested. When the outer transaction is ended all of the work 
 
 ```c#
 
-    Liquor beer = new Liquor();
-    beer.SetLiquorType(Liquor.LIQUOR_TYPE_BEER);
-    beer.SetDescription("beer_description");
-    beer.SetHistory("beer_history");
-    beer.SetLink("beer_link");
-    beer.SetAlcholContent("beer_alchol_content");
+    Book c = new Book();
+    c.SetTitle(Book.BOOK_TYPE_C);
+    c.SetDescription("c_description");
+    c.SetAuthor("c_author");
+    c.SetLink("c_link");
 
-    DatabaseDescriptor databaseDescriptor = beer.GetDatabaseDescriptor();
+    DatabaseDescriptor databaseDescriptor = c.GetDatabaseDescriptor();
   
     try 
     {
         Database.BeginTransaction(databaseDescriptor);
 	
-        beer.Save();
+        c.Save();
   
         Database.CommitTransaction(databaseDescriptor);
     } 
@@ -129,19 +126,18 @@ Transactions can be nested. When the outer transaction is ended all of the work 
 
 ```javascript
 
-    var beer = new Liquor();
-    beer.setLiquorType(Liquor.LIQUOR_TYPE_BEER);
-    beer.setDescription("beer_description");
-    beer.setHistory("beer_history");
-    beer.setLink("beer_link");
-    beer.setAlcholContent("beer_alchol_content");
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("C_description");
+    c.setAuthor("C_author");
+    c.setLink("C_link");
 
-    var databaseDescriptor = beer.getDatabaseDescriptor();
+    var databaseDescriptor = c.getDatabaseDescriptor();
   
     try {
         Database.beginTransaction(databaseDescriptor);
 	
-        beer.save();
+        c.save();
   
         Database.commitTransaction(databaseDescriptor);
     } catch(de) {
