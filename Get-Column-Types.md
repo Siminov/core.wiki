@@ -14,7 +14,7 @@
 
     Map<String, String> columnTypes = null;
     try {
-        columnTypes = new Liquor().getColumnTypes();
+        columnTypes = new Book().getColumnTypes();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -36,7 +36,7 @@
 
     NSMutableDictionary *columnTypes = nil;
     @try {
-        columnTypes = [[[Liquor alloc] init] getColumnTypes];
+        columnTypes = [[[Book alloc] init] getColumnTypes];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -58,7 +58,7 @@
     IDictionary<String, String> columnTypes = null;
     try 
     {
-        columnTypes = new Liquor().GetColumnTypes();
+        columnTypes = new Book().GetColumnTypes();
     } 
     catch(DatabaseException de) 
     {
@@ -83,7 +83,7 @@
 
     var columnTypes = null;
     try {
-        columnTypes = new Liquor().getColumnTypes();
+        columnTypes = new Book().getColumnTypes();
     } catch(DatabaseException de) {
 		//Log it.
     }
