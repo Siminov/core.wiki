@@ -74,7 +74,7 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
     int average = 0;
 	
     try {
-        average = new Liquor().avg().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        average = new Book().avg().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -152,7 +152,7 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
     double average = 0;
 	
     @try {
-        average = [[[[[[[Liquor alloc] init] avg] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+        average = [[[[[[[Book alloc] init] avg] column:[Book COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Book TITLE]] equalTo:@"C"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -233,7 +233,7 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 
     try 
     {
-        average = new Liquor().Avg().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();
+        average = new Book().Avg().Column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Book.TITLE).EqualTo("C").Execute();
     } 
     catch(DatabaseException de) 
     {
@@ -314,7 +314,7 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
     double average = 0;
 
     try {
-        average = new Liquor().avg().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();
+        average = new Book().avg().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();
     } catch(de) {
 		//Log it.
     }
