@@ -2,7 +2,7 @@ Library Descriptor is the one who defines the properties of library.
 
 ```xml
 
-               <!-- Design Of LibraryDescriptor.si.xml -->
+               <!-- Design Of LibraryDescriptor.xml -->
 
     <library-descriptor>
 
@@ -28,7 +28,7 @@ Library Descriptor is the one who defines the properties of library.
 
 ```xml
 
-                   <!-- Android Sample: LibraryDescriptor.si.xml -->
+                   <!-- Android Sample: LibraryDescriptor.xml -->
 
     <library-descriptor>
 
@@ -36,7 +36,7 @@ Library Descriptor is the one who defines the properties of library.
         <property name="description">Siminov Core Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -45,7 +45,7 @@ Library Descriptor is the one who defines the properties of library.
 
 ```xml
 
-                  <!-- iOS Sample: LibraryDescriptor.si.xml -->
+                  <!-- iOS Sample: LibraryDescriptor.xml -->
 
     <library-descriptor>
 
@@ -53,7 +53,7 @@ Library Descriptor is the one who defines the properties of library.
         <property name="description">Siminov Core Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -62,7 +62,7 @@ Library Descriptor is the one who defines the properties of library.
 
 ```xml
 
-                  <!-- Windows Sample: LibraryDescriptor.si.xml -->
+                  <!-- Windows Sample: LibraryDescriptor.xml -->
 
     <library-descriptor>
 
@@ -70,7 +70,7 @@ Library Descriptor is the one who defines the properties of library.
         <property name="description">Siminov Core Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -109,9 +109,9 @@ Library Descriptor is the one who defines the properties of library.
 ###### 3. Important points about library descriptor
 > **Note**
 >
-> - Library descriptor file name should be same as LibraryDescriptor.si.xml.
+> - Library descriptor file name should be same as LibraryDescriptor.xml.
 >
-> - It should always be in root package specified in DatabaseDescriptor.si.xml file.
+> - It should always be in root package specified in DatabaseDescriptor.xml file.
 
 ### Android Sample: Library Descriptor
 
