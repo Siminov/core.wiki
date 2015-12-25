@@ -14,7 +14,7 @@
 
     Iterator<String> uniqueFields = null;
     try {
-        uniqueFields = new Liquor().getUniqueFields();
+        uniqueFields = new Book().getUniqueFields();
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -35,7 +35,7 @@
 
     NSArray *uniqueFields = nil;
     @try {
-        uniqueFields = [[[Liquor alloc] init] getUniqueFields];
+        uniqueFields = [[[Book alloc] init] getUniqueFields];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -58,7 +58,7 @@
     IEnumerator<String> uniqueFields = null;
     try 
     {
-        uniqueFields = new Liquor().GetUniqueFields();
+        uniqueFields = new Book().GetUniqueFields();
     } 
     catch(DatabaseException de) 
     {
@@ -82,7 +82,7 @@
 
     var uniqueFields = null;
     try {
-        uniqueFields = new Liquor().getUniqueFields();
+        uniqueFields = new Book().getUniqueFields();
     } catch(DatabaseException de) {
 		//Log it.
     }
