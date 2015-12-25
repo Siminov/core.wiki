@@ -42,7 +42,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ```xml
 
-             <!-- Android Sample: ApplicationDescriptor.si.xml -->
+             <!-- Android Sample: ApplicationDescriptor.xml -->
     <siminov>
 
         <property name="name">SIMINOV CORE SAMPLE</property>	
@@ -52,7 +52,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	
         <!-- Database Descriptors -->
         <database-descriptors>
-            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+            <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
         </database-descriptors>
 
 	
@@ -74,7 +74,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ```xml
 
-              <!-- iOS Sample: ApplicationDescriptor.si.xml -->
+              <!-- iOS Sample: ApplicationDescriptor.xml -->
     <siminov>
 
         <property name="name">SIMINOV CORE SAMPLE</property>	
@@ -84,7 +84,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	
         <!-- Database Descriptors -->
         <database-descriptors>
-             <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+             <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
         </database-descriptors>
 
 	
@@ -106,7 +106,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 ```xml
 
-              <!-- Windows Sample: ApplicationDescriptor.si.xml -->
+              <!-- Windows Sample: ApplicationDescriptor.xml -->
     <siminov>
 
         <property name="name">SIMINOV CORE SAMPLE</property>	
@@ -116,7 +116,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 	
         <!-- Database Descriptors -->
         <database-descriptors>
-            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+            <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
         </database-descriptors>
 
 	
@@ -185,8 +185,8 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 ###### 4. Paths of all library descriptors needed by the application.
 
 > <b>Note</b>: 
-> - Provide full package name under which LibraryDescriptor.si.xml file is placed.
-> - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
+> - Provide full package name under which LibraryDescriptor.xml file is placed.
+> - Siminov framework will automatically read LibraryDescriptor.xml file defined under package name provided.
 
 ###### 5. Event handlers implemented by application
 
@@ -218,7 +218,7 @@ Application Descriptor is the one who connects application to Siminov Core Frame
 
 > **Note**
 >
-> - Application descriptor file name should always be same as ApplicationDescriptor.si.xml only.
+> - Application descriptor file name should always be same as ApplicationDescriptor.xml only.
 >
 > - It should always be in root folder of application assets.
 
