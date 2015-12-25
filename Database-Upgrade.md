@@ -29,8 +29,8 @@ Siminov provides easy way to upgrade application database. It only support addin
         <property name="external_storage">false</property>
 		
         <entity-descriptors>
-            <entity-descriptor>Entity-Descriptors/Liquor.si.xml</entity-descriptor>
-            <entity-descriptor>Entity-Descriptors/LiquorBrand.si.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/Book.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/Lession.xml</entity-descriptor>
         </entity-descriptors>
 	
     </database-descriptor>
