@@ -49,8 +49,8 @@ Database Descriptor is the one who defines the schema of database.
         <property name="transaction_safe">true</property>
 
         <entity-descriptors>
-            <entity-descriptor>Entity-Descriptors/Liquor.si.xml</entity-descriptor>
-            <entity-descriptor>Entity-Descriptors/LiquorBrand.si.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/Book.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/Lession.xml</entity-descriptor>
         </entity-descriptors>
 
     </database-descriptor>
@@ -69,8 +69,8 @@ Database Descriptor is the one who defines the schema of database.
         <property name="transaction_safe">true</property>
 
         <entity-descriptors>
-            <entity-descriptor>Entity-Descriptors/Liquor.si.xml</entity-descriptor>
-            <entity-descriptor>Entity-Descriptors/LiquorBrand.si.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/Book.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/Lession.xml</entity-descriptor>
         </entity-descriptors>
 
     </database-descriptor>
@@ -89,8 +89,8 @@ Database Descriptor is the one who defines the schema of database.
         <property name="transaction_safe">true</property>
 
         <entity-descriptors>
-            <entity-descriptor>Entity-Descriptors/Liquor.si.xml</entity-descriptor>
-            <entity-descriptor>Entity-Descriptors/LiquorBrand.si.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/Book.xml</entity-descriptor>
+            <entity-descriptor>Entity-Descriptors/Lession.xml</entity-descriptor>
         </entity-descriptors>
 
     </database-descriptor>
