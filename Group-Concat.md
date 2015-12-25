@@ -76,7 +76,7 @@ Exposes API's to get group concat that returns a string which is the concatenati
     int groupConcat = 0;
 	
     try {
-        groupConcat = new Liquor().groupConcat().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();				
+        groupConcat = new Book().groupConcat().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();				
     } catch(DatabaseException de) {
 		//Log it.
     }
@@ -156,7 +156,7 @@ Exposes API's to get group concat that returns a string which is the concatenati
     NSString *groupConcat = 0;
 	
     @try {
-        groupConcat = [[[[[[[Liquor alloc] init] groupConcat] column:[Liquor COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Liquor LIQUOR_TYPE]] equalTo:@"RUM"] execute];
+        groupConcat = [[[[[[[Book alloc] init] groupConcat] column:[Book COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE]] where:[Book TITLE]] equalTo:@"C"] execute];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -239,7 +239,7 @@ Exposes API's to get group concat that returns a string which is the concatenati
 	
     try 
     {
-        groupConcat = new Liquor().GroupConcat().Column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Liquor.LIQUOR_TYPE).EqualTo("RUM").Execute();				
+        groupConcat = new Book().GroupConcat().Column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).Where(Book.TITLE).EqualTo("C").Execute();				
     } 
     catch(DatabaseException de) 
     {
@@ -322,7 +322,7 @@ Exposes API's to get group concat that returns a string which is the concatenati
     var groupConcat = 0;
 	
     try {
-        groupConcat = new Liquor().groupConcat().column(Liquor.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Liquor.LIQUOR_TYPE).equalTo("RUM").execute();				
+        groupConcat = new Book().groupConcat().column(Book.COLUMN_NAME_WHICH_CONTAIN_NUMBRIC_VALUE).where(Book.TITLE).equalTo("C").execute();				
     } catch(de) {
 		//Log it.
     }
