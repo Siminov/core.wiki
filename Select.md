@@ -82,7 +82,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```java
 
-     LiquorBrand[] liquorBrands = new LiquorBrand().select().where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType).execute();
+     Lession[] lessions = new Lession().select().where(Lession.TITLE).equalTo(bookTitle).execute();
 ```
 
 
@@ -166,7 +166,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```objective-c
 
-    NSArray *liquorBrands = [[[[[[LiquorBrand alloc] init] select] where:[LiquorBrand LIQUOR_TYPE]] equalTo:liquorType] execute];
+    NSArray *lessions = [[[[[[Lession alloc] init] select] where:[Lession TITLE]] equalTo:bookTitle] execute];
 ```
 
 ###### Windows API: Select
@@ -250,7 +250,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```c#
 
-    LiquorBrand[] liquorBrands = new LiquorBrand().Select().Where(LiquorBrand.LIQUOR_TYPE).EqualTo(liquorType).Execute();
+    Lession[] lessions = new Lession().Select().Where(Lession.TITLE).EqualTo(bookTitle).Execute();
 ```
 
 
@@ -341,7 +341,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```javascript
 
-    var liquorBrands = new LiquorBrand().select().where(LiquorBrand.LIQUOR_TYPE).equalTo(liquorType).execute();
+    var lessions = new Lession().select().where(Lession.TITLE).equalTo(bookTitle).execute();
 
 ```
 
@@ -361,11 +361,11 @@ Database class provides following API's to fetch tuples from table.
 
 ```java
 
-       String query = "SELECT * FROM LIQUOR";
+       String query = "SELECT * FROM BOOK";
 	
-       Liquor[] liquors = null;
+       Book[] books = null;
        try {
-           liquors = new Liquor().select(query);
+           books = new Book().select(query);
        } catch(DatabaseException de) {
 		//Log it.
        }
@@ -384,11 +384,11 @@ Database class provides following API's to fetch tuples from table.
 
 ```objective-c
 
-    NSString *query = @"SELECT * FROM LIQUOR";
+    NSString *query = @"SELECT * FROM BOOK";
 	
-    NSArray *liquors = nil;
+    NSArray *books = nil;
     @try {
-        liquors = [[[Liquor alloc] init] select:query];
+        books = [[[Book alloc] init] select:query];
     } @catch(SICDatabaseException *databaseException) {
 		//Log it.
     }
@@ -409,11 +409,11 @@ Database class provides following API's to fetch tuples from table.
 
 ```c#
 
-       String query = "SELECT * FROM LIQUOR";
+       String query = "SELECT * FROM BOOK";
 	
-       Liquor[] liquors = null;
+       Book[] books = null;
        try {
-           liquors = new Liquor().Select(query);
+           books = new Book().Select(query);
        } catch(DatabaseException de) {
 		//Log it.
        }
@@ -435,11 +435,11 @@ Database class provides following API's to fetch tuples from table.
 
 ```javascript
 
-       var query = "SELECT * FROM LIQUOR";
+       var query = "SELECT * FROM BOOK";
 	
-       var liquors = null;
+       var books = null;
        try {
-           liquors = new Liquor().select(query);
+           books = new Book().select(query);
        } catch(DatabaseException de) {
 		//Log it.
        }
