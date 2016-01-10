@@ -298,7 +298,9 @@ Database class provides following API's to fetch tuples from table.
 
             columns: select.columns,
 
-            execute: select.execute
+            execute: select.execute,
+
+            executeAsync: select.executeAsync
         }
     }
 
@@ -342,6 +344,40 @@ Database class provides following API's to fetch tuples from table.
 ```javascript
 
     var lessions = new Lession().select().where(Lession.TITLE).equalTo(bookTitle).execute();
+
+```
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(books) {
+
+    }
+
+
+    new Book().select().executeAsync(callback);
+
+```
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var selectCallback = new Callback();
+        selectCallback.onSuccess = function(books) {
+
+        }
+
+        new Book().select().executeAsync(selectCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Book().getDatabaseDescriptor();
+    Database.beginTransaction(databaseDescriptor, callback);
 
 ```
 
