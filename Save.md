@@ -88,7 +88,8 @@
 
 ```javascript
 
-    this.save = function() {};
+    - this.save = function() {};
+    - this.saveAsync = function(callback, transaction) {};
 
 ```
 
