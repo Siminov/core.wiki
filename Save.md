@@ -152,6 +152,6 @@
     }
 
     var databaseDescriptor = c.getDatabaseDescriptor();
-    Database.beginTransaction(databaseDescriptor, callback);
+    Database.beginTransactionAsync(databaseDescriptor, callback);
 
 ```
