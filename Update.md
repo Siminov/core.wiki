@@ -86,7 +86,8 @@
 
 ```javascript
 
-    this.update = function() {};
+    - this.update = function() {};
+    - this.updateAsync = function(callback, transaction) {};
 
 ```
 
@@ -106,4 +107,49 @@
 		//Log it.
     }
 
+```
+
+```javascript
+
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("c_description");
+    c.setAuthor("c_author");
+    c.setLink("c_link");
+ 
+    var callback = new Callback();
+    callback.onSuccess = function() {
+
+    }
+   
+    c.saveAsync(callback);
+
+```
+
+```javascript
+
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("c_description");
+    c.setAuthor("c_author");
+    c.setLink("c_link");
+ 
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var updateCallback = new Callback();
+        updateCallback.onSuccess = function() {
+
+        }
+
+        c.updateAsync(updateCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+   
+    var databaseDescriptor = c.getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);   
+ 
 ```
