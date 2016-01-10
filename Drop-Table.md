@@ -64,23 +64,3 @@ Database class provides following API to drop a table.
 
 ```
 
-
-#### JavaScript API: Drop Table
-
-```javascript
-
-    function dropTable() {};
-
-```
-
-###### JavaScript Sample: Drop Table
-
-```javascript
-
-    try {
-        new Book().dropTable();
-    } catch(DatabaseException databaseException) {
-		//Log It.
-    }
-
-```
