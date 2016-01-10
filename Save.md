@@ -110,3 +110,47 @@
     }
 
 ```
+
+```javascript
+
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("c_description");
+    c.setHistory("c_author");
+    c.setLink("c_link");
+  
+    var callback = new Callback();
+    callback.onSuccess = function() {
+
+    }
+
+    c.saveAsync(callback);
+
+```
+
+```javascript
+
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("c_description");
+    c.setHistory("c_author");
+    c.setLink("c_link");
+  
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var saveCallback = new Callback;
+        saveCallback.onSuccess = function() {
+        }
+
+        c.saveAsync(saveCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = c.getDatabaseDescriptor();
+    Database.beginTransaction(databaseDescriptor, callback);
+
+```
