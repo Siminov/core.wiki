@@ -82,7 +82,8 @@ Database class also provides API to create table programmatically:
 
 ```javascript
 
-    function createTable() {};
+    - function createTable() {};
+    - function createTable(callback, transaction) {};
 
 ```
 
@@ -97,5 +98,11 @@ Database class also provides API to create table programmatically:
     } catch(DatabaseException databaseException) {
 		//Log It
     }
+
+```
+
+```javascript
+
+    var book = new Book();
 
 ```
