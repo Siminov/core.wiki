@@ -74,35 +74,3 @@ Database class also provides API to create table programmatically:
     }
 
 ```
-
-
-
-
-#### JavaScript API: Create Table
-
-```javascript
-
-    - function createTable() {};
-    - function createTable(callback, transaction) {};
-
-```
-
-###### JavaScript Sample: Create Table
-
-```javascript
-	
-    var book = new Book();
-	
-    try {
-        book.createTable();
-    } catch(DatabaseException databaseException) {
-		//Log It
-    }
-
-```
-
-```javascript
-
-    var book = new Book();
-
-```
