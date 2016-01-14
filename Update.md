@@ -122,7 +122,7 @@
 
     }
    
-    c.saveAsync(callback);
+    c.updateAsync(callback);
 
 ```
 
