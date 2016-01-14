@@ -72,7 +72,8 @@
 
 ```javascript
 
-    this.getPrimaryKeys = function();
+    - this.getPrimaryKeys = function();
+    - this.getPrimaryKeysAsync = function(callback, transaction);
 
 ```
 
@@ -86,5 +87,42 @@
     } catch(DatabaseException de) {
 		//Log it.
     }
+
+```
+
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(primaryKeys) {
+
+    }
+
+    new Book().getPrimaryKeysAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var primaryKeysCallback = new Callback();
+        primaryKeysCallback.onSuccess = function() {
+
+        }
+
+        new Book().getPrimaryKeysAsync(primaryKeysCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
 
 ```
