@@ -274,6 +274,8 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
         this.column = function(column);
 	
         this.execute = function();
+
+        this.executeAsync = function(callback, transaction);
 	
     }
 
@@ -318,5 +320,41 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
     } catch(de) {
 		//Log it.
     }
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(total) {
+
+    }
+
+    new Book().total().executeAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var totalCallback = new Callback();
+        totalCallback.onSuccess = function() {
+
+        }
+
+        new Book().total().executeAsync(totalCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
 
 ```
