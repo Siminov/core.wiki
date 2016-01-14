@@ -117,7 +117,8 @@ Transactions can be nested. When the outer transaction is ended all of the work 
 
 ```javascript
 
-	this.beginTransaction = function(databaseDescriptor);
+	- this.beginTransaction = function(databaseDescriptor);
+        - this.beginTransactionAsync = function(databaseDescriptor, callback);
 
 ```
 
@@ -145,5 +146,29 @@ Transactions can be nested. When the outer transaction is ended all of the work 
     } finally {
         Database.endTransaction(databaseDescriptor);
     }
+
+```
+
+
+```javascript
+
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("C_description");
+    c.setAuthor("C_author");
+    c.setLink("C_link");
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Book().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
 
 ```
