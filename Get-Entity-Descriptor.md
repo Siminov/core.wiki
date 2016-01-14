@@ -91,3 +91,39 @@
     }
 
 ```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(entityDescriptor) {
+
+    }
+
+    new Book().getEntityDescriptorAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var entityDescriptorCallback = new Callback();
+        entityDescriptorCallback.onSuccess = function() {
+
+        }
+
+        new Book().getEntityDescriptorAsync(entityDescriptorCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
+
+```
