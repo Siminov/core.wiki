@@ -69,7 +69,8 @@
 
 ```javascript
 
-    this.getDatabaseDescriptor = function();
+    - this.getDatabaseDescriptor = function();
+    - this.getDatabaseDescriptorAsync = function(callback, transaction);
 
 ```
 
@@ -82,5 +83,40 @@
     } catch(DatabaseException databaseException) {
 		//Log It.
     }
+
+```
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(databaseDescriptor) {
+
+    }
+
+    new Book().getDatabaseDescriptorAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var databaseDescriptorCallback = new Callback();
+        databaseDescriptorCallback.onSuccess = function() {
+
+        }
+
+        new Book().getDatabaseDescriptorAsync(databaseDescriptorCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
 
 ```
