@@ -274,6 +274,8 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
         this.column = function(column);
 	
         this.execute = function();
+ 
+        this.executeAsync = function(callback, transaction);
 
     }
 
@@ -321,3 +323,38 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 	
 ```
 
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(avg) {
+
+    }
+
+    new Book().avg().executeAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var avgCallback = new Callback();
+        avgCallback.onSuccess = function() {
+
+        }
+
+        new Book().avg().executeAsync(avgCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
+
+```
