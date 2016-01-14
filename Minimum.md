@@ -274,6 +274,8 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 	
         this.execute = function();
 
+        this.executeAsync = function(callback, transaction);
+
     }
 
 ```
@@ -318,4 +320,40 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 		//Log it.
     }
 	
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(min) {
+
+    }
+
+    new Book().min().executeAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var minCallback = new Callback();
+        minCallback.onSuccess = function() {
+
+        }
+
+        new Book().min().executeAsync(minCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
+
 ```
