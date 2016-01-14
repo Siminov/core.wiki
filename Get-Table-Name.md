@@ -72,7 +72,8 @@
 
 ```javascript
 
-    this.getTableName = function();
+    - this.getTableName = function();
+    - this.getTableNameAsync = function(callback, transaction);
 
 ```
 
