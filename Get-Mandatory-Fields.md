@@ -72,7 +72,8 @@
 
 ```javascript
 
-    this.getMandatoryFields = function();
+    - this.getMandatoryFields = function();
+    - this.getMandatoryFieldsAsync = function(callback, transaction);
 
 ```
 
@@ -86,5 +87,41 @@
     } catch(DatabaseException de) {
 		//Log it.
     }
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(mandatoryFields) {
+
+    }
+
+    new Book().getMandatoryFieldsAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var mandatoryFieldsCallback = new Callback();
+        mandatoryFieldsCallback.onSuccess = function() {
+
+        }
+
+        new Book().getMandatoryFieldsAsync(mandatoryFieldsCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
 
 ```
