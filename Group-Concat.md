@@ -283,6 +283,8 @@ Exposes API's to get group concat that returns a string which is the concatenati
 	
         this.execute = function();
 
+        this.executeAsync = function(callback, transaction);
+
     }
 
 ```
@@ -326,5 +328,41 @@ Exposes API's to get group concat that returns a string which is the concatenati
     } catch(de) {
 		//Log it.
     }
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(groupConcat) {
+
+    }
+
+    new Book().groupConcat().executeAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var groupConcatCallback = new Callback();
+        groupConcatCallback.onSuccess = function() {
+
+        }
+
+        new Book().groupConcat().executeAsync(groupConcatCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
 
 ```
