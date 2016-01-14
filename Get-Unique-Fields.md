@@ -73,6 +73,7 @@
 ```javascript
 
     this.getUniqueFields = function();
+    this.getUniqueFieldsAsync = function(callback, transaction);
 
 ```
 
@@ -86,5 +87,41 @@
     } catch(DatabaseException de) {
 		//Log it.
     }
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(uniqueFields) {
+
+    }
+
+    new Book().getUniqueFieldsAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var uniqueFieldsCallback = new Callback();
+        uniqueFieldsCallback.onSuccess = function() {
+
+        }
+
+        new Book().getUniqueFieldsAsync(uniqueFieldsCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
 
 ```
