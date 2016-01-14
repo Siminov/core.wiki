@@ -73,7 +73,8 @@
 
 ```javascript
 
-    this.getColumnTypes = function();
+    - this.getColumnTypes = function();
+    - this.getColumnTypesAsync = function(callback, transaction);
 
 ```
 
@@ -91,3 +92,37 @@
 ```
 
 
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(columnTypes) {
+
+    }
+
+    new Book().getColumnTypesAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var columnTypesCallback = new Callback();
+        columnTypesCallback.onSuccess = function() {
+
+        }
+
+        new Book().getDatabaseDescriptorAsync(columnTypesCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
+
+```
