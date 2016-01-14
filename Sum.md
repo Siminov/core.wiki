@@ -276,6 +276,8 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 	
         this.execute = function();
 
+        this.executeAsync = function(callback, transaction);
+
     }
 
 ```
@@ -320,4 +322,40 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 		//Log it.
     }
 	
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(sum) {
+
+    }
+
+    new Book().sum().executeAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var sumCallback = new Callback();
+        sumCallback.onSuccess = function() {
+
+        }
+
+        new Book().sum().executeAsync(sumCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
+
 ```
