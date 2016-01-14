@@ -72,7 +72,8 @@
 
 ```javascript
 
-    this.getEntityDescriptor = function(){}
+    - this.getEntityDescriptor = function() {}
+    - this.getEntityDescriptorAsync = function(callback, transaction) {}
 
 ```
 
