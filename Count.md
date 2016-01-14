@@ -35,7 +35,7 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
         public ICount column(String column);
 	
         public Object execute() throws DatabaseException;
-	
+
     }
 
 ```
@@ -283,6 +283,8 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
         this.column = function(column);
 	
         this.execute = function();
+
+        this.executeAsync = function(callback, transaction);
 	
     }
 
@@ -330,3 +332,38 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 	
 ```
 
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(count) {
+
+    }
+
+    new Book().count().executeAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var countCallback = new Callback();
+        countCallback.onSuccess = function() {
+
+        }
+
+        new Book().count().executeAsync(countCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
+
+```
