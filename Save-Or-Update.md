@@ -92,3 +92,76 @@
     }
 
 ```
+
+
+#### JavaScript API: Save Or Update
+
+```javascript
+
+    - this.saveOrUpdate = function() {};
+    - this.saveOrUpdate = function(callback, transaction) {};
+
+```
+
+###### JavaScript Sample: Save Or Update
+
+```javascript
+
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("c_description");
+    c.setAuthor("c_author");
+    c.setLink("c_link");
+ 
+    try {
+        c.saveOrUpdate();
+    } catch(DatabaseException de) {
+		//Log it.
+    }
+
+```
+
+```javascript
+
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("c_description");
+    c.setAuthor("c_author");
+    c.setLink("c_link");
+ 
+    var callback = new Callback();
+    callback.onSuccess = function() {
+
+    }
+   
+    c.saveOrUpdateAsync(callback);
+
+```
+
+```javascript
+
+    var c = new Book();
+    c.setTitle(Book.BOOK_TYPE_C);
+    c.setDescription("c_description");
+    c.setAuthor("c_author");
+    c.setLink("c_link");
+ 
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var saveOrUpdateCallback = new Callback();
+        saveOrUpdateCallback.onSuccess = function() {
+
+        }
+
+        c.saveOrUpdateAsync(saveOrUpdateCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+   
+    var databaseDescriptor = c.getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);   
+ 
+```
