@@ -88,3 +88,39 @@
     }
 
 ```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(tableName) {
+
+    }
+
+    new Book().getTableNameAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var tableNameCallback = new Callback();
+        tableNameCallback.onSuccess = function() {
+
+        }
+
+        new Book().getTableNameAsync(tableNameCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
+
+```
