@@ -205,7 +205,7 @@ Database class provides following API's to delete tuples from table.
 
 ```javascript
 
-    this.delete = function() { }
+    - this.delete = function() { }
 
 ```
 
@@ -224,6 +224,8 @@ Database class provides following API's to delete tuples from table.
         this.or = function(column) {};
 
         this.execute = function() {};
+
+        this.executeAsync = function(callback, transaction) {};
 
     }
 ```
@@ -263,4 +265,42 @@ Database class provides following API's to delete tuples from table.
     var book = new Book();
     book.delete().execute();
 
+```
+
+```c#
+
+    var book = new Book();
+
+    var callback = new Callback();
+    callback.onSuccess = function() {
+
+    }
+
+    book.delete().executeAsync(callback);
+
+```
+
+
+```c#
+
+    var book = new Book();
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var deleteCallback = new Callback();
+        deleteCallback.onSuccess = function() {
+
+        }
+
+        new Book().delete().executeAsync(deleteCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Book().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+        
 ```
