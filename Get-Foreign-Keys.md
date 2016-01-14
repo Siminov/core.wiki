@@ -71,7 +71,8 @@
 
 ```javascript
 
-    this.getForeignKeys = function();
+    - this.getForeignKeys = function();
+    - this.getForeignKeysAsync = function(callback, transaction);
 
 ```
 
@@ -85,5 +86,41 @@
     } catch(DatabaseException de) {
 		//Log it.
     }
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(foreignKeys) {
+
+    }
+
+    new Book().getForeignKeysAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var foreignKeysCallback = new Callback();
+        foreignKeysCallback.onSuccess = function() {
+
+        }
+
+        new Book().getForeignKeysAsync(foreignKeysCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
 
 ```
