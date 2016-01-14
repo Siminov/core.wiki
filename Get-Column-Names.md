@@ -72,7 +72,8 @@
 
 ```javascript
 
-    this.getColumnNames = function();
+    - this.getColumnNames = function();
+    - this.getColumnNamesAsync = function(callback, transaction);
 
 ```
 
@@ -86,5 +87,41 @@
     } catch(DatabaseException de) {
 		//Log it.
     }
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onSuccess = function(columNames) {
+
+    }
+
+    new Book().getColumnNamesAsync(callback);
+
+```
+
+
+```javascript
+
+    var callback = new Callback();
+    callback.onExecute = function(transaction) {
+
+        var tableNamesCallback = new Callback();
+        tableNamesCallback.onSuccess = function() {
+
+        }
+
+        new Book().getTableNamesAsync(tableNamesCallback, transaction);
+    }
+
+    callback.onSuccess = function() {
+
+    }
+
+    var databaseDescriptor = new Lession().getDatabaseDescriptor();
+    Database.beginTransactionAsync(databaseDescriptor, callback);
+
 
 ```
