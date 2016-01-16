@@ -14,7 +14,7 @@ Web provides few event notifiers which gets triggered based on particular action
 **ISiminov**: It provide API's related to life cycle of Siminov Framework
 
 
-#### Android Sample: Event Handler
+#### Android Sample: Siminov Events
 
 ```java
 
@@ -28,7 +28,7 @@ Web provides few event notifiers which gets triggered based on particular action
     }
 ```
 
-#### iOS Sample: Event Handler
+#### iOS Sample: Siminov Events
 
 ```objective-c
 
@@ -44,7 +44,7 @@ Web provides few event notifiers which gets triggered based on particular action
 
 ```
 
-#### Windows Sample: Event Handler
+#### Windows Sample: Siminov Events
 
 ```c#
 
@@ -61,7 +61,7 @@ Web provides few event notifiers which gets triggered based on particular action
 ```
 
 
-**JavaScript API: Event Handler**
+#### JavaScript API: Siminov Events
 
 ```javascript
 
