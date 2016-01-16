@@ -95,7 +95,7 @@
 
 ```javascript
 
-        /** Update API **/
+            /** Update API **/
 
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
