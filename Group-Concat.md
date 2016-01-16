@@ -321,6 +321,8 @@ Exposes API's to get group concat that returns a string which is the concatenati
 
 ```javascript
 
+            /** Group Concat Sample **/
+
     var groupConcat = 0;
 	
     try {
@@ -334,6 +336,8 @@ Exposes API's to get group concat that returns a string which is the concatenati
 
 ```javascript
 
+            /** Group Concat Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(groupConcat) {
 
@@ -345,6 +349,8 @@ Exposes API's to get group concat that returns a string which is the concatenati
 
 
 ```javascript
+
+            /** Group Concat Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
