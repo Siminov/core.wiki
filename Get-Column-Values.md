@@ -81,6 +81,8 @@
 
 ```javascript
 
+            /** Get Column Values Sample **/
+
     var values = null;
     try {
         values = new Book().getColumnValues();
@@ -93,6 +95,8 @@
 
 ```javascript
 
+            /** Get Column Values Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(columnValues) {
 
@@ -104,6 +108,8 @@
 
 
 ```javascript
+
+            /** Get Column Values Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
