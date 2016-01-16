@@ -348,7 +348,8 @@ Database class provides following API's to fetch tuples from table.
 ```
 
 ```javascript
-
+                 /** Select API's **/
+ 
     var callback = new Callback();
     callback.onSuccess = function(books) {
 
