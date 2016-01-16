@@ -312,6 +312,8 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 
 ```javascript
     
+            /** Minimum Sample **/
+
     double minimum = 0;
 	
     try {
@@ -325,6 +327,8 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 
 ```javascript
 
+            /** Minimum Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(min) {
 
@@ -336,6 +340,8 @@ Exposes API's to returns the minimum non-NULL value of all values in the group. 
 
 
 ```javascript
+
+            /** Minimum Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
