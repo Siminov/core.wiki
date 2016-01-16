@@ -314,6 +314,8 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 
 ```javascript
 
+            /** Sum Sample **/
+
     double sum = 0;
 	
     try {
@@ -327,6 +329,8 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 
 ```javascript
 
+            /** Sum Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(sum) {
 
@@ -339,6 +343,8 @@ Exposes API's to return sum of all non-NULL values in the group. If there are no
 
 ```javascript
 
+            /** Sum Async Transaction Sample **/
+ 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
 
