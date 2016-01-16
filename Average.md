@@ -313,6 +313,8 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 
 ```javascript
 
+            /** Average Sample **/
+
     double average = 0;
 
     try {
@@ -326,6 +328,8 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 
 ```javascript
 
+            /** Average Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(avg) {
 
@@ -337,6 +341,8 @@ Exposes API's to get average value of all non-NULL X within a group. String and 
 
 
 ```javascript
+
+            /** Average Sample Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
