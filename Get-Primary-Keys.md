@@ -81,6 +81,8 @@
 
 ```javascript
 
+            /** Get Primary Keys Sample **/
+
     var primaryKeys = null;
     try {
         primaryKeys = new Book().getPrimeryKeys();
@@ -94,6 +96,8 @@
 
 ```javascript
 
+            /** Get Primary Keys Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(primaryKeys) {
 
@@ -105,6 +109,8 @@
 
 
 ```javascript
+
+            /** Get Primary Keys Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
