@@ -82,6 +82,8 @@
 
 ```javascript
 
+            /** Get Column Types Sample **/
+
     var columnTypes = null;
     try {
         columnTypes = new Book().getColumnTypes();
@@ -94,6 +96,8 @@
 
 ```javascript
 
+             /** Get Column Types Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(columnTypes) {
 
@@ -105,6 +109,8 @@
 
 
 ```javascript
+
+            /** Get Column Types Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
