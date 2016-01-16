@@ -82,7 +82,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 ```
 
 
-**JavaScript API: Database Event**
+#### JavaScript API: Database Events
 
 ```javascript
 
