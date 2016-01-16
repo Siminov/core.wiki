@@ -322,6 +322,8 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 
 ```javascript
 
+            /** Count Sample **/
+
     int count = 0;
 	
     try {
@@ -335,6 +337,8 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 
 ```javascript
 
+            /** Count Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(count) {
 
@@ -346,6 +350,8 @@ Exposes API's to get count of the number of times that X is not NULL in a group.
 
 
 ```javascript
+
+            /** Count Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
