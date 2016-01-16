@@ -313,6 +313,8 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 
 ```java
 
+            /** Total Sample **/
+
     double total = 0;
 	
     try {
@@ -326,6 +328,8 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 
 ```javascript
 
+            /** Total Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(total) {
 
@@ -337,6 +341,8 @@ Exposes API's to return total of all non-NULL values in the group. The non-stand
 
 
 ```javascript
+
+            /** Total Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
