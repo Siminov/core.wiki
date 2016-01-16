@@ -81,6 +81,8 @@
 
 ```javascript
 
+            /** Get Mandatory Fields Sample **/
+   
     var mandatoryFields = null;
     try {
         mandatoryFields = new Book().getMandatoryFields();
@@ -92,6 +94,8 @@
 
 
 ```javascript
+
+            /** Get Mandatory Fields Async Sample **/
 
     var callback = new Callback();
     callback.onSuccess = function(mandatoryFields) {
@@ -105,6 +109,8 @@
 
 ```javascript
 
+            /** Get Mandatory Fields Async Transaction API **/
+ 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
 
