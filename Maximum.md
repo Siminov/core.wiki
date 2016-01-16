@@ -313,6 +313,8 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 
 ```javascript
 
+            /** Maximum Sample **/
+
     double maximum = 0;
 	
     try {
@@ -326,6 +328,8 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 
 ```javascript
 
+            /** Maximum Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(max) {
 
@@ -337,6 +341,8 @@ Exposes API's to returns the maximum value of all values in the group. The maxim
 
 
 ```javascript
+
+            /** Maximum Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
