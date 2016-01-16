@@ -81,7 +81,7 @@
 
 ```javascript
 
-            /** Get Column Names API **/
+            /** Get Column Names Sample **/
 
     var columnNames = null;
     try {
@@ -95,7 +95,7 @@
 
 ```javascript
  
-            /** Get Table Name Async API **/
+            /** Get Table Name Async Sample **/
 
     var callback = new Callback();
     callback.onSuccess = function(columNames) {
@@ -109,7 +109,7 @@
 
 ```javascript
 
-            /** Get Table Name Async Transaction API **/
+            /** Get Table Name Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
