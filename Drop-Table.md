@@ -41,7 +41,7 @@ Database class provides following API to drop a table.
 
 ```
 
-###### Windows API: Drop Table
+#### Windows API: Drop Table
 
 ```c#
 
@@ -49,7 +49,7 @@ Database class provides following API to drop a table.
 
 ```
 
-#### Windows Sample: Drop Table
+###### Windows Sample: Drop Table
 
 ```c#
 
