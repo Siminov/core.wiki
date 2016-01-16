@@ -81,6 +81,8 @@
 
 ```javascript
 
+            /** Get Column Names API **/
+
     var columnNames = null;
     try {
         columnNames = new Book().getColumnNames();
@@ -92,6 +94,8 @@
 
 
 ```javascript
+ 
+            /** Get Table Name Async API **/
 
     var callback = new Callback();
     callback.onSuccess = function(columNames) {
@@ -104,6 +108,8 @@
 
 
 ```javascript
+
+            /** Get Table Name Async Transaction API **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
