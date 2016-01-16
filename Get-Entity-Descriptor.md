@@ -81,7 +81,7 @@
 
 ```javascript
 
-            /** Get Entity Descriptor API **/
+            /** Get Entity Descriptor Sample **/
 
     var entityDescriptor = null;
     try 
@@ -97,7 +97,7 @@
 
 
 ```javascript
-            /** Entity Descriptor Async API **/
+            /** Entity Descriptor Async Sample **/
 
     var callback = new Callback();
     callback.onSuccess = function(entityDescriptor) {
@@ -110,7 +110,7 @@
 
 
 ```javascript
-            /** Entity Descriptor Async Transaction API **/
+            /** Entity Descriptor Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
