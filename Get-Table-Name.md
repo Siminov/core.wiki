@@ -81,6 +81,8 @@
 
 ```javascript
 
+            /** Get Table Name API **/
+
     var tableName = null;
     try {
         tableName = new Book().getTableName();
@@ -92,6 +94,7 @@
 
 
 ```javascript
+            /** Get Table Name Async API **/
 
     var callback = new Callback();
     callback.onSuccess = function(tableName) {
@@ -104,6 +107,8 @@
 
 
 ```javascript
+
+            /** Get Table Name Async Transaction API **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
