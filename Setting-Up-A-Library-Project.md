@@ -9,7 +9,7 @@ Core provides mechanism to configure your library projects:
 - Select the is Library check box and click **Apply**.
 - Click **OK** to close the properties window.
 
-![] (https://raw.github.com/Siminov/core/docs/github/v2.0/library_setup.android.png "")
+![] (https://raw.github.com/Siminov/core/docs/github/v2.0/library_setup.android.png)
 
 
 #### iOS Setup
