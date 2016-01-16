@@ -81,6 +81,8 @@
 
 ```javascript
 
+            /** Get Unique Fields Sample **/
+
     var uniqueFields = null;
     try {
         uniqueFields = new Book().getUniqueFields();
@@ -93,6 +95,8 @@
 
 ```javascript
 
+            /** Get Unique Fields Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(uniqueFields) {
 
@@ -104,6 +108,8 @@
 
 
 ```javascript
+
+            /** Get Unique Fields Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
