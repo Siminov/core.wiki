@@ -106,6 +106,7 @@
 ###### JavaScript Sample: Save Or Update
 
 ```javascript
+            /** Save Or Update API **/
 
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
@@ -122,6 +123,7 @@
 ```
 
 ```javascript
+            /** Save Or Update Async API **/
 
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
@@ -139,6 +141,7 @@
 ```
 
 ```javascript
+            /** Save Or Update Async Transaction API **/
 
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
