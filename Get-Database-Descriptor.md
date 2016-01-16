@@ -78,6 +78,8 @@
 
 ```javascript
 
+            /** Get Database Descriptor API **/
+
     try {
         var databaseDescriptor = new Book().getDatabaseDescriptor();
     } catch(DatabaseException databaseException) {
@@ -87,6 +89,7 @@
 ```
 
 ```javascript
+            /** Get Database Descriptor Async API **/
 
     var callback = new Callback();
     callback.onSuccess = function(databaseDescriptor) {
@@ -99,6 +102,8 @@
 
 
 ```javascript
+
+            /** Get Database Descriptor Async Transaction API **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
