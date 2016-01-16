@@ -127,6 +127,8 @@ Transactions can be nested. When the outer transaction is ended all of the work 
 
 ```javascript
 
+            /** Begin Transaction Sample **/
+
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
     c.setDescription("C_description");
@@ -151,6 +153,8 @@ Transactions can be nested. When the outer transaction is ended all of the work 
 
 
 ```javascript
+
+            /** Begin Transaction Async Sample **/
 
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
