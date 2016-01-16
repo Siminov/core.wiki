@@ -78,7 +78,7 @@
 
 ```javascript
 
-            /** Get Database Descriptor API **/
+            /** Get Database Descriptor Sample **/
 
     try {
         var databaseDescriptor = new Book().getDatabaseDescriptor();
@@ -89,7 +89,7 @@
 ```
 
 ```javascript
-            /** Get Database Descriptor Async API **/
+            /** Get Database Descriptor Async Sample **/
 
     var callback = new Callback();
     callback.onSuccess = function(databaseDescriptor) {
@@ -103,7 +103,7 @@
 
 ```javascript
 
-            /** Get Database Descriptor Async Transaction API **/
+            /** Get Database Descriptor Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
