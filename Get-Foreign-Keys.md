@@ -80,6 +80,8 @@
 
 ```javascript
 
+            /** Get Foreign Keys Sample **/
+
     var foreignKeys = null;
     try {
         foreignKeys = new Book().getForeignKeys();
@@ -92,6 +94,8 @@
 
 ```javascript
 
+            /** Get Foreign Keys Async Sample **/
+
     var callback = new Callback();
     callback.onSuccess = function(foreignKeys) {
 
@@ -103,6 +107,8 @@
 
 
 ```javascript
+
+            /** Get Foreign Keys Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
