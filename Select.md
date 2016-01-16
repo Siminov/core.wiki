@@ -343,14 +343,14 @@ Database class provides following API's to fetch tuples from table.
 
 ```javascript
 
-            /** Select API **/
+            /** Select Sample **/
 
     var lessions = new Lession().select().where(Lession.TITLE).equalTo(bookTitle).execute();
 
 ```
 
 ```javascript
-            /** Select Async API **/
+            /** Select Async Sample **/
  
     var callback = new Callback();
     callback.onSuccess = function(books) {
@@ -364,7 +364,7 @@ Database class provides following API's to fetch tuples from table.
 
 ```javascript
 
-            /** Select Async Transaction API **/
+            /** Select Async Transaction Sample **/
 
     var callback = new Callback();
     callback.onExecute = function(transaction) {
