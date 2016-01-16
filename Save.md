@@ -97,7 +97,7 @@
 
 ```javascript
 
-            /** Save API **/
+            /** Save Sample **/
 
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
@@ -116,7 +116,7 @@
 
 ```javascript
 
-            /** Save Async API **/
+            /** Save Async Sample **/
 
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
@@ -135,7 +135,7 @@
 
 ```javascript
 
-            /** Save Async Transaction API **/
+            /** Save Async Transaction Sample **/
 
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
