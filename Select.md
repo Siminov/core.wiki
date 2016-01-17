@@ -350,6 +350,7 @@ Database class provides following API's to fetch tuples from table.
 ```
 
 ```javascript
+
             /** Select Async Sample **/
  
     var callback = new Callback();
