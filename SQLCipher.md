@@ -16,6 +16,7 @@ downloads/).
 
 - Configure SQLCipher in your application. Follow below steps:
 
+
     - (a). Copy **sqlcipher.jar**, **guava-r09.jar**, **commons-codec.jar** in your application libs folder.
 
 ***
