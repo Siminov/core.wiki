@@ -17,14 +17,19 @@ downloads/).
 - Configure SQLCipher in your application. Follow below steps:
 
     - (a). Copy **sqlcipher.jar**, **guava-r09.jar**, **commons-codec.jar** in your application libs folder.
+
 ***
 ![] (https://raw.github.com/Siminov/core/docs/github/v2.0/sqlcipher_setup_1.android.png)
 ***
+
     - (b). Copy jar file in your libs folder.
+
 ***
 ![] (https://raw.github.com/Siminov/core/docs/github/v2.0/sqlcipher_setup_2.android.png)
 ***
+
     - (c). Copy **icudt461.zip** in your application assets folder.
+
 ***
 ![] (https://raw.github.com/Siminov/core/docs/github/v2.0/sqlcipher_setup_3.android.png)
 ***
