@@ -89,6 +89,7 @@
 ```
 
 ```javascript
+
             /** Get Database Descriptor Async Sample **/
 
     var callback = new Callback();
