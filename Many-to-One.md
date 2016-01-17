@@ -6,7 +6,7 @@ Many-To-One relationship is in which one entity (typically a column or set of co
 
 #### Many To One Syntax
 
-```xml 
+```xml
 
     <entity-descriptor>
 
