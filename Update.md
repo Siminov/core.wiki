@@ -112,6 +112,7 @@
 ```
 
 ```javascript
+
             /** Update Async Sample **/        
 
     var c = new Book();
@@ -130,8 +131,8 @@
 ```
 
 ```javascript
-            /** Update Async Transaction Sample **/
 
+            /** Update Async Transaction Sample **/
 
     var c = new Book();
     c.setTitle(Book.BOOK_TYPE_C);
