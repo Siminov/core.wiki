@@ -261,6 +261,7 @@ Database class provides following API's to delete tuples from table.
 ###### JavaScript Sample: Delete 
 
 ```javascript
+
             /** Delete Sample **/
 
     var book = new Book();
@@ -269,6 +270,7 @@ Database class provides following API's to delete tuples from table.
 ```
 
 ```javascript
+
             /** Delete Async Sample **/
 
     var book = new Book();
@@ -284,6 +286,7 @@ Database class provides following API's to delete tuples from table.
 
 
 ```javascript
+
             /** Delete Async Transaction Sample **/
 
     var book = new Book();
