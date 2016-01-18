@@ -16,6 +16,7 @@
 ### 1.2 Setting Up Application
 
 - [Using Core Build] (https://github.com/Siminov/android-core/wiki/Using-Core-Build)
+- [Using Xamarin Build] (https://github.com/Siminov/android-core/wiki/Using-Xamarin-Build)
 
 ## 2. Building Application
 
