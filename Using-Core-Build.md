@@ -1,4 +1,4 @@
-- Download Siminov Core build files from [Builds](http://siminov.com/build.html).
+- Download Siminov Core build files from [Builds](http://siminov.github.io/build.html).
 - Add build files into your application.
 
 
